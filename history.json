@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19T07:03:28.735Z",
+  "updatedAt": "2026-11-25T19:00:32.798Z",
   "fixtures": [
     {
       "id": 564753,
@@ -85,8 +85,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 3
+      }
     },
     {
       "id": 558520,
@@ -172,8 +176,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 4,
+        "awayGoals": 4
+      }
     },
     {
       "id": 564752,
@@ -250,8 +258,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558523,
@@ -331,8 +343,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 5,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560645,
@@ -419,8 +435,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 565863,
@@ -505,8 +525,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 564750,
@@ -583,8 +607,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565864,
@@ -671,8 +699,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560646,
@@ -749,8 +781,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558522,
@@ -837,8 +873,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 558524,
@@ -925,8 +965,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 2
+      }
     },
     {
       "id": 564749,
@@ -1013,8 +1057,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 561947,
@@ -1086,8 +1134,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 2,
+        "awayGoals": 2
+      }
     },
     {
       "id": 558521,
@@ -1169,8 +1221,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 564754,
@@ -1256,8 +1312,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 558527,
@@ -1344,8 +1404,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560651,
@@ -1431,8 +1495,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 2,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565861,
@@ -1514,8 +1582,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 0,
+        "awayGoals": 0
+      }
     },
     {
       "id": 564756,
@@ -1602,8 +1674,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 558526,
@@ -1690,8 +1766,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 5
+      }
     },
     {
       "id": 564751,
@@ -1778,8 +1858,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560642,
@@ -1864,8 +1948,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 4
+      }
     },
     {
       "id": 560644,
@@ -1950,8 +2038,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 0,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560647,
@@ -2038,8 +2130,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560648,
@@ -2119,8 +2215,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560650,
@@ -2197,8 +2297,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 561941,
@@ -2273,8 +2377,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 561942,
@@ -2353,8 +2461,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 2,
+        "awayGoals": 2
+      }
     },
     {
       "id": 561943,
@@ -2429,8 +2541,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 561945,
@@ -2495,8 +2611,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 561946,
@@ -2573,8 +2693,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 561949,
@@ -2639,8 +2763,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 1
+      }
     },
     {
       "id": 561951,
@@ -2705,8 +2833,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 561952,
@@ -2773,8 +2905,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 565857,
@@ -2853,8 +2989,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 565858,
@@ -2941,8 +3081,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 5
+      }
     },
     {
       "id": 565860,
@@ -3019,8 +3163,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 1
+      }
     },
     {
       "id": 565862,
@@ -3107,8 +3255,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 1
+      }
     },
     {
       "id": 565865,
@@ -3195,8 +3347,12 @@
         "L"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558525,
@@ -3283,8 +3439,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558528,
@@ -3371,8 +3531,12 @@
         "D"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 0
+      }
     },
     {
       "id": 564755,
@@ -3449,8 +3613,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560643,
@@ -3537,8 +3705,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 561944,
@@ -3614,8 +3786,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 561948,
@@ -3689,8 +3865,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 561950,
@@ -3766,8 +3946,12 @@
         "W"
       ],
       "predictionBatch": "2026-11-18T17:45:19.304Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-11-25T19:00:32.798Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 1
+      }
     },
     {
       "id": 564746,

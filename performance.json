@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-19T07:03:28.903Z",
+  "generatedAt": "2026-11-25T19:00:33.011Z",
   "modelVersion": 2,
   "note": "Frozen weekly Top 10 predictions recomputed from their saved original model inputs. Use this file for model reviews; never tune from one surprising result.",
   "overall": {
     "completedWeeks": 5,
-    "top10Predictions": 40,
-    "pendingTop10Predictions": 10,
-    "correct": 30,
-    "accuracy": 75,
+    "top10Predictions": 50,
+    "pendingTop10Predictions": 0,
+    "correct": 40,
+    "accuracy": 80,
     "averageConfidence": 73.3
   },
   "strategyOverall": {
@@ -1525,12 +1525,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": true
         },
         {
           "rank": 2,
@@ -1564,12 +1564,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "1-5",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 3,
@@ -1603,12 +1603,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true
         },
         {
           "rank": 4,
@@ -1642,12 +1642,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 5,
@@ -1681,12 +1681,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 6,
@@ -1720,12 +1720,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": false
         },
         {
           "rank": 7,
@@ -1759,12 +1759,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 1,
+          "actualBtts": false
         },
         {
           "rank": 8,
@@ -1798,12 +1798,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 2,
+          "actualBtts": false
         },
         {
           "rank": 9,
@@ -1837,12 +1837,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 10,
@@ -1876,18 +1876,18 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         }
       ],
-      "settled": 40,
-      "pending": 10,
-      "correct": 30,
-      "accuracy": 75,
+      "settled": 50,
+      "pending": 0,
+      "correct": 40,
+      "accuracy": 80,
       "averageConfidence": 73.3
     },
     "filteredTop10": {
@@ -3404,12 +3404,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": true
         },
         {
           "rank": 2,
@@ -3443,12 +3443,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 3,
@@ -3482,12 +3482,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 4,
@@ -3521,12 +3521,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": false
         },
         {
           "rank": 5,
@@ -3560,12 +3560,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 2,
+          "actualBtts": false
         },
         {
           "rank": 6,
@@ -3599,12 +3599,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 7,
@@ -3638,12 +3638,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 2,
+          "actualBtts": false
         },
         {
           "rank": 8,
@@ -3677,12 +3677,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true
         },
         {
           "rank": 9,
@@ -3716,12 +3716,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "draw",
+          "finalScore": "0-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 0,
+          "actualBtts": false
         },
         {
           "rank": 10,
@@ -3755,18 +3755,18 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "1-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 1,
+          "actualBtts": false
         }
       ],
-      "settled": 40,
-      "pending": 10,
-      "correct": 32,
-      "accuracy": 80,
+      "settled": 50,
+      "pending": 0,
+      "correct": 41,
+      "accuracy": 82,
       "averageConfidence": 69.7
     },
     "marginShadowTop10": {
@@ -5283,12 +5283,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": true
         },
         {
           "rank": 2,
@@ -5322,12 +5322,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "1-5",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 3,
@@ -5361,12 +5361,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true
         },
         {
           "rank": 4,
@@ -5400,12 +5400,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 5,
@@ -5439,12 +5439,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 6,
@@ -5478,12 +5478,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": false
         },
         {
           "rank": 7,
@@ -5517,12 +5517,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 1,
+          "actualBtts": false
         },
         {
           "rank": 8,
@@ -5556,12 +5556,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 9,
@@ -5595,12 +5595,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 10,
@@ -5634,18 +5634,18 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 2,
+          "actualBtts": false
         }
       ],
-      "settled": 40,
-      "pending": 10,
-      "correct": 29,
-      "accuracy": 72.5,
+      "settled": 50,
+      "pending": 0,
+      "correct": 39,
+      "accuracy": 78,
       "averageConfidence": 73.3
     },
     "saturdayTop5": {
@@ -6422,12 +6422,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": true
         },
         {
           "rank": 2,
@@ -6461,12 +6461,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "1-5",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 3,
@@ -6500,12 +6500,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 4,
@@ -6539,12 +6539,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": false
         },
         {
           "rank": 5,
@@ -6578,18 +6578,18 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 1,
+          "actualBtts": false
         }
       ],
-      "settled": 20,
-      "pending": 5,
-      "correct": 14,
-      "accuracy": 70,
+      "settled": 25,
+      "pending": 0,
+      "correct": 19,
+      "accuracy": 76,
       "averageConfidence": 76.3
     },
     "sundayTop5": {
@@ -7366,12 +7366,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true
         },
         {
           "rank": 2,
@@ -7405,12 +7405,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 3,
@@ -7444,12 +7444,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 4,
@@ -7483,12 +7483,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 5,
@@ -7522,18 +7522,18 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "draw",
+          "finalScore": "4-4",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 8,
+          "actualBtts": true
         }
       ],
-      "settled": 20,
-      "pending": 5,
-      "correct": 15,
-      "accuracy": 75,
+      "settled": 25,
+      "pending": 0,
+      "correct": 19,
+      "accuracy": 76,
       "averageConfidence": 67
     },
     "over25Top10": {
@@ -9210,16 +9210,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 80,
-          "marketActual": null
+          "marketActual": "5 total goals"
         },
         {
           "rank": 2,
@@ -9253,16 +9253,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 78,
-          "marketActual": null
+          "marketActual": "5 total goals"
         },
         {
           "rank": 3,
@@ -9296,16 +9296,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 73,
-          "marketActual": null
+          "marketActual": "6 total goals"
         },
         {
           "rank": 4,
@@ -9339,16 +9339,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 72,
-          "marketActual": null
+          "marketActual": "1 total goals"
         },
         {
           "rank": 5,
@@ -9382,16 +9382,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 71,
-          "marketActual": null
+          "marketActual": "4 total goals"
         },
         {
           "rank": 6,
@@ -9425,16 +9425,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "1-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 70,
-          "marketActual": null
+          "marketActual": "1 total goals"
         },
         {
           "rank": 7,
@@ -9468,16 +9468,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 68,
-          "marketActual": null
+          "marketActual": "2 total goals"
         },
         {
           "rank": 8,
@@ -9511,16 +9511,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 67,
-          "marketActual": null
+          "marketActual": "1 total goals"
         },
         {
           "rank": 9,
@@ -9554,16 +9554,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-2",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "2 total goals"
         },
         {
           "rank": 10,
@@ -9597,22 +9597,22 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "draw",
+          "finalScore": "4-4",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 8,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "8 total goals"
         }
       ],
-      "settled": 40,
-      "pending": 10,
-      "correct": 22,
-      "accuracy": 55,
+      "settled": 50,
+      "pending": 0,
+      "correct": 27,
+      "accuracy": 54,
       "averageConfidence": 62.1
     },
     "over25SaturdayTop5": {
@@ -10469,16 +10469,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 72,
-          "marketActual": null
+          "marketActual": "1 total goals"
         },
         {
           "rank": 2,
@@ -10512,16 +10512,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "1-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 70,
-          "marketActual": null
+          "marketActual": "1 total goals"
         },
         {
           "rank": 3,
@@ -10555,16 +10555,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 68,
-          "marketActual": null
+          "marketActual": "2 total goals"
         },
         {
           "rank": 4,
@@ -10598,16 +10598,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 67,
-          "marketActual": null
+          "marketActual": "1 total goals"
         },
         {
           "rank": 5,
@@ -10641,22 +10641,22 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "draw",
+          "finalScore": "0-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 0,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 60,
-          "marketActual": null
+          "marketActual": "0 total goals"
         }
       ],
-      "settled": 20,
-      "pending": 5,
+      "settled": 25,
+      "pending": 0,
       "correct": 10,
-      "accuracy": 50,
+      "accuracy": 40,
       "averageConfidence": 66
     },
     "over25SundayTop5": {
@@ -11513,16 +11513,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 80,
-          "marketActual": null
+          "marketActual": "5 total goals"
         },
         {
           "rank": 2,
@@ -11556,16 +11556,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 78,
-          "marketActual": null
+          "marketActual": "5 total goals"
         },
         {
           "rank": 3,
@@ -11599,16 +11599,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 73,
-          "marketActual": null
+          "marketActual": "6 total goals"
         },
         {
           "rank": 4,
@@ -11642,16 +11642,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": true,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 71,
-          "marketActual": null
+          "marketActual": "4 total goals"
         },
         {
           "rank": 5,
@@ -11685,22 +11685,22 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-2",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "over25",
           "marketLabel": "Over 2.5 goals",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "2 total goals"
         }
       ],
-      "settled": 20,
-      "pending": 5,
-      "correct": 14,
-      "accuracy": 70,
+      "settled": 25,
+      "pending": 0,
+      "correct": 18,
+      "accuracy": 72,
       "averageConfidence": 57.1
     },
     "bttsTop10": {
@@ -13377,16 +13377,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 77,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 2,
@@ -13420,16 +13420,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 71,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 3,
@@ -13463,16 +13463,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 70,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 4,
@@ -13506,16 +13506,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "1-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 69,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 5,
@@ -13549,16 +13549,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 67,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 6,
@@ -13592,16 +13592,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 7,
@@ -13635,16 +13635,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-2",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 8,
@@ -13678,16 +13678,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 65,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 9,
@@ -13721,16 +13721,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "draw",
+          "finalScore": "4-4",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 8,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 64,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 10,
@@ -13764,22 +13764,22 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "draw",
+          "finalScore": "1-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 2,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 63,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         }
       ],
-      "settled": 40,
-      "pending": 10,
-      "correct": 18,
-      "accuracy": 45,
+      "settled": 50,
+      "pending": 0,
+      "correct": 24,
+      "accuracy": 48,
       "averageConfidence": 51.8
     },
     "bttsSaturdayTop5": {
@@ -14636,16 +14636,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 71,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 2,
@@ -14679,16 +14679,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "1-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 69,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 3,
@@ -14722,16 +14722,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 4,
@@ -14765,16 +14765,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 1,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 61,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 5,
@@ -14808,22 +14808,22 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "1-5",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 60,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         }
       ],
-      "settled": 20,
-      "pending": 5,
-      "correct": 8,
-      "accuracy": 40,
+      "settled": 25,
+      "pending": 0,
+      "correct": 9,
+      "accuracy": 36,
       "averageConfidence": 50.2
     },
     "bttsSundayTop5": {
@@ -15680,16 +15680,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 77,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 2,
@@ -15723,16 +15723,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 70,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 3,
@@ -15766,16 +15766,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 67,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         },
         {
           "rank": 4,
@@ -15809,16 +15809,16 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "away",
+          "finalScore": "0-2",
+          "settled": true,
+          "correct": false,
+          "actualGoals": 2,
+          "actualBtts": false,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 66,
-          "marketActual": null
+          "marketActual": "BTTS No"
         },
         {
           "rank": 5,
@@ -15852,32 +15852,32 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null,
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true,
           "market": "btts",
           "marketLabel": "BTTS Yes",
           "marketProbability": 65,
-          "marketActual": null
+          "marketActual": "BTTS Yes"
         }
       ],
-      "settled": 20,
-      "pending": 5,
-      "correct": 11,
-      "accuracy": 55,
+      "settled": 25,
+      "pending": 0,
+      "correct": 15,
+      "accuracy": 60,
       "averageConfidence": 53.2
     }
   },
   "byLeague": {
     "BL1": {
-      "predictions": 12,
-      "correct": 8,
-      "accuracy": 66.7,
-      "averageConfidence": 77.4,
-      "reliability": "under review"
+      "predictions": 15,
+      "correct": 11,
+      "accuracy": 73.3,
+      "averageConfidence": 75.1,
+      "reliability": "promising"
     },
     "PL": {
       "predictions": 6,
@@ -15887,11 +15887,11 @@
       "reliability": "insufficient data"
     },
     "SA": {
-      "predictions": 9,
-      "correct": 8,
-      "accuracy": 88.9,
-      "averageConfidence": 76.1,
-      "reliability": "insufficient data"
+      "predictions": 14,
+      "correct": 13,
+      "accuracy": 92.9,
+      "averageConfidence": 72.3,
+      "reliability": "promising"
     },
     "ELC": {
       "predictions": 7,
@@ -15901,25 +15901,25 @@
       "reliability": "insufficient data"
     },
     "PD": {
-      "predictions": 6,
-      "correct": 5,
-      "accuracy": 83.3,
-      "averageConfidence": 73.7,
+      "predictions": 8,
+      "correct": 7,
+      "accuracy": 87.5,
+      "averageConfidence": 74.3,
       "reliability": "insufficient data"
     }
   },
   "byPredictedOutcome": {
     "home": {
-      "predictions": 32,
-      "correct": 25,
-      "accuracy": 78.1,
-      "averageConfidence": 75.2
+      "predictions": 40,
+      "correct": 33,
+      "accuracy": 82.5,
+      "averageConfidence": 73.6
     },
     "away": {
-      "predictions": 8,
-      "correct": 5,
-      "accuracy": 62.5,
-      "averageConfidence": 72.5
+      "predictions": 10,
+      "correct": 7,
+      "accuracy": 70,
+      "averageConfidence": 72
     }
   },
   "byConfidenceBand": {
@@ -15936,48 +15936,48 @@
       "averageConfidence": 83.7
     },
     "70-79%": {
-      "predictions": 24,
-      "correct": 15,
-      "accuracy": 62.5,
-      "averageConfidence": 73.8
+      "predictions": 27,
+      "correct": 18,
+      "accuracy": 66.7,
+      "averageConfidence": 74
     },
     "60-69%": {
-      "predictions": 8,
-      "correct": 7,
-      "accuracy": 87.5,
-      "averageConfidence": 67.6
+      "predictions": 15,
+      "correct": 14,
+      "accuracy": 93.3,
+      "averageConfidence": 66
     }
   },
   "byKickoffBand": {
     "evening_1700_plus": {
-      "predictions": 14,
-      "correct": 11,
-      "accuracy": 78.6,
-      "averageConfidence": 76.5
+      "predictions": 17,
+      "correct": 14,
+      "accuracy": 82.4,
+      "averageConfidence": 75.7
     },
     "afternoon_1400_1659": {
-      "predictions": 21,
-      "correct": 16,
-      "accuracy": 76.2,
-      "averageConfidence": 73.6
+      "predictions": 26,
+      "correct": 21,
+      "accuracy": 80.8,
+      "averageConfidence": 71.9
     },
     "early_before_1400": {
-      "predictions": 5,
-      "correct": 3,
-      "accuracy": 60,
-      "averageConfidence": 74.2
+      "predictions": 7,
+      "correct": 5,
+      "accuracy": 71.4,
+      "averageConfidence": 72.4
     }
   },
   "goalMarkets": {
     "over25": {
-      "predictions": 40,
-      "correct": 26,
-      "accuracy": 65
+      "predictions": 50,
+      "correct": 34,
+      "accuracy": 68
     },
     "btts": {
-      "predictions": 40,
-      "correct": 21,
-      "accuracy": 52.5
+      "predictions": 50,
+      "correct": 25,
+      "accuracy": 50
     }
   },
   "oddsReview": {
@@ -30393,9 +30393,9 @@
     {
       "predictionBatch": "2026-11-18T17:45:19.304Z",
       "weekendStarting": "2026-11-21",
-      "settledFixtures": 0,
-      "top10Correct": 0,
-      "top10Accuracy": 0,
+      "settledFixtures": 46,
+      "top10Correct": 10,
+      "top10Accuracy": 100,
       "averageConfidence": 67.7,
       "picks": [
         {
@@ -30430,12 +30430,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": true
         },
         {
           "rank": 2,
@@ -30469,12 +30469,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "1-5",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         },
         {
           "rank": 3,
@@ -30508,12 +30508,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-2",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 5,
+          "actualBtts": true
         },
         {
           "rank": 4,
@@ -30547,12 +30547,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 5,
@@ -30586,12 +30586,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 6,
@@ -30625,12 +30625,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "3-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 3,
+          "actualBtts": false
         },
         {
           "rank": 7,
@@ -30664,12 +30664,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "away",
+          "finalScore": "0-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 1,
+          "actualBtts": false
         },
         {
           "rank": 8,
@@ -30703,12 +30703,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "2-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 2,
+          "actualBtts": false
         },
         {
           "rank": 9,
@@ -30742,12 +30742,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "4-0",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 4,
+          "actualBtts": false
         },
         {
           "rank": 10,
@@ -30781,12 +30781,12 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "actualOutcome": null,
-          "finalScore": null,
-          "settled": false,
-          "correct": null,
-          "actualGoals": null,
-          "actualBtts": null
+          "actualOutcome": "home",
+          "finalScore": "5-1",
+          "settled": true,
+          "correct": true,
+          "actualGoals": 6,
+          "actualBtts": true
         }
       ],
       "strategies": {
@@ -30824,12 +30824,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": true
             },
             {
               "rank": 2,
@@ -30863,12 +30863,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "away",
+              "finalScore": "1-5",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             },
             {
               "rank": 3,
@@ -30902,12 +30902,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true
             },
             {
               "rank": 4,
@@ -30941,12 +30941,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 5,
@@ -30980,12 +30980,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 6,
@@ -31019,12 +31019,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": false
             },
             {
               "rank": 7,
@@ -31058,12 +31058,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 1,
+              "actualBtts": false
             },
             {
               "rank": 8,
@@ -31097,12 +31097,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 2,
+              "actualBtts": false
             },
             {
               "rank": 9,
@@ -31136,12 +31136,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 10,
@@ -31175,18 +31175,18 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             }
           ],
-          "settled": 0,
-          "pending": 10,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 10,
+          "pending": 0,
+          "correct": 10,
+          "accuracy": 100,
           "averageConfidence": 67.7
         },
         "filteredTop10": {
@@ -31223,12 +31223,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": true
             },
             {
               "rank": 2,
@@ -31262,12 +31262,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 3,
@@ -31301,12 +31301,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 4,
@@ -31340,12 +31340,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": false
             },
             {
               "rank": 5,
@@ -31379,12 +31379,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 2,
+              "actualBtts": false
             },
             {
               "rank": 6,
@@ -31418,12 +31418,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             },
             {
               "rank": 7,
@@ -31457,12 +31457,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 2,
+              "actualBtts": false
             },
             {
               "rank": 8,
@@ -31496,12 +31496,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true
             },
             {
               "rank": 9,
@@ -31535,12 +31535,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "draw",
+              "finalScore": "0-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 0,
+              "actualBtts": false
             },
             {
               "rank": 10,
@@ -31574,18 +31574,18 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "1-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 1,
+              "actualBtts": false
             }
           ],
-          "settled": 0,
-          "pending": 10,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 10,
+          "pending": 0,
+          "correct": 9,
+          "accuracy": 90,
           "averageConfidence": 62.7
         },
         "marginShadowTop10": {
@@ -31622,12 +31622,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": true
             },
             {
               "rank": 2,
@@ -31661,12 +31661,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "away",
+              "finalScore": "1-5",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             },
             {
               "rank": 3,
@@ -31700,12 +31700,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true
             },
             {
               "rank": 4,
@@ -31739,12 +31739,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 5,
@@ -31778,12 +31778,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 6,
@@ -31817,12 +31817,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": false
             },
             {
               "rank": 7,
@@ -31856,12 +31856,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 1,
+              "actualBtts": false
             },
             {
               "rank": 8,
@@ -31895,12 +31895,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             },
             {
               "rank": 9,
@@ -31934,12 +31934,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 10,
@@ -31973,18 +31973,18 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 2,
+              "actualBtts": false
             }
           ],
-          "settled": 0,
-          "pending": 10,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 10,
+          "pending": 0,
+          "correct": 10,
+          "accuracy": 100,
           "averageConfidence": 67.7
         },
         "saturdayTop5": {
@@ -32021,12 +32021,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "2-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": true
             },
             {
               "rank": 2,
@@ -32060,12 +32060,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "away",
+              "finalScore": "1-5",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             },
             {
               "rank": 3,
@@ -32099,12 +32099,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 4,
@@ -32138,12 +32138,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 3,
+              "actualBtts": false
             },
             {
               "rank": 5,
@@ -32177,18 +32177,18 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 1,
+              "actualBtts": false
             }
           ],
-          "settled": 0,
-          "pending": 5,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 5,
+          "pending": 0,
+          "correct": 5,
+          "accuracy": 100,
           "averageConfidence": 70
         },
         "sundayTop5": {
@@ -32225,12 +32225,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true
             },
             {
               "rank": 2,
@@ -32264,12 +32264,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 3,
@@ -32303,12 +32303,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "4-0",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": false
             },
             {
               "rank": 4,
@@ -32342,12 +32342,12 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true
             },
             {
               "rank": 5,
@@ -32381,18 +32381,18 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null
+              "actualOutcome": "draw",
+              "finalScore": "4-4",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 8,
+              "actualBtts": true
             }
           ],
-          "settled": 0,
-          "pending": 5,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 5,
+          "pending": 0,
+          "correct": 4,
+          "accuracy": 80,
           "averageConfidence": 64.4
         },
         "over25Top10": {
@@ -32429,16 +32429,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 80,
-              "marketActual": null
+              "marketActual": "5 total goals"
             },
             {
               "rank": 2,
@@ -32472,16 +32472,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 78,
-              "marketActual": null
+              "marketActual": "5 total goals"
             },
             {
               "rank": 3,
@@ -32515,16 +32515,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 73,
-              "marketActual": null
+              "marketActual": "6 total goals"
             },
             {
               "rank": 4,
@@ -32558,16 +32558,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 72,
-              "marketActual": null
+              "marketActual": "1 total goals"
             },
             {
               "rank": 5,
@@ -32601,16 +32601,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 71,
-              "marketActual": null
+              "marketActual": "4 total goals"
             },
             {
               "rank": 6,
@@ -32644,16 +32644,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "1-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 70,
-              "marketActual": null
+              "marketActual": "1 total goals"
             },
             {
               "rank": 7,
@@ -32687,16 +32687,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 68,
-              "marketActual": null
+              "marketActual": "2 total goals"
             },
             {
               "rank": 8,
@@ -32730,16 +32730,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 67,
-              "marketActual": null
+              "marketActual": "1 total goals"
             },
             {
               "rank": 9,
@@ -32773,16 +32773,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-2",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "2 total goals"
             },
             {
               "rank": 10,
@@ -32816,22 +32816,22 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "draw",
+              "finalScore": "4-4",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 8,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "8 total goals"
             }
           ],
-          "settled": 0,
-          "pending": 10,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 10,
+          "pending": 0,
+          "correct": 5,
+          "accuracy": 50,
           "averageConfidence": 54.6
         },
         "over25SaturdayTop5": {
@@ -32868,16 +32868,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 72,
-              "marketActual": null
+              "marketActual": "1 total goals"
             },
             {
               "rank": 2,
@@ -32911,16 +32911,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "1-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 70,
-              "marketActual": null
+              "marketActual": "1 total goals"
             },
             {
               "rank": 3,
@@ -32954,16 +32954,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 68,
-              "marketActual": null
+              "marketActual": "2 total goals"
             },
             {
               "rank": 4,
@@ -32997,16 +32997,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 67,
-              "marketActual": null
+              "marketActual": "1 total goals"
             },
             {
               "rank": 5,
@@ -33040,20 +33040,20 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "draw",
+              "finalScore": "0-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 0,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 60,
-              "marketActual": null
+              "marketActual": "0 total goals"
             }
           ],
-          "settled": 0,
-          "pending": 5,
+          "settled": 5,
+          "pending": 0,
           "correct": 0,
           "accuracy": 0,
           "averageConfidence": 53.2
@@ -33092,16 +33092,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 80,
-              "marketActual": null
+              "marketActual": "5 total goals"
             },
             {
               "rank": 2,
@@ -33135,16 +33135,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 78,
-              "marketActual": null
+              "marketActual": "5 total goals"
             },
             {
               "rank": 3,
@@ -33178,16 +33178,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 73,
-              "marketActual": null
+              "marketActual": "6 total goals"
             },
             {
               "rank": 4,
@@ -33221,16 +33221,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": true,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 71,
-              "marketActual": null
+              "marketActual": "4 total goals"
             },
             {
               "rank": 5,
@@ -33264,22 +33264,22 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-2",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "over25",
               "marketLabel": "Over 2.5 goals",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "2 total goals"
             }
           ],
-          "settled": 0,
-          "pending": 5,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 5,
+          "pending": 0,
+          "correct": 4,
+          "accuracy": 80,
           "averageConfidence": 55.8
         },
         "bttsTop10": {
@@ -33316,16 +33316,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 77,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 2,
@@ -33359,16 +33359,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 71,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 3,
@@ -33402,16 +33402,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 70,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 4,
@@ -33445,16 +33445,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "1-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 69,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 5,
@@ -33488,16 +33488,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 67,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 6,
@@ -33531,16 +33531,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 7,
@@ -33574,16 +33574,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-2",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 8,
@@ -33617,16 +33617,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 65,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 9,
@@ -33660,16 +33660,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "draw",
+              "finalScore": "4-4",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 8,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 64,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 10,
@@ -33703,22 +33703,22 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "draw",
+              "finalScore": "1-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 2,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 63,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             }
           ],
-          "settled": 0,
-          "pending": 10,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 10,
+          "pending": 0,
+          "correct": 6,
+          "accuracy": 60,
           "averageConfidence": 53.4
         },
         "bttsSaturdayTop5": {
@@ -33755,16 +33755,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 71,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 2,
@@ -33798,16 +33798,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "1-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 69,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 3,
@@ -33841,16 +33841,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "2-0",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 4,
@@ -33884,16 +33884,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-1",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 1,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 61,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 5,
@@ -33927,22 +33927,22 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "1-5",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 60,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             }
           ],
-          "settled": 0,
-          "pending": 5,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 5,
+          "pending": 0,
+          "correct": 1,
+          "accuracy": 20,
           "averageConfidence": 49.8
         },
         "bttsSundayTop5": {
@@ -33979,16 +33979,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 77,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 2,
@@ -34022,16 +34022,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 4,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 70,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 3,
@@ -34065,16 +34065,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "5-1",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 6,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 67,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             },
             {
               "rank": 4,
@@ -34108,16 +34108,16 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "away",
+              "finalScore": "0-2",
+              "settled": true,
+              "correct": false,
+              "actualGoals": 2,
+              "actualBtts": false,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 66,
-              "marketActual": null
+              "marketActual": "BTTS No"
             },
             {
               "rank": 5,
@@ -34151,22 +34151,22 @@
               "odds": {
                 "msg": "Activate Odds-Package in User-Panel to retrieve odds."
               },
-              "actualOutcome": null,
-              "finalScore": null,
-              "settled": false,
-              "correct": null,
-              "actualGoals": null,
-              "actualBtts": null,
+              "actualOutcome": "home",
+              "finalScore": "3-2",
+              "settled": true,
+              "correct": true,
+              "actualGoals": 5,
+              "actualBtts": true,
               "market": "btts",
               "marketLabel": "BTTS Yes",
               "marketProbability": 65,
-              "marketActual": null
+              "marketActual": "BTTS Yes"
             }
           ],
-          "settled": 0,
-          "pending": 5,
-          "correct": 0,
-          "accuracy": 0,
+          "settled": 5,
+          "pending": 0,
+          "correct": 4,
+          "accuracy": 80,
           "averageConfidence": 55.8
         }
       }
