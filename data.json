@@ -1,785 +1,17 @@
 {
-  "updatedAt": "2026-12-09T23:52:49.529Z",
+  "updatedAt": "2026-12-16T19:20:05.928Z",
   "source": "football-data.org",
   "modelVersion": 2,
   "fixtures": [
     {
-      "id": 562003,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 12:30",
-      "utcDate": "2026-12-12T12:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 1081,
-        "name": "Preston North End FC",
-        "short": "PNE",
-        "form": [
-          "D",
-          "W",
-          "D",
-          "D",
-          "L"
-        ],
-        "played": 20,
-        "position": 24,
-        "pointsPerGame": 0.7,
-        "venuePlayed": 10,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 15,
-        "venuePointsPerGame": 0.8,
-        "adjustedForm": 0.337,
-        "restDays": 2,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.3,
-          "goalsForPerGame": 1.196,
-          "goalsAgainstPerGame": 1.348
-        }
-      },
-      "away": {
-        "id": 343,
-        "name": "Middlesbrough FC",
-        "short": "MID",
-        "form": [
-          "W",
-          "W",
-          "L",
-          "D",
-          "W"
-        ],
-        "played": 20,
-        "position": 2,
-        "pointsPerGame": 1.95,
-        "venuePlayed": 10,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 12,
-        "venuePointsPerGame": 1.5,
-        "adjustedForm": 0.628,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 49,
-          "pointsPerGame": 1.65,
-          "goalsForPerGame": 1.49,
-          "goalsAgainstPerGame": 1.02
-        }
-      },
-      "h2h": [
-        "D",
-        "W",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "id": 562004,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 12:30",
-      "utcDate": "2026-12-12T12:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 69,
-        "name": "Queens Park Rangers FC",
-        "short": "QPR",
-        "form": [
-          "W",
-          "D",
-          "D",
-          "L",
-          "L"
-        ],
-        "played": 20,
-        "position": 9,
-        "pointsPerGame": 1.45,
-        "venuePlayed": 10,
-        "venueGoalsFor": 17,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.6,
-        "adjustedForm": 0.254,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.26,
-          "goalsForPerGame": 1.326,
-          "goalsAgainstPerGame": 1.587
-        }
-      },
-      "away": {
-        "id": 346,
-        "name": "Watford FC",
-        "short": "WAT",
-        "form": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "D"
-        ],
-        "played": 20,
-        "position": 21,
-        "pointsPerGame": 0.85,
-        "venuePlayed": 10,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 21,
-        "venuePointsPerGame": 0.3,
-        "adjustedForm": 0.146,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.24,
-          "goalsForPerGame": 1.152,
-          "goalsAgainstPerGame": 1.413
-        }
-      },
-      "h2h": [
-        "D",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": 562005,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 12:30",
-      "utcDate": "2026-12-12T12:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 70,
-        "name": "Stoke City FC",
-        "short": "STK",
-        "form": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "played": 20,
-        "position": 4,
-        "pointsPerGame": 1.9,
-        "venuePlayed": 10,
-        "venueGoalsFor": 16,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 2.2,
-        "adjustedForm": 0.533,
-        "restDays": 2,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.2,
-          "goalsForPerGame": 1.109,
-          "goalsAgainstPerGame": 1.217
-        }
-      },
-      "away": {
-        "id": 74,
-        "name": "West Bromwich Albion FC",
-        "short": "WBA",
-        "form": [
-          "D",
-          "W",
-          "W",
-          "W",
-          "D"
-        ],
-        "played": 20,
-        "position": 3,
-        "pointsPerGame": 1.95,
-        "venuePlayed": 10,
-        "venueGoalsFor": 17,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 2,
-        "adjustedForm": 0.701,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.15,
-          "goalsForPerGame": 1.043,
-          "goalsAgainstPerGame": 1.261
-        }
-      },
-      "h2h": [
-        "L",
-        "D",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "id": 564782,
-      "competition": {
-        "code": "PD",
-        "name": "La Liga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 13:00",
-      "utcDate": "2026-12-12T13:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.347
-        }
-      },
-      "home": {
-        "id": 88,
-        "name": "Levante UD",
-        "short": "LEV",
-        "form": [
-          "L",
-          "D",
-          "D",
-          "L",
-          "L"
-        ],
-        "played": 15,
-        "position": 18,
-        "pointsPerGame": 0.8,
-        "venuePlayed": 7,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 16,
-        "venuePointsPerGame": 1.14,
-        "adjustedForm": 0.108,
-        "restDays": 6,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.11,
-          "goalsForPerGame": 1.237,
-          "goalsAgainstPerGame": 1.605
-        }
-      },
-      "away": {
-        "id": 263,
-        "name": "Deportivo Alavés",
-        "short": "ALA",
-        "form": [
-          "L",
-          "D",
-          "W",
-          "W",
-          "D"
-        ],
-        "played": 15,
-        "position": 9,
-        "pointsPerGame": 1.33,
-        "venuePlayed": 7,
-        "venueGoalsFor": 6,
-        "venueGoalsAgainst": 12,
-        "venuePointsPerGame": 0.86,
-        "adjustedForm": 0.587,
-        "restDays": 7,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.13,
-          "goalsForPerGame": 1.158,
-          "goalsAgainstPerGame": 1.474
-        }
-      },
-      "h2h": [
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": 558494,
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 14:00",
-      "utcDate": "2026-12-12T14:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.213
-        }
-      },
-      "home": {
-        "id": 104,
-        "name": "Cagliari Calcio",
-        "short": "CAG",
-        "form": [
-          "L",
-          "W",
-          "L",
-          "L",
-          "L"
-        ],
-        "played": 14,
-        "position": 12,
-        "pointsPerGame": 1.14,
-        "venuePlayed": 6,
-        "venueGoalsFor": 3,
-        "venueGoalsAgainst": 5,
-        "venuePointsPerGame": 1.17,
-        "adjustedForm": 0.176,
-        "restDays": 4,
-        "lastMatchCompetition": "Serie A",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.13,
-          "goalsForPerGame": 1.053,
-          "goalsAgainstPerGame": 1.395
-        }
-      },
-      "away": {
-        "id": 454,
-        "name": "Venezia FC",
-        "short": "VEN",
-        "form": [
-          "L",
-          "W",
-          "L",
-          "D",
-          "W"
-        ],
-        "played": 14,
-        "position": 17,
-        "pointsPerGame": 0.71,
-        "venuePlayed": 6,
-        "venueGoalsFor": 3,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 0,
-        "adjustedForm": 0.447,
-        "restDays": 4,
-        "lastMatchCompetition": "Serie A",
-        "baseline": null
-      },
-      "h2h": [
-        "L",
-        "W"
-      ]
-    },
-    {
-      "id": 565884,
-      "competition": {
-        "code": "BL1",
-        "name": "Bundesliga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 14:30",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.618
-        }
-      },
-      "home": {
-        "id": 29,
-        "name": "SC Paderborn 07",
-        "short": "SCP",
-        "form": [
-          "D",
-          "D",
-          "L",
-          "W",
-          "L"
-        ],
-        "played": 12,
-        "position": 13,
-        "pointsPerGame": 1.08,
-        "venuePlayed": 6,
-        "venueGoalsFor": 14,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 1.67,
-        "adjustedForm": 0.291,
-        "restDays": 7,
-        "lastMatchCompetition": "Bundesliga",
-        "baseline": null
-      },
-      "away": {
-        "id": 719,
-        "name": "SV 07 Elversberg",
-        "short": "ELV",
-        "form": [
-          "W",
-          "L",
-          "L",
-          "L",
-          "W"
-        ],
-        "played": 12,
-        "position": 10,
-        "pointsPerGame": 1.33,
-        "venuePlayed": 6,
-        "venueGoalsFor": 5,
-        "venueGoalsAgainst": 15,
-        "venuePointsPerGame": 0.67,
-        "adjustedForm": 0.386,
-        "restDays": 5,
-        "lastMatchCompetition": "Bundesliga",
-        "baseline": null
-      },
-      "h2h": []
-    },
-    {
-      "id": 565886,
-      "competition": {
-        "code": "BL1",
-        "name": "Bundesliga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 14:30",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.618
-        }
-      },
-      "home": {
-        "id": 10,
-        "name": "VfB Stuttgart",
-        "short": "VFB",
-        "form": [
-          "W",
-          "W",
-          "D",
-          "D",
-          "L"
-        ],
-        "played": 12,
-        "position": 12,
-        "pointsPerGame": 1.17,
-        "venuePlayed": 5,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 1.4,
-        "adjustedForm": 0.463,
-        "restDays": 2,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 34,
-          "pointsPerGame": 1.82,
-          "goalsForPerGame": 2.088,
-          "goalsAgainstPerGame": 1.441
-        }
-      },
-      "away": {
-        "id": 28,
-        "name": "1. FC Union Berlin",
-        "short": "UNB",
-        "form": [
-          "D",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "played": 12,
-        "position": 17,
-        "pointsPerGame": 0.58,
-        "venuePlayed": 5,
-        "venueGoalsFor": 2,
-        "venueGoalsAgainst": 16,
-        "venuePointsPerGame": 0.2,
-        "adjustedForm": 0.045,
-        "restDays": 7,
-        "lastMatchCompetition": "Bundesliga",
-        "baseline": {
-          "played": 34,
-          "pointsPerGame": 1.15,
-          "goalsForPerGame": 1.294,
-          "goalsAgainstPerGame": 1.706
-        }
-      },
-      "h2h": [
-        "W",
-        "D",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "id": 565887,
-      "competition": {
-        "code": "BL1",
-        "name": "Bundesliga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 14:30",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.618
-        }
-      },
-      "home": {
-        "id": 4,
-        "name": "Borussia Dortmund",
-        "short": "BVB",
-        "form": [
-          "D",
-          "W",
-          "W",
-          "L",
-          "W"
-        ],
-        "played": 12,
-        "position": 1,
-        "pointsPerGame": 2.25,
-        "venuePlayed": 6,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 5,
-        "venuePointsPerGame": 2.17,
-        "adjustedForm": 0.6,
-        "restDays": 2,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 34,
-          "pointsPerGame": 2.15,
-          "goalsForPerGame": 2.059,
-          "goalsAgainstPerGame": 1
-        }
-      },
-      "away": {
-        "id": 16,
-        "name": "FC Augsburg",
-        "short": "FCA",
-        "form": [
-          "L",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "played": 12,
-        "position": 8,
-        "pointsPerGame": 1.5,
-        "venuePlayed": 5,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 13,
-        "venuePointsPerGame": 1.2,
-        "adjustedForm": 0.647,
-        "restDays": 7,
-        "lastMatchCompetition": "Bundesliga",
-        "baseline": {
-          "played": 34,
-          "pointsPerGame": 1.26,
-          "goalsForPerGame": 1.324,
-          "goalsAgainstPerGame": 1.794
-        }
-      },
-      "h2h": [
-        "L",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "id": 565890,
-      "competition": {
-        "code": "BL1",
-        "name": "Bundesliga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 14:30",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.618
-        }
-      },
-      "home": {
-        "id": 1,
-        "name": "1. FC Köln",
-        "short": "KOE",
-        "form": [
-          "D",
-          "L",
-          "D",
-          "W",
-          "L"
-        ],
-        "played": 12,
-        "position": 14,
-        "pointsPerGame": 1.08,
-        "venuePlayed": 6,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 6,
-        "venuePointsPerGame": 1.83,
-        "adjustedForm": 0.336,
-        "restDays": 7,
-        "lastMatchCompetition": "Bundesliga",
-        "baseline": {
-          "played": 34,
-          "pointsPerGame": 0.94,
-          "goalsForPerGame": 1.441,
-          "goalsAgainstPerGame": 1.853
-        }
-      },
-      "away": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "short": "RBL",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "D",
-          "L"
-        ],
-        "played": 12,
-        "position": 5,
-        "pointsPerGame": 1.83,
-        "venuePlayed": 6,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 1.17,
-        "adjustedForm": 0.54,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 34,
-          "pointsPerGame": 1.91,
-          "goalsForPerGame": 1.941,
-          "goalsAgainstPerGame": 1.382
-        }
-      },
-      "h2h": [
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": 560686,
+      "id": 560695,
       "competition": {
         "code": "PL",
         "name": "Premier League"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "Saturday 19 Dec, 12:30",
+      "utcDate": "2026-12-19T12:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -787,37 +19,42 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
+          "previousCompletedMatches": 140,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
       },
       "home": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "short": "IPS",
+        "id": 402,
+        "name": "Brentford FC",
+        "short": "BRE",
         "form": [
-          "L",
-          "L",
+          "W",
+          "W",
           "D",
-          "L",
-          "L"
+          "D",
+          "W"
         ],
-        "played": 14,
-        "position": 17,
-        "pointsPerGame": 0.86,
-        "venuePlayed": 6,
-        "venueGoalsFor": 8,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.33,
-        "adjustedForm": 0.064,
-        "restDays": 7,
+        "played": 15,
+        "position": 5,
+        "pointsPerGame": 1.67,
+        "venuePlayed": 8,
+        "venueGoalsFor": 16,
+        "venueGoalsAgainst": 5,
+        "venuePointsPerGame": 1.88,
+        "adjustedForm": 0.673,
+        "restDays": 6,
         "lastMatchCompetition": "Premier League",
-        "baseline": null
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.39,
+          "goalsForPerGame": 1.447,
+          "goalsAgainstPerGame": 1.368
+        }
       },
       "away": {
         "id": 67,
@@ -825,19 +62,19 @@
         "short": "NEW",
         "form": [
           "D",
-          "D",
           "W",
           "W",
-          "L"
+          "L",
+          "W"
         ],
-        "played": 14,
-        "position": 12,
-        "pointsPerGame": 1.36,
-        "venuePlayed": 6,
-        "venueGoalsFor": 8,
+        "played": 15,
+        "position": 10,
+        "pointsPerGame": 1.47,
+        "venuePlayed": 7,
+        "venueGoalsFor": 11,
         "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.67,
-        "adjustedForm": 0.512,
+        "venuePointsPerGame": 1.86,
+        "adjustedForm": 0.634,
         "restDays": 6,
         "lastMatchCompetition": "Premier League",
         "baseline": {
@@ -849,194 +86,19 @@
       },
       "h2h": [
         "L",
-        "L"
+        "W",
+        "W"
       ]
     },
     {
-      "id": 560690,
-      "competition": {
-        "code": "PL",
-        "name": "Premier League"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.375
-        }
-      },
-      "home": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "short": "LIV",
-        "form": [
-          "W",
-          "W",
-          "D",
-          "W",
-          "L"
-        ],
-        "played": 14,
-        "position": 3,
-        "pointsPerGame": 1.79,
-        "venuePlayed": 7,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 1.57,
-        "adjustedForm": 0.539,
-        "restDays": 2,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.58,
-          "goalsForPerGame": 1.658,
-          "goalsAgainstPerGame": 1.395
-        }
-      },
-      "away": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "short": "LEE",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "L",
-          "W"
-        ],
-        "played": 14,
-        "position": 5,
-        "pointsPerGame": 1.64,
-        "venuePlayed": 7,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 8,
-        "venuePointsPerGame": 1.14,
-        "adjustedForm": 0.729,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.24,
-          "goalsForPerGame": 1.289,
-          "goalsAgainstPerGame": 1.474
-        }
-      },
-      "h2h": [
-        "L",
-        "W",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "id": 560691,
-      "competition": {
-        "code": "PL",
-        "name": "Premier League"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.375
-        }
-      },
-      "home": {
-        "id": 63,
-        "name": "Fulham FC",
-        "short": "FUL",
-        "form": [
-          "D",
-          "D",
-          "L",
-          "D",
-          "D"
-        ],
-        "played": 14,
-        "position": 16,
-        "pointsPerGame": 0.93,
-        "venuePlayed": 6,
-        "venueGoalsFor": 8,
-        "venueGoalsAgainst": 10,
-        "venuePointsPerGame": 0.83,
-        "adjustedForm": 0.267,
-        "restDays": 6,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.37,
-          "goalsForPerGame": 1.237,
-          "goalsAgainstPerGame": 1.342
-        }
-      },
-      "away": {
-        "id": 402,
-        "name": "Brentford FC",
-        "short": "BRE",
-        "form": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "D"
-        ],
-        "played": 14,
-        "position": 6,
-        "pointsPerGame": 1.57,
-        "venuePlayed": 6,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 8,
-        "venuePointsPerGame": 1.17,
-        "adjustedForm": 0.515,
-        "restDays": 6,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.39,
-          "goalsForPerGame": 1.447,
-          "goalsAgainstPerGame": 1.368
-        }
-      },
-      "h2h": [
-        "W",
-        "W",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "id": 562001,
+      "id": 562014,
       "competition": {
         "code": "ELC",
         "name": "Championship"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "Saturday 19 Dec, 12:30",
+      "utcDate": "2026-12-19T12:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1044,145 +106,35 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
+          "previousCompletedMatches": 240,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
       },
       "home": {
-        "id": 348,
-        "name": "Charlton Athletic FC",
-        "short": "CHA",
-        "form": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "played": 20,
-        "position": 16,
-        "pointsPerGame": 1.15,
-        "venuePlayed": 10,
-        "venueGoalsFor": 13,
-        "venueGoalsAgainst": 8,
-        "venuePointsPerGame": 1.8,
-        "adjustedForm": 0.39,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.15,
-          "goalsForPerGame": 0.957,
-          "goalsAgainstPerGame": 1.261
-        }
-      },
-      "away": {
-        "id": 72,
-        "name": "Swansea City AFC",
-        "short": "SWA",
-        "form": [
-          "D",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "played": 20,
-        "position": 7,
-        "pointsPerGame": 1.65,
-        "venuePlayed": 10,
-        "venueGoalsFor": 16,
-        "venueGoalsAgainst": 19,
-        "venuePointsPerGame": 1.5,
-        "adjustedForm": 0.443,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.39,
-          "goalsForPerGame": 1.239,
-          "goalsAgainstPerGame": 1.283
-        }
-      },
-      "h2h": [
-        "L",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "id": 562002,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 563,
-        "name": "West Ham United FC",
-        "short": "WHU",
-        "form": [
-          "D",
-          "L",
-          "W",
-          "D",
-          "L"
-        ],
-        "played": 20,
-        "position": 13,
-        "pointsPerGame": 1.4,
-        "venuePlayed": 10,
-        "venueGoalsFor": 20,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 1.4,
-        "adjustedForm": 0.326,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": null
-      },
-      "away": {
         "id": 387,
         "name": "Bristol City FC",
         "short": "BRI",
         "form": [
-          "L",
           "D",
+          "L",
           "L",
           "L",
           "L"
         ],
-        "played": 20,
+        "played": 21,
         "position": 20,
-        "pointsPerGame": 0.95,
+        "pointsPerGame": 0.9,
         "venuePlayed": 10,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 17,
-        "venuePointsPerGame": 1.2,
-        "adjustedForm": 0.056,
-        "restDays": 2,
+        "venueGoalsFor": 7,
+        "venueGoalsAgainst": 18,
+        "venuePointsPerGame": 0.7,
+        "adjustedForm": 0.047,
+        "restDays": 6,
         "lastMatchCompetition": "Championship",
         "baseline": {
           "played": 46,
@@ -1191,191 +143,45 @@
           "goalsAgainstPerGame": 1.283
         }
       },
-      "h2h": []
-    },
-    {
-      "id": 562008,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 59,
-        "name": "Blackburn Rovers FC",
-        "short": "BLA",
-        "form": [
-          "D",
-          "W",
-          "W",
-          "L",
-          "D"
-        ],
-        "played": 20,
-        "position": 12,
-        "pointsPerGame": 1.45,
-        "venuePlayed": 10,
-        "venueGoalsFor": 17,
-        "venueGoalsAgainst": 12,
-        "venuePointsPerGame": 1.9,
-        "adjustedForm": 0.464,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.13,
-          "goalsForPerGame": 0.913,
-          "goalsAgainstPerGame": 1.217
-        }
-      },
       "away": {
-        "id": 342,
-        "name": "Derby County FC",
-        "short": "DER",
+        "id": 715,
+        "name": "Cardiff City FC",
+        "short": "CAR",
         "form": [
           "L",
           "L",
-          "D",
+          "W",
           "D",
           "W"
         ],
-        "played": 20,
-        "position": 23,
-        "pointsPerGame": 0.75,
+        "played": 21,
+        "position": 16,
+        "pointsPerGame": 1.19,
         "venuePlayed": 10,
         "venueGoalsFor": 8,
-        "venueGoalsAgainst": 21,
-        "venuePointsPerGame": 0.6,
-        "adjustedForm": 0.378,
-        "restDays": 2,
+        "venueGoalsAgainst": 20,
+        "venuePointsPerGame": 0.3,
+        "adjustedForm": 0.53,
+        "restDays": 6,
         "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.5,
-          "goalsForPerGame": 1.457,
-          "goalsAgainstPerGame": 1.283
-        }
-      },
-      "h2h": [
-        "W",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": 562009,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 325,
-        "name": "Portsmouth FC",
-        "short": "POR",
-        "form": [
-          "D",
-          "W",
-          "L",
-          "L",
-          "W"
-        ],
-        "played": 20,
-        "position": 11,
-        "pointsPerGame": 1.45,
-        "venuePlayed": 10,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 15,
-        "venuePointsPerGame": 1.6,
-        "adjustedForm": 0.44,
-        "restDays": 2,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.2,
-          "goalsForPerGame": 1.065,
-          "goalsAgainstPerGame": 1.391
-        }
-      },
-      "away": {
-        "id": 332,
-        "name": "Birmingham City FC",
-        "short": "BIR",
-        "form": [
-          "L",
-          "W",
-          "L",
-          "L",
-          "D"
-        ],
-        "played": 20,
-        "position": 6,
-        "pointsPerGame": 1.65,
-        "venuePlayed": 10,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.6,
-        "adjustedForm": 0.228,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.39,
-          "goalsForPerGame": 1.239,
-          "goalsAgainstPerGame": 1.217
-        }
+        "baseline": null
       },
       "h2h": [
         "L",
+        "L",
+        "D",
         "D"
       ]
     },
     {
-      "id": 562010,
+      "id": 562016,
       "competition": {
         "code": "ELC",
         "name": "Championship"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "Saturday 19 Dec, 12:30",
+      "utcDate": "2026-12-19T12:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1383,141 +189,35 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
+          "previousCompletedMatches": 240,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
       },
       "home": {
-        "id": 356,
-        "name": "Sheffield United FC",
-        "short": "SHE",
-        "form": [
-          "W",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "played": 20,
-        "position": 8,
-        "pointsPerGame": 1.45,
-        "venuePlayed": 10,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.6,
-        "adjustedForm": 0.409,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.3,
-          "goalsForPerGame": 1.435,
-          "goalsAgainstPerGame": 1.435
-        }
-      },
-      "away": {
-        "id": 328,
-        "name": "Burnley FC",
-        "short": "BUR",
-        "form": [
-          "D",
-          "L",
-          "W",
-          "D",
-          "D"
-        ],
-        "played": 20,
-        "position": 22,
-        "pointsPerGame": 0.8,
-        "venuePlayed": 10,
-        "venueGoalsFor": 16,
-        "venueGoalsAgainst": 22,
-        "venuePointsPerGame": 0.9,
-        "adjustedForm": 0.388,
-        "restDays": 2,
-        "lastMatchCompetition": "Championship",
-        "baseline": null
-      },
-      "h2h": [
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": 562011,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 76,
-        "name": "Wolverhampton Wanderers FC",
-        "short": "WOL",
-        "form": [
-          "W",
-          "W",
-          "D",
-          "W",
-          "W"
-        ],
-        "played": 20,
-        "position": 1,
-        "pointsPerGame": 2.05,
-        "venuePlayed": 10,
-        "venueGoalsFor": 22,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 2.3,
-        "adjustedForm": 0.843,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": null
-      },
-      "away": {
         "id": 384,
         "name": "Millwall FC",
         "short": "MIL",
         "form": [
           "L",
           "L",
-          "L",
           "W",
+          "D",
           "D"
         ],
-        "played": 20,
-        "position": 17,
+        "played": 21,
+        "position": 18,
         "pointsPerGame": 1.1,
         "venuePlayed": 10,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 21,
-        "venuePointsPerGame": 1,
-        "adjustedForm": 0.291,
-        "restDays": 3,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 13,
+        "venuePointsPerGame": 1.2,
+        "adjustedForm": 0.344,
+        "restDays": 6,
         "lastMatchCompetition": "Championship",
         "baseline": {
           "played": 48,
@@ -1526,17 +226,49 @@
           "goalsAgainstPerGame": 1.063
         }
       },
-      "h2h": []
+      "away": {
+        "id": 348,
+        "name": "Charlton Athletic FC",
+        "short": "CHA",
+        "form": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "played": 21,
+        "position": 17,
+        "pointsPerGame": 1.14,
+        "venuePlayed": 10,
+        "venueGoalsFor": 7,
+        "venueGoalsAgainst": 21,
+        "venuePointsPerGame": 0.5,
+        "adjustedForm": 0.422,
+        "restDays": 6,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.15,
+          "goalsForPerGame": 0.957,
+          "goalsAgainstPerGame": 1.261
+        }
+      },
+      "h2h": [
+        "W",
+        "D",
+        "W"
+      ]
     },
     {
-      "id": 562012,
+      "id": 562022,
       "competition": {
         "code": "ELC",
         "name": "Championship"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 15:00",
-      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "Saturday 19 Dec, 12:30",
+      "utcDate": "2026-12-19T12:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1544,80 +276,243 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
+          "previousCompletedMatches": 240,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
       },
       "home": {
-        "id": 715,
-        "name": "Cardiff City FC",
-        "short": "CAR",
+        "id": 332,
+        "name": "Birmingham City FC",
+        "short": "BIR",
         "form": [
-          "L",
-          "L",
-          "L",
           "W",
-          "D"
+          "L",
+          "L",
+          "D",
+          "W"
         ],
-        "played": 20,
-        "position": 18,
-        "pointsPerGame": 1.1,
+        "played": 21,
+        "position": 5,
+        "pointsPerGame": 1.71,
         "venuePlayed": 10,
         "venueGoalsFor": 24,
-        "venueGoalsAgainst": 19,
-        "venuePointsPerGame": 1.9,
-        "adjustedForm": 0.302,
-        "restDays": 3,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 1.7,
+        "adjustedForm": 0.45,
+        "restDays": 6,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.39,
+          "goalsForPerGame": 1.239,
+          "goalsAgainstPerGame": 1.217
+        }
+      },
+      "away": {
+        "id": 563,
+        "name": "West Ham United FC",
+        "short": "WHU",
+        "form": [
+          "L",
+          "W",
+          "D",
+          "L",
+          "W"
+        ],
+        "played": 21,
+        "position": 10,
+        "pointsPerGame": 1.48,
+        "venuePlayed": 10,
+        "venueGoalsFor": 20,
+        "venueGoalsAgainst": 14,
+        "venuePointsPerGame": 1.4,
+        "adjustedForm": 0.483,
+        "restDays": 6,
         "lastMatchCompetition": "Championship",
         "baseline": null
       },
-      "away": {
-        "id": 340,
-        "name": "Southampton FC",
-        "short": "SOU",
+      "h2h": []
+    },
+    {
+      "id": 562023,
+      "competition": {
+        "code": "ELC",
+        "name": "Championship"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 12:30",
+      "utcDate": "2026-12-19T12:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 72,
+        "name": "Swansea City AFC",
+        "short": "SWA",
         "form": [
+          "L",
           "W",
-          "D",
           "W",
           "L",
           "D"
         ],
-        "played": 20,
-        "position": 5,
-        "pointsPerGame": 1.8,
+        "played": 21,
+        "position": 7,
+        "pointsPerGame": 1.62,
         "venuePlayed": 10,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 15,
-        "venuePointsPerGame": 1,
-        "adjustedForm": 0.469,
-        "restDays": 2,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 7,
+        "venuePointsPerGame": 1.8,
+        "adjustedForm": 0.419,
+        "restDays": 6,
         "lastMatchCompetition": "Championship",
         "baseline": {
-          "played": 48,
-          "pointsPerGame": 1.75,
-          "goalsForPerGame": 1.75,
-          "goalsAgainstPerGame": 1.188
+          "played": 46,
+          "pointsPerGame": 1.39,
+          "goalsForPerGame": 1.239,
+          "goalsAgainstPerGame": 1.283
+        }
+      },
+      "away": {
+        "id": 1081,
+        "name": "Preston North End FC",
+        "short": "PNE",
+        "form": [
+          "W",
+          "D",
+          "D",
+          "L",
+          "L"
+        ],
+        "played": 21,
+        "position": 24,
+        "pointsPerGame": 0.67,
+        "venuePlayed": 10,
+        "venueGoalsFor": 11,
+        "venueGoalsAgainst": 19,
+        "venuePointsPerGame": 0.6,
+        "adjustedForm": 0.249,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.3,
+          "goalsForPerGame": 1.196,
+          "goalsAgainstPerGame": 1.348
         }
       },
       "h2h": [
+        "W",
+        "D",
         "L",
-        "W"
+        "D"
       ]
     },
     {
-      "id": 564784,
+      "id": 562024,
+      "competition": {
+        "code": "ELC",
+        "name": "Championship"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 12:30",
+      "utcDate": "2026-12-19T12:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 346,
+        "name": "Watford FC",
+        "short": "WAT",
+        "form": [
+          "L",
+          "D",
+          "L",
+          "D",
+          "L"
+        ],
+        "played": 21,
+        "position": 22,
+        "pointsPerGame": 0.81,
+        "venuePlayed": 10,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 12,
+        "venuePointsPerGame": 1.4,
+        "adjustedForm": 0.13,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.24,
+          "goalsForPerGame": 1.152,
+          "goalsAgainstPerGame": 1.413
+        }
+      },
+      "away": {
+        "id": 60,
+        "name": "Bolton Wanderers FC",
+        "short": "BOL",
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "played": 21,
+        "position": 11,
+        "pointsPerGame": 1.43,
+        "venuePlayed": 10,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 17,
+        "venuePointsPerGame": 1.7,
+        "adjustedForm": 0.858,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": null
+      },
+      "h2h": []
+    },
+    {
+      "id": 564797,
       "competition": {
         "code": "PD",
         "name": "La Liga"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 15:15",
-      "utcDate": "2026-12-12T15:15:00Z",
+      "date": "Saturday 19 Dec, 13:00",
+      "utcDate": "2026-12-19T13:00:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1625,87 +520,77 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
+          "previousCompletedMatches": 151,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
       },
       "home": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "short": "VIL",
+        "id": 559,
+        "name": "Sevilla FC",
+        "short": "SEV",
         "form": [
-          "L",
+          "D",
+          "D",
           "W",
-          "L",
           "W",
-          "W"
+          "D"
         ],
-        "played": 15,
-        "position": 7,
-        "pointsPerGame": 1.4,
-        "venuePlayed": 7,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 8,
-        "venuePointsPerGame": 1.43,
-        "adjustedForm": 0.613,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.89,
-          "goalsForPerGame": 1.895,
-          "goalsAgainstPerGame": 1.211
-        }
-      },
-      "away": {
-        "id": 87,
-        "name": "Rayo Vallecano de Madrid",
-        "short": "RAY",
-        "form": [
-          "W",
-          "L",
-          "L",
-          "W",
-          "W"
-        ],
-        "played": 14,
-        "position": 13,
-        "pointsPerGame": 1.29,
-        "venuePlayed": 7,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 0.71,
-        "adjustedForm": 0.608,
-        "restDays": 2,
+        "played": 16,
+        "position": 5,
+        "pointsPerGame": 1.63,
+        "venuePlayed": 8,
+        "venueGoalsFor": 14,
+        "venueGoalsAgainst": 9,
+        "venuePointsPerGame": 1.75,
+        "adjustedForm": 0.562,
+        "restDays": 7,
         "lastMatchCompetition": "Primera Division",
         "baseline": {
           "played": 38,
-          "pointsPerGame": 1.32,
-          "goalsForPerGame": 1.079,
-          "goalsAgainstPerGame": 1.158
+          "pointsPerGame": 1.13,
+          "goalsForPerGame": 1.211,
+          "goalsAgainstPerGame": 1.579
         }
       },
-      "h2h": [
-        "D",
-        "W",
-        "W",
-        "L"
-      ]
+      "away": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "short": "SAN",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "D"
+        ],
+        "played": 16,
+        "position": 10,
+        "pointsPerGame": 1.31,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 21,
+        "venuePointsPerGame": 0.88,
+        "adjustedForm": 0.551,
+        "restDays": 6,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": null
+      },
+      "h2h": []
     },
     {
-      "id": 558492,
+      "id": 558480,
       "competition": {
         "code": "SA",
         "name": "Serie A"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 17:00",
-      "utcDate": "2026-12-12T17:00:00Z",
+      "date": "Saturday 19 Dec, 14:00",
+      "utcDate": "2026-12-19T14:00:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1713,63 +598,35 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
+          "previousCompletedMatches": 140,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
       },
       "home": {
-        "id": 5890,
-        "name": "US Lecce",
-        "short": "USL",
-        "form": [
-          "L",
-          "D",
-          "L",
-          "L",
-          "W"
-        ],
-        "played": 14,
-        "position": 15,
-        "pointsPerGame": 0.93,
-        "venuePlayed": 6,
-        "venueGoalsFor": 6,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 0.5,
-        "adjustedForm": 0.307,
-        "restDays": 6,
-        "lastMatchCompetition": "Serie A",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1,
-          "goalsForPerGame": 0.737,
-          "goalsAgainstPerGame": 1.316
-        }
-      },
-      "away": {
         "id": 471,
         "name": "US Sassuolo Calcio",
         "short": "SAS",
         "form": [
           "L",
           "L",
-          "L",
           "D",
-          "L"
+          "L",
+          "W"
         ],
-        "played": 14,
-        "position": 18,
-        "pointsPerGame": 0.64,
+        "played": 15,
+        "position": 17,
+        "pointsPerGame": 0.8,
         "venuePlayed": 7,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 17,
-        "venuePointsPerGame": 0.14,
-        "adjustedForm": 0.075,
-        "restDays": 4,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 16,
+        "venuePointsPerGame": 1.14,
+        "adjustedForm": 0.297,
+        "restDays": 6,
         "lastMatchCompetition": "Serie A",
         "baseline": {
           "played": 38,
@@ -1778,21 +635,50 @@
           "goalsAgainstPerGame": 1.316
         }
       },
+      "away": {
+        "id": 112,
+        "name": "Parma Calcio 1913",
+        "short": "PAR",
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "played": 15,
+        "position": 18,
+        "pointsPerGame": 0.73,
+        "venuePlayed": 7,
+        "venueGoalsFor": 5,
+        "venueGoalsAgainst": 13,
+        "venuePointsPerGame": 0.43,
+        "adjustedForm": 0.231,
+        "restDays": 5,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.18,
+          "goalsForPerGame": 0.737,
+          "goalsAgainstPerGame": 1.211
+        }
+      },
       "h2h": [
+        "D",
         "W",
         "D",
-        "W"
+        "L"
       ]
     },
     {
-      "id": 560689,
+      "id": 565895,
       "competition": {
-        "code": "PL",
-        "name": "Premier League"
+        "code": "BL1",
+        "name": "Bundesliga"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 17:30",
-      "utcDate": "2026-12-12T17:30:00Z",
+      "date": "Saturday 19 Dec, 14:30",
+      "utcDate": "2026-12-19T14:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1800,47 +686,19 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
+          "previousCompletedMatches": 108,
           "dataQuality": "ok",
-          "previousAverageGoals": 1.375
+          "previousAverageGoals": 1.618
         }
       },
       "home": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "short": "MCI",
-        "form": [
-          "L",
-          "D",
-          "D",
-          "W",
-          "D"
-        ],
-        "played": 14,
-        "position": 2,
-        "pointsPerGame": 1.93,
-        "venuePlayed": 7,
-        "venueGoalsFor": 14,
-        "venueGoalsAgainst": 8,
-        "venuePointsPerGame": 2.29,
-        "adjustedForm": 0.448,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 2.05,
-          "goalsForPerGame": 2.026,
-          "goalsAgainstPerGame": 0.921
-        }
-      },
-      "away": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "short": "CHE",
+        "id": 719,
+        "name": "SV 07 Elversberg",
+        "short": "ELV",
         "form": [
           "L",
           "L",
@@ -1848,38 +706,57 @@
           "W",
           "W"
         ],
-        "played": 14,
-        "position": 7,
-        "pointsPerGame": 1.57,
+        "played": 13,
+        "position": 8,
+        "pointsPerGame": 1.46,
         "venuePlayed": 6,
-        "venueGoalsFor": 8,
+        "venueGoalsFor": 17,
         "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 1,
-        "adjustedForm": 0.468,
+        "venuePointsPerGame": 2,
+        "adjustedForm": 0.462,
         "restDays": 7,
-        "lastMatchCompetition": "Premier League",
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": null
+      },
+      "away": {
+        "id": 7,
+        "name": "Hamburger SV",
+        "short": "HSV",
+        "form": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "L"
+        ],
+        "played": 13,
+        "position": 14,
+        "pointsPerGame": 1.23,
+        "venuePlayed": 7,
+        "venueGoalsFor": 6,
+        "venueGoalsAgainst": 18,
+        "venuePointsPerGame": 0.86,
+        "adjustedForm": 0.382,
+        "restDays": 7,
+        "lastMatchCompetition": "Bundesliga",
         "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.37,
-          "goalsForPerGame": 1.526,
-          "goalsAgainstPerGame": 1.368
+          "played": 34,
+          "pointsPerGame": 1.12,
+          "goalsForPerGame": 1.176,
+          "goalsAgainstPerGame": 1.588
         }
       },
-      "h2h": [
-        "W",
-        "D",
-        "W"
-      ]
+      "h2h": []
     },
     {
-      "id": 565892,
+      "id": 565896,
       "competition": {
         "code": "BL1",
         "name": "Bundesliga"
       },
       "day": "saturday",
-      "date": "Saturday 12 Dec, 17:30",
-      "utcDate": "2026-12-12T17:30:00Z",
+      "date": "Saturday 19 Dec, 14:30",
+      "utcDate": "2026-12-19T14:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -1887,41 +764,41 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
+          "previousCompletedMatches": 108,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
       },
       "home": {
-        "id": 18,
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "short": "B04",
         "form": [
-          "D",
-          "L",
-          "L",
-          "D",
-          "L"
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
         ],
-        "played": 12,
-        "position": 18,
-        "pointsPerGame": 0.42,
-        "venuePlayed": 5,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 0.2,
-        "adjustedForm": 0.122,
-        "restDays": 7,
+        "played": 13,
+        "position": 2,
+        "pointsPerGame": 2.15,
+        "venuePlayed": 6,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 6,
+        "venuePointsPerGame": 2.5,
+        "adjustedForm": 0.964,
+        "restDays": 5,
         "lastMatchCompetition": "Bundesliga",
         "baseline": {
           "played": 34,
-          "pointsPerGame": 1.12,
-          "goalsForPerGame": 1.235,
-          "goalsAgainstPerGame": 1.559
+          "pointsPerGame": 1.74,
+          "goalsForPerGame": 2,
+          "goalsAgainstPerGame": 1.382
         }
       },
       "away": {
@@ -1929,21 +806,21 @@
         "name": "Eintracht Frankfurt",
         "short": "SGE",
         "form": [
-          "W",
           "D",
           "W",
           "D",
-          "W"
+          "W",
+          "D"
         ],
-        "played": 12,
-        "position": 7,
-        "pointsPerGame": 1.58,
-        "venuePlayed": 6,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 15,
+        "played": 13,
+        "position": 6,
+        "pointsPerGame": 1.54,
+        "venuePlayed": 7,
+        "venueGoalsFor": 12,
+        "venueGoalsAgainst": 17,
         "venuePointsPerGame": 1,
-        "adjustedForm": 0.712,
-        "restDays": 7,
+        "adjustedForm": 0.569,
+        "restDays": 6,
         "lastMatchCompetition": "Bundesliga",
         "baseline": {
           "played": 34,
@@ -1953,425 +830,6 @@
         }
       },
       "h2h": [
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": 564779,
-      "competition": {
-        "code": "PD",
-        "name": "La Liga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 17:30",
-      "utcDate": "2026-12-12T17:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.347
-        }
-      },
-      "home": {
-        "id": 84,
-        "name": "Málaga CF",
-        "short": "MAL",
-        "form": [
-          "L",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "played": 15,
-        "position": 20,
-        "pointsPerGame": 0.33,
-        "venuePlayed": 7,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 16,
-        "venuePointsPerGame": 0.43,
-        "adjustedForm": 0,
-        "restDays": 4,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": null
-      },
-      "away": {
-        "id": 81,
-        "name": "FC Barcelona",
-        "short": "FCB",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "played": 16,
-        "position": 1,
-        "pointsPerGame": 2.81,
-        "venuePlayed": 7,
-        "venueGoalsFor": 29,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 3,
-        "adjustedForm": 0.999,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 2.47,
-          "goalsForPerGame": 2.5,
-          "goalsAgainstPerGame": 0.947
-        }
-      },
-      "h2h": []
-    },
-    {
-      "id": 558490,
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 19:45",
-      "utcDate": "2026-12-12T19:45:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.213
-        }
-      },
-      "home": {
-        "id": 7397,
-        "name": "Como 1907",
-        "short": "COM",
-        "form": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "played": 14,
-        "position": 5,
-        "pointsPerGame": 2.07,
-        "venuePlayed": 6,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 1,
-        "venuePointsPerGame": 2.67,
-        "adjustedForm": 0.547,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.87,
-          "goalsForPerGame": 1.711,
-          "goalsAgainstPerGame": 0.763
-        }
-      },
-      "away": {
-        "id": 103,
-        "name": "Bologna FC 1909",
-        "short": "BOL",
-        "form": [
-          "W",
-          "W",
-          "D",
-          "D",
-          "W"
-        ],
-        "played": 14,
-        "position": 8,
-        "pointsPerGame": 1.57,
-        "venuePlayed": 7,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 6,
-        "venuePointsPerGame": 1.86,
-        "adjustedForm": 0.694,
-        "restDays": 8,
-        "lastMatchCompetition": "Serie A",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.47,
-          "goalsForPerGame": 1.289,
-          "goalsAgainstPerGame": 1.211
-        }
-      },
-      "h2h": [
-        "D",
-        "L",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "id": 564785,
-      "competition": {
-        "code": "PD",
-        "name": "La Liga"
-      },
-      "day": "saturday",
-      "date": "Saturday 12 Dec, 20:00",
-      "utcDate": "2026-12-12T20:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.347
-        }
-      },
-      "home": {
-        "id": 90,
-        "name": "Real Betis Balompié",
-        "short": "BET",
-        "form": [
-          "W",
-          "W",
-          "D",
-          "L",
-          "W"
-        ],
-        "played": 15,
-        "position": 4,
-        "pointsPerGame": 2,
-        "venuePlayed": 7,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 2.14,
-        "adjustedForm": 0.619,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.58,
-          "goalsForPerGame": 1.553,
-          "goalsAgainstPerGame": 1.263
-        }
-      },
-      "away": {
-        "id": 5335,
-        "name": "Real Racing Club de Santander",
-        "short": "SAN",
-        "form": [
-          "L",
-          "W",
-          "W",
-          "W",
-          "L"
-        ],
-        "played": 15,
-        "position": 10,
-        "pointsPerGame": 1.33,
-        "venuePlayed": 7,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 20,
-        "venuePointsPerGame": 0.86,
-        "adjustedForm": 0.531,
-        "restDays": 7,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": null
-      },
-      "h2h": []
-    },
-    {
-      "id": 558498,
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 11:30",
-      "utcDate": "2026-12-13T11:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.213
-        }
-      },
-      "home": {
-        "id": 110,
-        "name": "SS Lazio",
-        "short": "LAZ",
-        "form": [
-          "W",
-          "D",
-          "W",
-          "W",
-          "D"
-        ],
-        "played": 14,
-        "position": 1,
-        "pointsPerGame": 2.57,
-        "venuePlayed": 7,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 2.43,
-        "adjustedForm": 0.666,
-        "restDays": 6,
-        "lastMatchCompetition": "Serie A",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.42,
-          "goalsForPerGame": 1.079,
-          "goalsAgainstPerGame": 1.053
-        }
-      },
-      "away": {
-        "id": 100,
-        "name": "AS Roma",
-        "short": "ROM",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "L"
-        ],
-        "played": 14,
-        "position": 2,
-        "pointsPerGame": 2.36,
-        "venuePlayed": 7,
-        "venueGoalsFor": 19,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 2,
-        "adjustedForm": 0.642,
-        "restDays": 4,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.92,
-          "goalsForPerGame": 1.553,
-          "goalsAgainstPerGame": 0.816
-        }
-      },
-      "h2h": [
-        "L",
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "id": 564787,
-      "competition": {
-        "code": "PD",
-        "name": "La Liga"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 13:00",
-      "utcDate": "2026-12-13T13:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.347
-        }
-      },
-      "home": {
-        "id": 78,
-        "name": "Club Atlético de Madrid",
-        "short": "ATL",
-        "form": [
-          "L",
-          "W",
-          "W",
-          "L",
-          "L"
-        ],
-        "played": 16,
-        "position": 3,
-        "pointsPerGame": 2.13,
-        "venuePlayed": 7,
-        "venueGoalsFor": 17,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 1.86,
-        "adjustedForm": 0.323,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.82,
-          "goalsForPerGame": 1.632,
-          "goalsAgainstPerGame": 1.158
-        }
-      },
-      "away": {
-        "id": 95,
-        "name": "Valencia CF",
-        "short": "VAL",
-        "form": [
-          "W",
-          "L",
-          "W",
-          "D",
-          "W"
-        ],
-        "played": 15,
-        "position": 15,
-        "pointsPerGame": 1.07,
-        "venuePlayed": 7,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 6,
-        "venuePointsPerGame": 1.86,
-        "adjustedForm": 0.621,
-        "restDays": 6,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.29,
-          "goalsForPerGame": 1.211,
-          "goalsAgainstPerGame": 1.447
-        }
-      },
-      "h2h": [
         "W",
         "W",
         "W",
@@ -2379,441 +837,14 @@
       ]
     },
     {
-      "id": 560682,
-      "competition": {
-        "code": "PL",
-        "name": "Premier League"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 14:00",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.375
-        }
-      },
-      "home": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "short": "SUN",
-        "form": [
-          "W",
-          "D",
-          "L",
-          "L",
-          "W"
-        ],
-        "played": 14,
-        "position": 18,
-        "pointsPerGame": 0.86,
-        "venuePlayed": 6,
-        "venueGoalsFor": 2,
-        "venueGoalsAgainst": 6,
-        "venuePointsPerGame": 1.17,
-        "adjustedForm": 0.455,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.42,
-          "goalsForPerGame": 1.105,
-          "goalsAgainstPerGame": 1.263
-        }
-      },
-      "away": {
-        "id": 351,
-        "name": "Nottingham Forest FC",
-        "short": "NOT",
-        "form": [
-          "W",
-          "L",
-          "W",
-          "D",
-          "D"
-        ],
-        "played": 14,
-        "position": 15,
-        "pointsPerGame": 1,
-        "venuePlayed": 7,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 12,
-        "venuePointsPerGame": 0.86,
-        "adjustedForm": 0.519,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.16,
-          "goalsForPerGame": 1.263,
-          "goalsAgainstPerGame": 1.342
-        }
-      },
-      "h2h": [
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": 560685,
-      "competition": {
-        "code": "PL",
-        "name": "Premier League"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 14:00",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.375
-        }
-      },
-      "home": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "short": "BHA",
-        "form": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "D"
-        ],
-        "played": 14,
-        "position": 4,
-        "pointsPerGame": 1.71,
-        "venuePlayed": 6,
-        "venueGoalsFor": 15,
-        "venueGoalsAgainst": 2,
-        "venuePointsPerGame": 2.17,
-        "adjustedForm": 0.303,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.39,
-          "goalsForPerGame": 1.368,
-          "goalsAgainstPerGame": 1.211
-        }
-      },
-      "away": {
-        "id": 62,
-        "name": "Everton FC",
-        "short": "EVE",
-        "form": [
-          "W",
-          "L",
-          "D",
-          "L",
-          "D"
-        ],
-        "played": 14,
-        "position": 13,
-        "pointsPerGame": 1.29,
-        "venuePlayed": 7,
-        "venueGoalsFor": 5,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 0.86,
-        "adjustedForm": 0.28,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.29,
-          "goalsForPerGame": 1.237,
-          "goalsAgainstPerGame": 1.316
-        }
-      },
-      "h2h": [
-        "W",
-        "L",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "id": 560688,
-      "competition": {
-        "code": "PL",
-        "name": "Premier League"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 14:00",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.375
-        }
-      },
-      "home": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "short": "ARS",
-        "form": [
-          "W",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "played": 14,
-        "position": 1,
-        "pointsPerGame": 2.21,
-        "venuePlayed": 6,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 4,
-        "venuePointsPerGame": 2.67,
-        "adjustedForm": 0.432,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 2.24,
-          "goalsForPerGame": 1.868,
-          "goalsAgainstPerGame": 0.711
-        }
-      },
-      "away": {
-        "id": 1044,
-        "name": "AFC Bournemouth",
-        "short": "BOU",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "D",
-          "L"
-        ],
-        "played": 14,
-        "position": 8,
-        "pointsPerGame": 1.57,
-        "venuePlayed": 6,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 1.67,
-        "adjustedForm": 0.54,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.5,
-          "goalsForPerGame": 1.526,
-          "goalsAgainstPerGame": 1.421
-        }
-      },
-      "h2h": [
-        "L",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "id": 562007,
-      "competition": {
-        "code": "ELC",
-        "name": "Championship"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 14:00",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.596,
-          "avgAwayGoals": 1.242,
-          "completedMatches": 240,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 216,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.296
-        }
-      },
-      "home": {
-        "id": 1126,
-        "name": "Lincoln City FC",
-        "short": "LIN",
-        "form": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "played": 20,
-        "position": 19,
-        "pointsPerGame": 0.95,
-        "venuePlayed": 10,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 17,
-        "venuePointsPerGame": 0.9,
-        "adjustedForm": 0.35,
-        "restDays": 3,
-        "lastMatchCompetition": "Championship",
-        "baseline": null
-      },
-      "away": {
-        "id": 68,
-        "name": "Norwich City FC",
-        "short": "NOR",
-        "form": [
-          "W",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "played": 20,
-        "position": 14,
-        "pointsPerGame": 1.4,
-        "venuePlayed": 10,
-        "venueGoalsFor": 22,
-        "venueGoalsAgainst": 15,
-        "venuePointsPerGame": 1.4,
-        "adjustedForm": 0.409,
-        "restDays": 4,
-        "lastMatchCompetition": "Championship",
-        "baseline": {
-          "played": 46,
-          "pointsPerGame": 1.41,
-          "goalsForPerGame": 1.37,
-          "goalsAgainstPerGame": 1.217
-        }
-      },
-      "h2h": []
-    },
-    {
-      "id": 558495,
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 14:00",
-      "utcDate": "2026-12-13T14:00:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.213
-        }
-      },
-      "home": {
-        "id": 108,
-        "name": "FC Internazionale Milano",
-        "short": "INT",
-        "form": [
-          "L",
-          "W",
-          "D",
-          "W",
-          "D"
-        ],
-        "played": 14,
-        "position": 3,
-        "pointsPerGame": 2.36,
-        "venuePlayed": 7,
-        "venueGoalsFor": 23,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 3,
-        "adjustedForm": 0.559,
-        "restDays": 3,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 2.29,
-          "goalsForPerGame": 2.342,
-          "goalsAgainstPerGame": 0.921
-        }
-      },
-      "away": {
-        "id": 586,
-        "name": "Torino FC",
-        "short": "TOR",
-        "form": [
-          "L",
-          "D",
-          "L",
-          "L",
-          "D"
-        ],
-        "played": 14,
-        "position": 13,
-        "pointsPerGame": 1.07,
-        "venuePlayed": 7,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.14,
-        "adjustedForm": 0.134,
-        "restDays": 7,
-        "lastMatchCompetition": "Serie A",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.18,
-          "goalsForPerGame": 1.158,
-          "goalsAgainstPerGame": 1.658
-        }
-      },
-      "h2h": [
-        "W",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "id": 565889,
+      "id": 565899,
       "competition": {
         "code": "BL1",
         "name": "Bundesliga"
       },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 14:30",
-      "utcDate": "2026-12-13T14:30:00Z",
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 14:30",
+      "utcDate": "2026-12-19T14:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -2821,11 +852,11 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
+          "previousCompletedMatches": 108,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -2837,19 +868,19 @@
         "form": [
           "L",
           "L",
-          "L",
           "W",
-          "W"
+          "W",
+          "L"
         ],
-        "played": 12,
-        "position": 9,
-        "pointsPerGame": 1.33,
-        "venuePlayed": 6,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 13,
-        "venuePointsPerGame": 0.67,
-        "adjustedForm": 0.47,
-        "restDays": 8,
+        "played": 13,
+        "position": 12,
+        "pointsPerGame": 1.23,
+        "venuePlayed": 7,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 17,
+        "venuePointsPerGame": 0.57,
+        "adjustedForm": 0.402,
+        "restDays": 6,
         "lastMatchCompetition": "Bundesliga",
         "baseline": {
           "played": 34,
@@ -2859,31 +890,31 @@
         }
       },
       "away": {
-        "id": 17,
-        "name": "SC Freiburg",
-        "short": "SCF",
+        "id": 1,
+        "name": "1. FC Köln",
+        "short": "KOE",
         "form": [
-          "W",
-          "W",
-          "W",
+          "L",
           "D",
-          "D"
+          "W",
+          "L",
+          "W"
         ],
-        "played": 12,
-        "position": 4,
-        "pointsPerGame": 2,
-        "venuePlayed": 5,
-        "venueGoalsFor": 7,
-        "venueGoalsAgainst": 5,
-        "venuePointsPerGame": 2,
-        "adjustedForm": 0.64,
-        "restDays": 8,
+        "played": 13,
+        "position": 11,
+        "pointsPerGame": 1.23,
+        "venuePlayed": 6,
+        "venueGoalsFor": 4,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 0.33,
+        "adjustedForm": 0.525,
+        "restDays": 7,
         "lastMatchCompetition": "Bundesliga",
         "baseline": {
           "played": 34,
-          "pointsPerGame": 1.38,
-          "goalsForPerGame": 1.5,
-          "goalsAgainstPerGame": 1.676
+          "pointsPerGame": 0.94,
+          "goalsForPerGame": 1.441,
+          "goalsAgainstPerGame": 1.853
         }
       },
       "h2h": [
@@ -2894,170 +925,14 @@
       ]
     },
     {
-      "id": 564781,
-      "competition": {
-        "code": "PD",
-        "name": "La Liga"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 15:15",
-      "utcDate": "2026-12-13T15:15:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.347
-        }
-      },
-      "home": {
-        "id": 560,
-        "name": "RC Deportivo La Coruña",
-        "short": "DEP",
-        "form": [
-          "W",
-          "D",
-          "L",
-          "L",
-          "W"
-        ],
-        "played": 15,
-        "position": 12,
-        "pointsPerGame": 1.2,
-        "venuePlayed": 7,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 1.29,
-        "adjustedForm": 0.445,
-        "restDays": 8,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": null
-      },
-      "away": {
-        "id": 77,
-        "name": "Athletic Club",
-        "short": "ATH",
-        "form": [
-          "W",
-          "D",
-          "L",
-          "W",
-          "D"
-        ],
-        "played": 14,
-        "position": 8,
-        "pointsPerGame": 1.43,
-        "venuePlayed": 6,
-        "venueGoalsFor": 8,
-        "venueGoalsAgainst": 9,
-        "venuePointsPerGame": 1.33,
-        "adjustedForm": 0.479,
-        "restDays": 3,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.18,
-          "goalsForPerGame": 1.132,
-          "goalsAgainstPerGame": 1.526
-        }
-      },
-      "h2h": []
-    },
-    {
-      "id": 560687,
-      "competition": {
-        "code": "PL",
-        "name": "Premier League"
-      },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 16:30",
-      "utcDate": "2026-12-13T16:30:00Z",
-      "venue": "Venue TBC",
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "model": {
-        "version": 2,
-        "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
-          "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
-          "dataQuality": "ok",
-          "previousAverageGoals": 1.375
-        }
-      },
-      "home": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "short": "COV",
-        "form": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "played": 14,
-        "position": 14,
-        "pointsPerGame": 1.07,
-        "venuePlayed": 7,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 11,
-        "venuePointsPerGame": 1.71,
-        "adjustedForm": 0.349,
-        "restDays": 7,
-        "lastMatchCompetition": "Premier League",
-        "baseline": null
-      },
-      "away": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "short": "AVL",
-        "form": [
-          "D",
-          "D",
-          "D",
-          "W",
-          "D"
-        ],
-        "played": 14,
-        "position": 11,
-        "pointsPerGame": 1.36,
-        "venuePlayed": 6,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 12,
-        "venuePointsPerGame": 1.5,
-        "adjustedForm": 0.446,
-        "restDays": 4,
-        "lastMatchCompetition": "UEFA Champions League",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.71,
-          "goalsForPerGame": 1.474,
-          "goalsAgainstPerGame": 1.289
-        }
-      },
-      "h2h": []
-    },
-    {
-      "id": 565891,
+      "id": 565901,
       "competition": {
         "code": "BL1",
         "name": "Bundesliga"
       },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 16:30",
-      "utcDate": "2026-12-13T16:30:00Z",
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 14:30",
+      "utcDate": "2026-12-19T14:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3065,87 +940,415 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
+          "previousCompletedMatches": 108,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
       },
       "home": {
-        "id": 2,
-        "name": "TSG 1899 Hoffenheim",
-        "short": "TSG",
+        "id": 16,
+        "name": "FC Augsburg",
+        "short": "FCA",
         "form": [
           "L",
           "W",
-          "L",
-          "L",
-          "D"
+          "W",
+          "W",
+          "L"
         ],
-        "played": 12,
-        "position": 15,
-        "pointsPerGame": 1.08,
-        "venuePlayed": 6,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 12,
-        "venuePointsPerGame": 1.5,
-        "adjustedForm": 0.238,
-        "restDays": 8,
+        "played": 13,
+        "position": 9,
+        "pointsPerGame": 1.38,
+        "venuePlayed": 7,
+        "venueGoalsFor": 14,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1.71,
+        "adjustedForm": 0.569,
+        "restDays": 7,
         "lastMatchCompetition": "Bundesliga",
         "baseline": {
           "played": 34,
-          "pointsPerGame": 1.79,
-          "goalsForPerGame": 1.912,
-          "goalsAgainstPerGame": 1.529
+          "pointsPerGame": 1.26,
+          "goalsForPerGame": 1.324,
+          "goalsAgainstPerGame": 1.794
         }
       },
       "away": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "short": "FCB",
+        "id": 29,
+        "name": "SC Paderborn 07",
+        "short": "SCP",
         "form": [
           "D",
+          "L",
           "W",
-          "D",
-          "D",
-          "W"
+          "L",
+          "L"
         ],
-        "played": 12,
-        "position": 2,
-        "pointsPerGame": 2.17,
+        "played": 13,
+        "position": 15,
+        "pointsPerGame": 1,
         "venuePlayed": 6,
-        "venueGoalsFor": 9,
-        "venueGoalsAgainst": 5,
-        "venuePointsPerGame": 2,
-        "adjustedForm": 0.597,
-        "restDays": 4,
-        "lastMatchCompetition": "UEFA Champions League",
+        "venueGoalsFor": 2,
+        "venueGoalsAgainst": 10,
+        "venuePointsPerGame": 0.5,
+        "adjustedForm": 0.22,
+        "restDays": 7,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": null
+      },
+      "h2h": [
+        "D"
+      ]
+    },
+    {
+      "id": 560692,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "short": "LEE",
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "played": 15,
+        "position": 7,
+        "pointsPerGame": 1.6,
+        "venuePlayed": 7,
+        "venueGoalsFor": 12,
+        "venueGoalsAgainst": 4,
+        "venuePointsPerGame": 2.14,
+        "adjustedForm": 0.593,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
         "baseline": {
-          "played": 34,
-          "pointsPerGame": 2.62,
-          "goalsForPerGame": 3.588,
-          "goalsAgainstPerGame": 1.059
+          "played": 38,
+          "pointsPerGame": 1.24,
+          "goalsForPerGame": 1.289,
+          "goalsAgainstPerGame": 1.474
+        }
+      },
+      "away": {
+        "id": 63,
+        "name": "Fulham FC",
+        "short": "FUL",
+        "form": [
+          "D",
+          "L",
+          "D",
+          "D",
+          "L"
+        ],
+        "played": 15,
+        "position": 16,
+        "pointsPerGame": 0.87,
+        "venuePlayed": 8,
+        "venueGoalsFor": 7,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1,
+        "adjustedForm": 0.187,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.37,
+          "goalsForPerGame": 1.237,
+          "goalsAgainstPerGame": 1.342
         }
       },
       "h2h": [
         "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": 560696,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "short": "MCI",
+        "form": [
+          "D",
+          "D",
+          "W",
+          "D",
+          "D"
+        ],
+        "played": 15,
+        "position": 2,
+        "pointsPerGame": 1.87,
+        "venuePlayed": 8,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 2.13,
+        "adjustedForm": 0.472,
+        "restDays": 6,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 2.05,
+          "goalsForPerGame": 2.026,
+          "goalsAgainstPerGame": 0.921
+        }
+      },
+      "away": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "short": "HUL",
+        "form": [
+          "W",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "played": 15,
+        "position": 6,
+        "pointsPerGame": 1.6,
+        "venuePlayed": 7,
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1.43,
+        "adjustedForm": 0.841,
+        "restDays": 4,
+        "lastMatchCompetition": "Premier League",
+        "baseline": null
+      },
+      "h2h": []
+    },
+    {
+      "id": 560698,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "short": "BOU",
+        "form": [
+          "W",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "played": 15,
+        "position": 11,
+        "pointsPerGame": 1.47,
+        "venuePlayed": 8,
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 6,
+        "venuePointsPerGame": 1.5,
+        "adjustedForm": 0.352,
+        "restDays": 6,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.5,
+          "goalsForPerGame": 1.526,
+          "goalsAgainstPerGame": 1.421
+        }
+      },
+      "away": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "short": "COV",
+        "form": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "played": 15,
+        "position": 15,
+        "pointsPerGame": 1,
+        "venuePlayed": 7,
+        "venueGoalsFor": 4,
+        "venueGoalsAgainst": 16,
+        "venuePointsPerGame": 0.43,
+        "adjustedForm": 0.298,
+        "restDays": 5,
+        "lastMatchCompetition": "Premier League",
+        "baseline": null
+      },
+      "h2h": [
+        "W",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 562013,
+      "competition": {
+        "code": "ELC",
+        "name": "Championship"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 343,
+        "name": "Middlesbrough FC",
+        "short": "MID",
+        "form": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "played": 21,
+        "position": 1,
+        "pointsPerGame": 2,
+        "venuePlayed": 10,
+        "venueGoalsFor": 22,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 2.4,
+        "adjustedForm": 0.658,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 49,
+          "pointsPerGame": 1.65,
+          "goalsForPerGame": 1.49,
+          "goalsAgainstPerGame": 1.02
+        }
+      },
+      "away": {
+        "id": 325,
+        "name": "Portsmouth FC",
+        "short": "POR",
+        "form": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "played": 21,
+        "position": 14,
+        "pointsPerGame": 1.38,
+        "venuePlayed": 10,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 7,
+        "venuePointsPerGame": 1.3,
+        "adjustedForm": 0.341,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.2,
+          "goalsForPerGame": 1.065,
+          "goalsAgainstPerGame": 1.391
+        }
+      },
+      "h2h": [
+        "D",
         "L",
         "L",
         "L"
       ]
     },
     {
-      "id": 558493,
+      "id": 562015,
       "competition": {
-        "code": "SA",
-        "name": "Serie A"
+        "code": "ELC",
+        "name": "Championship"
       },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 17:00",
-      "utcDate": "2026-12-13T17:00:00Z",
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3153,87 +1356,164 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
+          "previousCompletedMatches": 240,
           "dataQuality": "ok",
-          "previousAverageGoals": 1.213
+          "previousAverageGoals": 1.296
         }
       },
       "home": {
-        "id": 112,
-        "name": "Parma Calcio 1913",
-        "short": "PAR",
+        "id": 68,
+        "name": "Norwich City FC",
+        "short": "NOR",
         "form": [
-          "W",
-          "L",
-          "L",
-          "L",
-          "L"
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
         ],
-        "played": 14,
-        "position": 20,
-        "pointsPerGame": 0.57,
-        "venuePlayed": 7,
-        "venueGoalsFor": 5,
-        "venueGoalsAgainst": 13,
-        "venuePointsPerGame": 0.71,
-        "adjustedForm": 0.14,
+        "played": 21,
+        "position": 12,
+        "pointsPerGame": 1.38,
+        "venuePlayed": 10,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 1.4,
+        "adjustedForm": 0.315,
         "restDays": 6,
-        "lastMatchCompetition": "Serie A",
+        "lastMatchCompetition": "Championship",
         "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.18,
-          "goalsForPerGame": 0.737,
-          "goalsAgainstPerGame": 1.211
+          "played": 46,
+          "pointsPerGame": 1.41,
+          "goalsForPerGame": 1.37,
+          "goalsAgainstPerGame": 1.217
         }
       },
       "away": {
-        "id": 99,
-        "name": "ACF Fiorentina",
-        "short": "FIO",
+        "id": 76,
+        "name": "Wolverhampton Wanderers FC",
+        "short": "WOL",
         "form": [
           "W",
           "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "played": 21,
+        "position": 2,
+        "pointsPerGame": 2,
+        "venuePlayed": 10,
+        "venueGoalsFor": 14,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 1.8,
+        "adjustedForm": 0.694,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": null
+      },
+      "h2h": [
+        "L",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": 562017,
+      "competition": {
+        "code": "ELC",
+        "name": "Championship"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 328,
+        "name": "Burnley FC",
+        "short": "BUR",
+        "form": [
           "L",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "played": 21,
+        "position": 23,
+        "pointsPerGame": 0.76,
+        "venuePlayed": 10,
+        "venueGoalsFor": 11,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 0.7,
+        "adjustedForm": 0.294,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": null
+      },
+      "away": {
+        "id": 70,
+        "name": "Stoke City FC",
+        "short": "STK",
+        "form": [
+          "W",
+          "L",
+          "W",
           "L",
           "W"
         ],
-        "played": 14,
-        "position": 16,
-        "pointsPerGame": 0.86,
-        "venuePlayed": 7,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 16,
-        "venuePointsPerGame": 0.86,
-        "adjustedForm": 0.427,
-        "restDays": 5,
-        "lastMatchCompetition": "Serie A",
+        "played": 21,
+        "position": 3,
+        "pointsPerGame": 1.95,
+        "venuePlayed": 10,
+        "venueGoalsFor": 12,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 1.6,
+        "adjustedForm": 0.607,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
         "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.11,
-          "goalsForPerGame": 1.079,
-          "goalsAgainstPerGame": 1.316
+          "played": 46,
+          "pointsPerGame": 1.2,
+          "goalsForPerGame": 1.109,
+          "goalsAgainstPerGame": 1.217
         }
       },
       "h2h": [
         "D",
-        "D",
+        "W",
         "W",
         "D"
       ]
     },
     {
-      "id": 564786,
+      "id": 562018,
       "competition": {
-        "code": "PD",
-        "name": "La Liga"
+        "code": "ELC",
+        "name": "Championship"
       },
-      "day": "sunday",
-      "date": "Sunday 13 Dec, 17:30",
-      "utcDate": "2026-12-13T17:30:00Z",
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3241,35 +1521,842 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 342,
+        "name": "Derby County FC",
+        "short": "DER",
+        "form": [
+          "L",
+          "D",
+          "D",
+          "W",
+          "W"
+        ],
+        "played": 21,
+        "position": 21,
+        "pointsPerGame": 0.86,
+        "venuePlayed": 10,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 0.9,
+        "adjustedForm": 0.584,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.5,
+          "goalsForPerGame": 1.457,
+          "goalsAgainstPerGame": 1.283
+        }
+      },
+      "away": {
+        "id": 1126,
+        "name": "Lincoln City FC",
+        "short": "LIN",
+        "form": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "D"
+        ],
+        "played": 21,
+        "position": 19,
+        "pointsPerGame": 0.95,
+        "venuePlayed": 10,
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 17,
+        "venuePointsPerGame": 1,
+        "adjustedForm": 0.394,
+        "restDays": 6,
+        "lastMatchCompetition": "Championship",
+        "baseline": null
+      },
+      "h2h": []
+    },
+    {
+      "id": 562019,
+      "competition": {
+        "code": "ELC",
+        "name": "Championship"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 404,
+        "name": "Wrexham AFC",
+        "short": "WRE",
+        "form": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "played": 21,
+        "position": 13,
+        "pointsPerGame": 1.38,
+        "venuePlayed": 10,
+        "venueGoalsFor": 16,
+        "venueGoalsAgainst": 9,
+        "venuePointsPerGame": 1.8,
+        "adjustedForm": 0.49,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.54,
+          "goalsForPerGame": 1.5,
+          "goalsAgainstPerGame": 1.413
+        }
+      },
+      "away": {
+        "id": 69,
+        "name": "Queens Park Rangers FC",
+        "short": "QPR",
+        "form": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "played": 21,
+        "position": 9,
+        "pointsPerGame": 1.52,
+        "venuePlayed": 10,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 13,
+        "venuePointsPerGame": 1.3,
+        "adjustedForm": 0.335,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.26,
+          "goalsForPerGame": 1.326,
+          "goalsAgainstPerGame": 1.587
+        }
+      },
+      "h2h": [
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": 562020,
+      "competition": {
+        "code": "ELC",
+        "name": "Championship"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:00",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.595,
+          "avgAwayGoals": 1.23,
+          "completedMatches": 252,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 240,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.296
+        }
+      },
+      "home": {
+        "id": 340,
+        "name": "Southampton FC",
+        "short": "SOU",
+        "form": [
+          "D",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "played": 21,
+        "position": 6,
+        "pointsPerGame": 1.71,
+        "venuePlayed": 10,
+        "venueGoalsFor": 25,
+        "venueGoalsAgainst": 6,
+        "venuePointsPerGame": 2.6,
+        "adjustedForm": 0.299,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 48,
+          "pointsPerGame": 1.75,
+          "goalsForPerGame": 1.75,
+          "goalsAgainstPerGame": 1.188
+        }
+      },
+      "away": {
+        "id": 59,
+        "name": "Blackburn Rovers FC",
+        "short": "BLA",
+        "form": [
+          "W",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "played": 21,
+        "position": 15,
+        "pointsPerGame": 1.38,
+        "venuePlayed": 10,
+        "venueGoalsFor": 12,
+        "venueGoalsAgainst": 18,
+        "venuePointsPerGame": 1,
+        "adjustedForm": 0.362,
+        "restDays": 7,
+        "lastMatchCompetition": "Championship",
+        "baseline": {
+          "played": 46,
+          "pointsPerGame": 1.13,
+          "goalsForPerGame": 0.913,
+          "goalsAgainstPerGame": 1.217
+        }
+      },
+      "h2h": [
+        "W",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "id": 564791,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 15:15",
+      "utcDate": "2026-12-19T15:15:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
       },
       "home": {
+        "id": 95,
+        "name": "Valencia CF",
+        "short": "VAL",
+        "form": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "played": 16,
+        "position": 15,
+        "pointsPerGame": 1.06,
+        "venuePlayed": 8,
+        "venueGoalsFor": 4,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 0.38,
+        "adjustedForm": 0.52,
+        "restDays": 6,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.29,
+          "goalsForPerGame": 1.211,
+          "goalsAgainstPerGame": 1.447
+        }
+      },
+      "away": {
+        "id": 80,
+        "name": "RCD Espanyol de Barcelona",
+        "short": "ESP",
+        "form": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "played": 16,
+        "position": 13,
+        "pointsPerGame": 1.13,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 9,
+        "venuePointsPerGame": 1.38,
+        "adjustedForm": 0.425,
+        "restDays": 4,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.21,
+          "goalsForPerGame": 1.132,
+          "goalsAgainstPerGame": 1.447
+        }
+      },
+      "h2h": [
+        "D",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 558479,
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 17:00",
+      "utcDate": "2026-12-19T17:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.213
+        }
+      },
+      "home": {
+        "id": 98,
+        "name": "AC Milan",
+        "short": "MIL",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "played": 15,
+        "position": 3,
+        "pointsPerGame": 2.27,
+        "venuePlayed": 7,
+        "venueGoalsFor": 19,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 2.57,
+        "adjustedForm": 0.782,
+        "restDays": 5,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.84,
+          "goalsForPerGame": 1.395,
+          "goalsAgainstPerGame": 0.921
+        }
+      },
+      "away": {
+        "id": 7397,
+        "name": "Como 1907",
+        "short": "COM",
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "played": 15,
+        "position": 5,
+        "pointsPerGame": 2.13,
+        "venuePlayed": 8,
+        "venueGoalsFor": 13,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 1.63,
+        "adjustedForm": 0.618,
+        "restDays": 6,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.87,
+          "goalsForPerGame": 1.711,
+          "goalsAgainstPerGame": 0.763
+        }
+      },
+      "h2h": [
+        "W",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "id": 560700,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 17:30",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "short": "LIV",
+        "form": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "played": 15,
+        "position": 4,
+        "pointsPerGame": 1.73,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 7,
+        "venuePointsPerGame": 1.5,
+        "adjustedForm": 0.443,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.58,
+          "goalsForPerGame": 1.658,
+          "goalsAgainstPerGame": 1.395
+        }
+      },
+      "away": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "short": "TOT",
+        "form": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "played": 15,
+        "position": 12,
+        "pointsPerGame": 1.33,
+        "venuePlayed": 7,
+        "venueGoalsFor": 5,
+        "venueGoalsAgainst": 7,
+        "venuePointsPerGame": 1.14,
+        "adjustedForm": 0.423,
+        "restDays": 4,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.08,
+          "goalsForPerGame": 1.263,
+          "goalsAgainstPerGame": 1.5
+        }
+      },
+      "h2h": [
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "id": 565898,
+      "competition": {
+        "code": "BL1",
+        "name": "Bundesliga"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 17:30",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 108,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.618
+        }
+      },
+      "home": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "short": "RBL",
+        "form": [
+          "W",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "played": 13,
+        "position": 5,
+        "pointsPerGame": 1.69,
+        "venuePlayed": 6,
+        "venueGoalsFor": 24,
+        "venueGoalsAgainst": 5,
+        "venuePointsPerGame": 2.5,
+        "adjustedForm": 0.355,
+        "restDays": 7,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 1.91,
+          "goalsForPerGame": 1.941,
+          "goalsAgainstPerGame": 1.382
+        }
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "short": "BVB",
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "played": 13,
+        "position": 1,
+        "pointsPerGame": 2.31,
+        "venuePlayed": 6,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 4,
+        "venuePointsPerGame": 2.33,
+        "adjustedForm": 0.741,
+        "restDays": 7,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 2.15,
+          "goalsForPerGame": 2.059,
+          "goalsAgainstPerGame": 1
+        }
+      },
+      "h2h": [
+        "L",
+        "W",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": 564792,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 17:30",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.347
+        }
+      },
+      "home": {
+        "id": 79,
+        "name": "CA Osasuna",
+        "short": "OSA",
+        "form": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "played": 16,
+        "position": 12,
+        "pointsPerGame": 1.19,
+        "venuePlayed": 8,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 4,
+        "venuePointsPerGame": 1.88,
+        "adjustedForm": 0.446,
+        "restDays": 5,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.11,
+          "goalsForPerGame": 1.158,
+          "goalsAgainstPerGame": 1.316
+        }
+      },
+      "away": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "short": "VIL",
+        "form": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "played": 16,
+        "position": 8,
+        "pointsPerGame": 1.5,
+        "venuePlayed": 8,
+        "venueGoalsFor": 13,
+        "venueGoalsAgainst": 12,
+        "venuePointsPerGame": 1.38,
+        "adjustedForm": 0.776,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.89,
+          "goalsForPerGame": 1.895,
+          "goalsAgainstPerGame": 1.211
+        }
+      },
+      "h2h": [
+        "D",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "id": 558481,
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 19:45",
+      "utcDate": "2026-12-19T19:45:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.213
+        }
+      },
+      "home": {
+        "id": 100,
+        "name": "AS Roma",
+        "short": "ROM",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "played": 15,
+        "position": 4,
+        "pointsPerGame": 2.2,
+        "venuePlayed": 7,
+        "venueGoalsFor": 21,
+        "venueGoalsAgainst": 5,
+        "venuePointsPerGame": 2.71,
+        "adjustedForm": 0.457,
+        "restDays": 6,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.92,
+          "goalsForPerGame": 1.553,
+          "goalsAgainstPerGame": 0.816
+        }
+      },
+      "away": {
+        "id": 109,
+        "name": "Juventus FC",
+        "short": "JUV",
+        "form": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "played": 15,
+        "position": 7,
+        "pointsPerGame": 1.6,
+        "venuePlayed": 7,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 1.14,
+        "adjustedForm": 0.386,
+        "restDays": 5,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.82,
+          "goalsForPerGame": 1.605,
+          "goalsAgainstPerGame": 0.895
+        }
+      },
+      "h2h": [
+        "D",
+        "D",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "id": 564793,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "saturday",
+      "date": "Saturday 19 Dec, 20:00",
+      "utcDate": "2026-12-19T20:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.347
+        }
+      },
+      "home": {
+        "id": 81,
+        "name": "FC Barcelona",
+        "short": "FCB",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "played": 17,
+        "position": 1,
+        "pointsPerGame": 2.82,
+        "venuePlayed": 9,
+        "venueGoalsFor": 33,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 2.67,
+        "adjustedForm": 0.934,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 2.47,
+          "goalsForPerGame": 2.5,
+          "goalsAgainstPerGame": 0.947
+        }
+      },
+      "away": {
         "id": 92,
         "name": "Real Sociedad de Fútbol",
         "short": "RSO",
         "form": [
-          "W",
           "L",
           "L",
           "L",
-          "L"
+          "L",
+          "W"
         ],
-        "played": 16,
+        "played": 17,
         "position": 6,
-        "pointsPerGame": 1.38,
+        "pointsPerGame": 1.47,
         "venuePlayed": 8,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 15,
-        "venuePointsPerGame": 1.63,
-        "adjustedForm": 0.138,
-        "restDays": 8,
+        "venueGoalsFor": 16,
+        "venueGoalsAgainst": 19,
+        "venuePointsPerGame": 1.13,
+        "adjustedForm": 0.231,
+        "restDays": 6,
         "lastMatchCompetition": "Primera Division",
         "baseline": {
           "played": 38,
@@ -3278,50 +2365,22 @@
           "goalsAgainstPerGame": 1.605
         }
       },
-      "away": {
-        "id": 82,
-        "name": "Getafe CF",
-        "short": "GET",
-        "form": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "L"
-        ],
-        "played": 15,
-        "position": 17,
-        "pointsPerGame": 0.87,
-        "venuePlayed": 7,
-        "venueGoalsFor": 0,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 0.14,
-        "adjustedForm": 0.22,
-        "restDays": 7,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.34,
-          "goalsForPerGame": 0.842,
-          "goalsAgainstPerGame": 1
-        }
-      },
       "h2h": [
-        "D",
         "L",
+        "W",
         "W",
         "L"
       ]
     },
     {
-      "id": 565885,
+      "id": 558484,
       "competition": {
-        "code": "BL1",
-        "name": "Bundesliga"
+        "code": "SA",
+        "name": "Serie A"
       },
       "day": "sunday",
-      "date": "Sunday 13 Dec, 18:30",
-      "utcDate": "2026-12-13T18:30:00Z",
+      "date": "Sunday 20 Dec, 11:30",
+      "utcDate": "2026-12-20T11:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3329,87 +2388,165 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 2.083,
-          "avgAwayGoals": 1.343,
-          "completedMatches": 108,
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 99,
+          "previousCompletedMatches": 140,
           "dataQuality": "ok",
-          "previousAverageGoals": 1.618
+          "previousAverageGoals": 1.213
         }
       },
       "home": {
-        "id": 12,
-        "name": "SV Werder Bremen",
-        "short": "SVW",
+        "id": 99,
+        "name": "ACF Fiorentina",
+        "short": "FIO",
         "form": [
-          "W",
+          "D",
+          "L",
           "L",
           "W",
-          "D",
           "L"
         ],
-        "played": 12,
-        "position": 6,
-        "pointsPerGame": 1.58,
-        "venuePlayed": 6,
-        "venueGoalsFor": 17,
-        "venueGoalsAgainst": 8,
-        "venuePointsPerGame": 2.33,
-        "adjustedForm": 0.387,
-        "restDays": 8,
-        "lastMatchCompetition": "Bundesliga",
+        "played": 15,
+        "position": 16,
+        "pointsPerGame": 0.8,
+        "venuePlayed": 7,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 14,
+        "venuePointsPerGame": 0.86,
+        "adjustedForm": 0.264,
+        "restDays": 6,
+        "lastMatchCompetition": "Serie A",
         "baseline": {
-          "played": 34,
-          "pointsPerGame": 0.94,
-          "goalsForPerGame": 1.088,
-          "goalsAgainstPerGame": 1.765
+          "played": 38,
+          "pointsPerGame": 1.11,
+          "goalsForPerGame": 1.079,
+          "goalsAgainstPerGame": 1.316
         }
       },
       "away": {
-        "id": 3,
-        "name": "Bayer 04 Leverkusen",
-        "short": "B04",
+        "id": 103,
+        "name": "Bologna FC 1909",
+        "short": "BOL",
+        "form": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "L"
+        ],
+        "played": 15,
+        "position": 8,
+        "pointsPerGame": 1.47,
+        "venuePlayed": 8,
+        "venueGoalsFor": 11,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1.63,
+        "adjustedForm": 0.487,
+        "restDays": 7,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.47,
+          "goalsForPerGame": 1.289,
+          "goalsAgainstPerGame": 1.211
+        }
+      },
+      "h2h": [
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 564795,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 13:00",
+      "utcDate": "2026-12-20T13:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.347
+        }
+      },
+      "home": {
+        "id": 87,
+        "name": "Rayo Vallecano de Madrid",
+        "short": "RAY",
         "form": [
           "L",
           "W",
           "W",
-          "W",
-          "W"
+          "L",
+          "L"
         ],
-        "played": 12,
-        "position": 3,
-        "pointsPerGame": 2.08,
-        "venuePlayed": 6,
-        "venueGoalsFor": 12,
-        "venueGoalsAgainst": 13,
-        "venuePointsPerGame": 1.67,
-        "adjustedForm": 0.813,
-        "restDays": 8,
-        "lastMatchCompetition": "Bundesliga",
+        "played": 16,
+        "position": 14,
+        "pointsPerGame": 1.13,
+        "venuePlayed": 8,
+        "venueGoalsFor": 11,
+        "venueGoalsAgainst": 14,
+        "venuePointsPerGame": 1.63,
+        "adjustedForm": 0.355,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
         "baseline": {
-          "played": 34,
-          "pointsPerGame": 1.74,
-          "goalsForPerGame": 2,
-          "goalsAgainstPerGame": 1.382
+          "played": 38,
+          "pointsPerGame": 1.32,
+          "goalsForPerGame": 1.079,
+          "goalsAgainstPerGame": 1.158
         }
       },
-      "h2h": [
-        "D",
-        "W",
-        "D",
-        "L"
-      ]
+      "away": {
+        "id": 84,
+        "name": "Málaga CF",
+        "short": "MAL",
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "played": 16,
+        "position": 20,
+        "pointsPerGame": 0.31,
+        "venuePlayed": 8,
+        "venueGoalsFor": 4,
+        "venueGoalsAgainst": 18,
+        "venuePointsPerGame": 0.25,
+        "adjustedForm": 0,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": null
+      },
+      "h2h": []
     },
     {
-      "id": 560683,
+      "id": 560693,
       "competition": {
         "code": "PL",
         "name": "Premier League"
       },
       "day": "sunday",
-      "date": "Sunday 13 Dec, 19:00",
-      "utcDate": "2026-12-13T19:00:00Z",
+      "date": "Sunday 20 Dec, 14:00",
+      "utcDate": "2026-12-20T14:00:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3417,16 +2554,213 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.557,
-          "avgAwayGoals": 1.193,
-          "completedMatches": 140,
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 129,
+          "previousCompletedMatches": 140,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
       },
       "home": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "short": "BHA",
+        "form": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "W"
+        ],
+        "played": 15,
+        "position": 3,
+        "pointsPerGame": 1.8,
+        "venuePlayed": 7,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 3,
+        "venuePointsPerGame": 2.29,
+        "adjustedForm": 0.383,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.39,
+          "goalsForPerGame": 1.368,
+          "goalsAgainstPerGame": 1.211
+        }
+      },
+      "away": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "short": "IPS",
+        "form": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "L"
+        ],
+        "played": 15,
+        "position": 18,
+        "pointsPerGame": 0.8,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 19,
+        "venuePointsPerGame": 0.5,
+        "adjustedForm": 0.056,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": null
+      },
+      "h2h": [
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 560694,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 14:00",
+      "utcDate": "2026-12-20T14:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 351,
+        "name": "Nottingham Forest FC",
+        "short": "NOT",
+        "form": [
+          "L",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "played": 15,
+        "position": 14,
+        "pointsPerGame": 1,
+        "venuePlayed": 7,
+        "venueGoalsFor": 6,
+        "venueGoalsAgainst": 6,
+        "venuePointsPerGame": 1.14,
+        "adjustedForm": 0.395,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.16,
+          "goalsForPerGame": 1.263,
+          "goalsAgainstPerGame": 1.342
+        }
+      },
+      "away": {
+        "id": 62,
+        "name": "Everton FC",
+        "short": "EVE",
+        "form": [
+          "L",
+          "D",
+          "L",
+          "D",
+          "L"
+        ],
+        "played": 15,
+        "position": 13,
+        "pointsPerGame": 1.2,
+        "venuePlayed": 8,
+        "venueGoalsFor": 6,
+        "venueGoalsAgainst": 13,
+        "venuePointsPerGame": 0.75,
+        "adjustedForm": 0.127,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.29,
+          "goalsForPerGame": 1.237,
+          "goalsAgainstPerGame": 1.316
+        }
+      },
+      "h2h": [
+        "W",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": 560697,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 14:00",
+      "utcDate": "2026-12-20T14:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "short": "SUN",
+        "form": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "D"
+        ],
+        "played": 15,
+        "position": 17,
+        "pointsPerGame": 0.87,
+        "venuePlayed": 7,
+        "venueGoalsFor": 4,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1.14,
+        "adjustedForm": 0.356,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.42,
+          "goalsForPerGame": 1.105,
+          "goalsAgainstPerGame": 1.263
+        }
+      },
+      "away": {
         "id": 354,
         "name": "Crystal Palace FC",
         "short": "CRY",
@@ -3434,18 +2768,18 @@
           "L",
           "L",
           "L",
-          "L",
-          "D"
+          "D",
+          "W"
         ],
-        "played": 14,
+        "played": 15,
         "position": 20,
-        "pointsPerGame": 0.57,
-        "venuePlayed": 6,
+        "pointsPerGame": 0.73,
+        "venuePlayed": 8,
         "venueGoalsFor": 9,
-        "venueGoalsAgainst": 16,
-        "venuePointsPerGame": 0.5,
-        "adjustedForm": 0.085,
-        "restDays": 8,
+        "venueGoalsAgainst": 19,
+        "venuePointsPerGame": 0.63,
+        "adjustedForm": 0.304,
+        "restDays": 6,
         "lastMatchCompetition": "Premier League",
         "baseline": {
           "played": 38,
@@ -3454,27 +2788,424 @@
           "goalsAgainstPerGame": 1.342
         }
       },
+      "h2h": [
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 558487,
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 14:00",
+      "utcDate": "2026-12-20T14:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.213
+        }
+      },
+      "home": {
+        "id": 586,
+        "name": "Torino FC",
+        "short": "TOR",
+        "form": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "D"
+        ],
+        "played": 15,
+        "position": 13,
+        "pointsPerGame": 1.07,
+        "venuePlayed": 7,
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 13,
+        "venuePointsPerGame": 1,
+        "adjustedForm": 0.213,
+        "restDays": 7,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.18,
+          "goalsForPerGame": 1.158,
+          "goalsAgainstPerGame": 1.658
+        }
+      },
       "away": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "short": "MUN",
+        "id": 104,
+        "name": "Cagliari Calcio",
+        "short": "CAG",
+        "form": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "played": 15,
+        "position": 12,
+        "pointsPerGame": 1.13,
+        "venuePlayed": 8,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 16,
+        "venuePointsPerGame": 1.13,
+        "adjustedForm": 0.227,
+        "restDays": 8,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.13,
+          "goalsForPerGame": 1.053,
+          "goalsAgainstPerGame": 1.395
+        }
+      },
+      "h2h": [
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": 558488,
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 14:00",
+      "utcDate": "2026-12-20T14:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.213
+        }
+      },
+      "home": {
+        "id": 454,
+        "name": "Venezia FC",
+        "short": "VEN",
+        "form": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "played": 15,
+        "position": 19,
+        "pointsPerGame": 0.73,
+        "venuePlayed": 8,
+        "venueGoalsFor": 7,
+        "venueGoalsAgainst": 12,
+        "venuePointsPerGame": 1.25,
+        "adjustedForm": 0.472,
+        "restDays": 8,
+        "lastMatchCompetition": "Serie A",
+        "baseline": null
+      },
+      "away": {
+        "id": 5911,
+        "name": "AC Monza",
+        "short": "MON",
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "played": 15,
+        "position": 14,
+        "pointsPerGame": 1.07,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 21,
+        "venuePointsPerGame": 0.5,
+        "adjustedForm": 0.669,
+        "restDays": 5,
+        "lastMatchCompetition": "Serie A",
+        "baseline": null
+      },
+      "h2h": [
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 565897,
+      "competition": {
+        "code": "BL1",
+        "name": "Bundesliga"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 14:30",
+      "utcDate": "2026-12-20T14:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 108,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.618
+        }
+      },
+      "home": {
+        "id": 17,
+        "name": "SC Freiburg",
+        "short": "SCF",
+        "form": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
+        ],
+        "played": 13,
+        "position": 3,
+        "pointsPerGame": 2.08,
+        "venuePlayed": 7,
+        "venueGoalsFor": 17,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 2,
+        "adjustedForm": 0.679,
+        "restDays": 7,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 1.38,
+          "goalsForPerGame": 1.5,
+          "goalsAgainstPerGame": 1.676
+        }
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "short": "VFB",
+        "form": [
+          "W",
+          "D",
+          "D",
+          "L",
+          "W"
+        ],
+        "played": 13,
+        "position": 10,
+        "pointsPerGame": 1.31,
+        "venuePlayed": 7,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 1,
+        "adjustedForm": 0.477,
+        "restDays": 8,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 1.82,
+          "goalsForPerGame": 2.088,
+          "goalsAgainstPerGame": 1.441
+        }
+      },
+      "h2h": [
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": 564794,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 15:15",
+      "utcDate": "2026-12-20T15:15:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.347
+        }
+      },
+      "home": {
+        "id": 558,
+        "name": "RC Celta de Vigo",
+        "short": "CEL",
         "form": [
           "D",
           "L",
           "L",
           "L",
+          "D"
+        ],
+        "played": 16,
+        "position": 16,
+        "pointsPerGame": 0.88,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1.13,
+        "adjustedForm": 0.124,
+        "restDays": 5,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.42,
+          "goalsForPerGame": 1.395,
+          "goalsAgainstPerGame": 1.263
+        }
+      },
+      "away": {
+        "id": 78,
+        "name": "Club Atlético de Madrid",
+        "short": "ATL",
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "D"
+        ],
+        "played": 17,
+        "position": 3,
+        "pointsPerGame": 2.06,
+        "venuePlayed": 9,
+        "venueGoalsFor": 18,
+        "venueGoalsAgainst": 9,
+        "venuePointsPerGame": 2.33,
+        "adjustedForm": 0.356,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.82,
+          "goalsForPerGame": 1.632,
+          "goalsAgainstPerGame": 1.158
+        }
+      },
+      "h2h": [
+        "L",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "id": 560699,
+      "competition": {
+        "code": "PL",
+        "name": "Premier League"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 16:30",
+      "utcDate": "2026-12-20T16:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.553,
+          "avgAwayGoals": 1.24,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.375
+        }
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "short": "ARS",
+        "form": [
+          "D",
+          "D",
+          "D",
+          "D",
           "W"
         ],
-        "played": 14,
-        "position": 19,
-        "pointsPerGame": 0.79,
+        "played": 15,
+        "position": 1,
+        "pointsPerGame": 2.27,
         "venuePlayed": 7,
-        "venueGoalsFor": 5,
-        "venueGoalsAgainst": 14,
-        "venuePointsPerGame": 0.43,
-        "adjustedForm": 0.289,
-        "restDays": 4,
-        "lastMatchCompetition": "UEFA Champions League",
+        "venueGoalsFor": 16,
+        "venueGoalsAgainst": 5,
+        "venuePointsPerGame": 2.71,
+        "adjustedForm": 0.509,
+        "restDays": 7,
+        "lastMatchCompetition": "Premier League",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 2.24,
+          "goalsForPerGame": 1.868,
+          "goalsAgainstPerGame": 0.711
+        }
+      },
+      "away": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "short": "MUN",
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "played": 15,
+        "position": 19,
+        "pointsPerGame": 0.73,
+        "venuePlayed": 8,
+        "venueGoalsFor": 6,
+        "venueGoalsAgainst": 16,
+        "venuePointsPerGame": 0.38,
+        "adjustedForm": 0.211,
+        "restDays": 6,
+        "lastMatchCompetition": "Premier League",
         "baseline": {
           "played": 38,
           "pointsPerGame": 1.87,
@@ -3485,19 +3216,18 @@
       "h2h": [
         "D",
         "W",
-        "L",
         "L"
       ]
     },
     {
-      "id": 558489,
+      "id": 565900,
       "competition": {
-        "code": "SA",
-        "name": "Serie A"
+        "code": "BL1",
+        "name": "Bundesliga"
       },
       "day": "sunday",
-      "date": "Sunday 13 Dec, 19:45",
-      "utcDate": "2026-12-13T19:45:00Z",
+      "date": "Sunday 20 Dec, 16:30",
+      "utcDate": "2026-12-20T16:30:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3505,36 +3235,498 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.7,
-          "avgAwayGoals": 1.393,
-          "completedMatches": 140,
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 130,
+          "previousCompletedMatches": 108,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.618
+        }
+      },
+      "home": {
+        "id": 28,
+        "name": "1. FC Union Berlin",
+        "short": "UNB",
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "played": 13,
+        "position": 17,
+        "pointsPerGame": 0.54,
+        "venuePlayed": 7,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 14,
+        "venuePointsPerGame": 0.86,
+        "adjustedForm": 0,
+        "restDays": 8,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 1.15,
+          "goalsForPerGame": 1.294,
+          "goalsAgainstPerGame": 1.706
+        }
+      },
+      "away": {
+        "id": 2,
+        "name": "TSG 1899 Hoffenheim",
+        "short": "TSG",
+        "form": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "W"
+        ],
+        "played": 13,
+        "position": 13,
+        "pointsPerGame": 1.23,
+        "venuePlayed": 6,
+        "venueGoalsFor": 6,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 0.67,
+        "adjustedForm": 0.493,
+        "restDays": 7,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 1.79,
+          "goalsForPerGame": 1.912,
+          "goalsAgainstPerGame": 1.529
+        }
+      },
+      "h2h": [
+        "W",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": 558485,
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 17:00",
+      "utcDate": "2026-12-20T17:00:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
       },
       "home": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "short": "NAP",
+        "id": 107,
+        "name": "Genoa CFC",
+        "short": "GEN",
+        "form": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "played": 15,
+        "position": 11,
+        "pointsPerGame": 1.13,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 12,
+        "venuePointsPerGame": 1.38,
+        "adjustedForm": 0.221,
+        "restDays": 5,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.08,
+          "goalsForPerGame": 1.079,
+          "goalsAgainstPerGame": 1.342
+        }
+      },
+      "away": {
+        "id": 115,
+        "name": "Udinese Calcio",
+        "short": "UDI",
         "form": [
           "L",
           "D",
           "W",
-          "D",
+          "L",
           "L"
         ],
-        "played": 14,
-        "position": 9,
-        "pointsPerGame": 1.36,
+        "played": 15,
+        "position": 20,
+        "pointsPerGame": 0.6,
         "venuePlayed": 7,
-        "venueGoalsFor": 10,
-        "venueGoalsAgainst": 7,
-        "venuePointsPerGame": 1.57,
-        "adjustedForm": 0.314,
-        "restDays": 4,
-        "lastMatchCompetition": "UEFA Champions League",
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 16,
+        "venuePointsPerGame": 0.71,
+        "adjustedForm": 0.229,
+        "restDays": 8,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.32,
+          "goalsForPerGame": 1.184,
+          "goalsAgainstPerGame": 1.263
+        }
+      },
+      "h2h": [
+        "W",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "id": 564789,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 17:30",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.347
+        }
+      },
+      "home": {
+        "id": 82,
+        "name": "Getafe CF",
+        "short": "GET",
+        "form": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "played": 16,
+        "position": 18,
+        "pointsPerGame": 0.81,
+        "venuePlayed": 8,
+        "venueGoalsFor": 8,
+        "venueGoalsAgainst": 10,
+        "venuePointsPerGame": 1.5,
+        "adjustedForm": 0.061,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.34,
+          "goalsForPerGame": 0.842,
+          "goalsAgainstPerGame": 1
+        }
+      },
+      "away": {
+        "id": 88,
+        "name": "Levante UD",
+        "short": "LEV",
+        "form": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "played": 16,
+        "position": 17,
+        "pointsPerGame": 0.81,
+        "venuePlayed": 8,
+        "venueGoalsFor": 4,
+        "venueGoalsAgainst": 11,
+        "venuePointsPerGame": 0.5,
+        "adjustedForm": 0.177,
+        "restDays": 8,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.11,
+          "goalsForPerGame": 1.237,
+          "goalsAgainstPerGame": 1.605
+        }
+      },
+      "h2h": [
+        "W",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "id": 564790,
+      "competition": {
+        "code": "PD",
+        "name": "La Liga"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 17:30",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 151,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.347
+        }
+      },
+      "home": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "short": "ALA",
+        "form": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "played": 16,
+        "position": 9,
+        "pointsPerGame": 1.31,
+        "venuePlayed": 8,
+        "venueGoalsFor": 16,
+        "venueGoalsAgainst": 9,
+        "venuePointsPerGame": 1.75,
+        "adjustedForm": 0.582,
+        "restDays": 8,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.13,
+          "goalsForPerGame": 1.158,
+          "goalsAgainstPerGame": 1.474
+        }
+      },
+      "away": {
+        "id": 285,
+        "name": "Elche CF",
+        "short": "ELC",
+        "form": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "played": 16,
+        "position": 19,
+        "pointsPerGame": 0.75,
+        "venuePlayed": 8,
+        "venueGoalsFor": 11,
+        "venueGoalsAgainst": 9,
+        "venuePointsPerGame": 1.25,
+        "adjustedForm": 0.139,
+        "restDays": 8,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.13,
+          "goalsForPerGame": 1.289,
+          "goalsAgainstPerGame": 1.5
+        }
+      },
+      "h2h": [
+        "W",
+        "L",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "id": 565893,
+      "competition": {
+        "code": "BL1",
+        "name": "Bundesliga"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 18:30",
+      "utcDate": "2026-12-20T18:30:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 2.077,
+          "avgAwayGoals": 1.419,
+          "completedMatches": 117,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 108,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.618
+        }
+      },
+      "home": {
+        "id": 6,
+        "name": "FC Schalke 04",
+        "short": "S04",
+        "form": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "played": 13,
+        "position": 16,
+        "pointsPerGame": 0.77,
+        "venuePlayed": 6,
+        "venueGoalsFor": 0,
+        "venueGoalsAgainst": 4,
+        "venuePointsPerGame": 0.5,
+        "adjustedForm": 0.304,
+        "restDays": 8,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": null
+      },
+      "away": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "form": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "D"
+        ],
+        "played": 13,
+        "position": 18,
+        "pointsPerGame": 0.46,
+        "venuePlayed": 7,
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 21,
+        "venuePointsPerGame": 0.57,
+        "adjustedForm": 0.152,
+        "restDays": 8,
+        "lastMatchCompetition": "Bundesliga",
+        "baseline": {
+          "played": 34,
+          "pointsPerGame": 1.12,
+          "goalsForPerGame": 1.235,
+          "goalsAgainstPerGame": 1.559
+        }
+      },
+      "h2h": [
+        "L",
+        "L",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": 558483,
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "day": "sunday",
+      "date": "Sunday 20 Dec, 19:45",
+      "utcDate": "2026-12-20T19:45:00Z",
+      "venue": "Venue TBC",
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "model": {
+        "version": 2,
+        "league": {
+          "avgHomeGoals": 1.687,
+          "avgAwayGoals": 1.38,
+          "completedMatches": 150,
+          "seasonStartYear": 2026,
+          "previousCompletedMatches": 140,
+          "dataQuality": "ok",
+          "previousAverageGoals": 1.213
+        }
+      },
+      "home": {
+        "id": 102,
+        "name": "Atalanta BC",
+        "short": "ATA",
+        "form": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "played": 15,
+        "position": 9,
+        "pointsPerGame": 1.47,
+        "venuePlayed": 8,
+        "venueGoalsFor": 18,
+        "venueGoalsAgainst": 15,
+        "venuePointsPerGame": 1.75,
+        "adjustedForm": 0.708,
+        "restDays": 6,
+        "lastMatchCompetition": "Serie A",
+        "baseline": {
+          "played": 38,
+          "pointsPerGame": 1.55,
+          "goalsForPerGame": 1.342,
+          "goalsAgainstPerGame": 0.947
+        }
+      },
+      "away": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "short": "NAP",
+        "form": [
+          "D",
+          "W",
+          "D",
+          "L",
+          "D"
+        ],
+        "played": 15,
+        "position": 10,
+        "pointsPerGame": 1.33,
+        "venuePlayed": 7,
+        "venueGoalsFor": 9,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 1.14,
+        "adjustedForm": 0.37,
+        "restDays": 7,
+        "lastMatchCompetition": "Serie A",
         "baseline": {
           "played": 38,
           "pointsPerGame": 2,
@@ -3542,49 +3734,22 @@
           "goalsAgainstPerGame": 0.947
         }
       },
-      "away": {
-        "id": 98,
-        "name": "AC Milan",
-        "short": "MIL",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "played": 14,
-        "position": 4,
-        "pointsPerGame": 2.36,
-        "venuePlayed": 7,
-        "venueGoalsFor": 11,
-        "venueGoalsAgainst": 6,
-        "venuePointsPerGame": 2.14,
-        "adjustedForm": 0.965,
-        "restDays": 7,
-        "lastMatchCompetition": "Serie A",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.84,
-          "goalsForPerGame": 1.395,
-          "goalsAgainstPerGame": 0.921
-        }
-      },
       "h2h": [
         "W",
+        "L",
         "L",
         "W"
       ]
     },
     {
-      "id": 564780,
+      "id": 564796,
       "competition": {
         "code": "PD",
         "name": "La Liga"
       },
       "day": "sunday",
-      "date": "Sunday 13 Dec, 20:00",
-      "utcDate": "2026-12-13T20:00:00Z",
+      "date": "Sunday 20 Dec, 20:00",
+      "utcDate": "2026-12-20T20:00:00Z",
       "venue": "Venue TBC",
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
@@ -3592,36 +3757,59 @@
       "model": {
         "version": 2,
         "league": {
-          "avgHomeGoals": 1.629,
-          "avgAwayGoals": 1.411,
-          "completedMatches": 151,
+          "avgHomeGoals": 1.623,
+          "avgAwayGoals": 1.432,
+          "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 141,
+          "previousCompletedMatches": 151,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
       },
       "home": {
-        "id": 86,
-        "name": "Real Madrid CF",
-        "short": "RMA",
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "short": "DEP",
         "form": [
-          "W",
-          "W",
+          "D",
+          "L",
           "L",
           "W",
           "D"
         ],
         "played": 16,
+        "position": 11,
+        "pointsPerGame": 1.19,
+        "venuePlayed": 8,
+        "venueGoalsFor": 10,
+        "venueGoalsAgainst": 12,
+        "venuePointsPerGame": 1.25,
+        "adjustedForm": 0.354,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
+        "baseline": null
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "short": "RMA",
+        "form": [
+          "W",
+          "L",
+          "W",
+          "D",
+          "W"
+        ],
+        "played": 17,
         "position": 2,
-        "pointsPerGame": 2.31,
-        "venuePlayed": 7,
-        "venueGoalsFor": 20,
-        "venueGoalsAgainst": 6,
-        "venuePointsPerGame": 2.57,
-        "adjustedForm": 0.596,
-        "restDays": 4,
-        "lastMatchCompetition": "UEFA Champions League",
+        "pointsPerGame": 2.35,
+        "venuePlayed": 9,
+        "venueGoalsFor": 19,
+        "venueGoalsAgainst": 8,
+        "venuePointsPerGame": 2.11,
+        "adjustedForm": 0.648,
+        "restDays": 7,
+        "lastMatchCompetition": "Primera Division",
         "baseline": {
           "played": 38,
           "pointsPerGame": 2.26,
@@ -3629,40 +3817,7 @@
           "goalsAgainstPerGame": 0.921
         }
       },
-      "away": {
-        "id": 79,
-        "name": "CA Osasuna",
-        "short": "OSA",
-        "form": [
-          "L",
-          "D",
-          "W",
-          "D",
-          "W"
-        ],
-        "played": 15,
-        "position": 11,
-        "pointsPerGame": 1.27,
-        "venuePlayed": 7,
-        "venueGoalsFor": 8,
-        "venueGoalsAgainst": 20,
-        "venuePointsPerGame": 0.57,
-        "adjustedForm": 0.512,
-        "restDays": 7,
-        "lastMatchCompetition": "Primera Division",
-        "baseline": {
-          "played": 38,
-          "pointsPerGame": 1.11,
-          "goalsForPerGame": 1.158,
-          "goalsAgainstPerGame": 1.316
-        }
-      },
-      "h2h": [
-        "W",
-        "D",
-        "W",
-        "L"
-      ]
+      "h2h": []
     }
   ]
 }
