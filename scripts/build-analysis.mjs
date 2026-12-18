@@ -1,21 +1,23 @@
 import { readFile, writeFile } from "node:fs/promises";
-import vm from "node:vm";
+import { isOfficialSnapshot, loadPredict, londonDay, londonHour, officialSnapshotFor, predictedOutcome, rankFixtures, strategySelections, weekendStarting } from "./prediction-snapshot.mjs";
 
 const history = JSON.parse(await readFile("history.json", "utf8"));
-const appSource = await readFile("app.js", "utf8");
-const modelSource = appSource.split('document.querySelectorAll("[data-filter]")')[0];
-const context = {};
-vm.runInNewContext(`${modelSource}\nthis.__predict = predict;`, context);
-const predict = context.__predict;
-
-const predictedOutcome = prediction => ["home", "draw", "away"]
-  .sort((a, b) => prediction.probabilities[b] - prediction.probabilities[a])[0];
+const predict = loadPredict(await readFile("app.js", "utf8"));
 
 const auditedFixtures = (history.fixtures ?? []).filter(fixture => fixture.predictionBatch);
-const batches = [...new Set(auditedFixtures.map(fixture => fixture.predictionBatch))].sort((a, b) => new Date(a) - new Date(b));
+// Scoring is by UK weekend, not by batch: the first snapshot frozen before
+// first kick-off is the weekend's one official record (see
+// prediction-snapshot.mjs), and later refreshes never replace it. Weekends
+// with no snapshot predate freezing and are reconstructed from saved inputs
+// with the current model, labelled as such. A weekend whose only snapshot
+// was frozen at/after kick-off is labelled "late" and excluded from overall
+// scoring instead of passing as a pre-kick-off record.
+const snapshots = history.snapshots ?? [];
+const weekends = [...new Set([
+  ...auditedFixtures.map(fixture => weekendStarting(fixture.utcDate)),
+  ...snapshots.map(snapshot => snapshot.weekendStarting).filter(Boolean),
+])].sort();
 
-const londonDay = utcDate => new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", weekday: "long" }).format(new Date(utcDate)).toLowerCase();
-const londonHour = utcDate => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", hour12: false }).format(new Date(utcDate)).slice(0, 2));
 const kickoffBand = utcDate => londonHour(utcDate) < 14 ? "early_before_1400" : londonHour(utcDate) < 17 ? "afternoon_1400_1659" : "evening_1700_plus";
 
 function makePicks(ranked, limit) {
@@ -51,8 +53,8 @@ function makePicks(ranked, limit) {
   });
 }
 
-function makeMarketPicks(ranked, market, day, limit) {
-  const selected = ranked
+function makeMarketPicks(ranked, market, day, limit, presorted = false) {
+  const selected = presorted ? ranked : ranked
     .filter(({ fixture }) => !day || londonDay(fixture.utcDate) === day)
     .sort((a, b) => b.prediction.goalMarkets[market] - a.prediction.goalMarkets[market] || new Date(a.fixture.utcDate) - new Date(b.fixture.utcDate));
   return makePicks(selected, limit).map(pick => {
@@ -75,27 +77,64 @@ function strategySummary(picks) {
   return { picks, settled: settledPicks.length, pending: picks.length - settledPicks.length, correct, accuracy: Number((correct / Math.max(1, settledPicks.length) * 100).toFixed(1)), averageConfidence: Number((picks.reduce((sum, pick) => sum + pick.confidence, 0) / Math.max(1, picks.length)).toFixed(1)) };
 }
 
-const weeks = batches.map(batch => {
-  const ranked = auditedFixtures
-    .filter(fixture => fixture.predictionBatch === batch)
-    .map(fixture => ({ fixture, prediction: predict(fixture) }))
-    .sort((a, b) => b.prediction.confidence - a.prediction.confidence || new Date(a.fixture.utcDate) - new Date(b.fixture.utcDate));
-  const picks = makePicks(ranked, 10);
-  const filteredPicks = makePicks(ranked.filter(({ fixture, prediction }) => londonHour(fixture.utcDate) >= 14 && predictedOutcome(prediction) !== "away"), 10);
-  const marginPicks = makePicks([...ranked].sort((a, b) => (b.prediction.confidence * 0.7 + b.prediction.outcomeMargin * 0.3) - (a.prediction.confidence * 0.7 + a.prediction.outcomeMargin * 0.3)), 10);
-  const saturdayPicks = makePicks(ranked.filter(({ fixture }) => londonDay(fixture.utcDate) === "saturday"), 5);
-  const sundayPicks = makePicks(ranked.filter(({ fixture }) => londonDay(fixture.utcDate) === "sunday"), 5);
-  const over25Picks = makeMarketPicks(ranked, "over25", null, 10);
-  const over25SaturdayPicks = makeMarketPicks(ranked, "over25", "saturday", 5);
-  const over25SundayPicks = makeMarketPicks(ranked, "over25", "sunday", 5);
-  const bttsPicks = makeMarketPicks(ranked, "btts", null, 10);
-  const bttsSaturdayPicks = makeMarketPicks(ranked, "btts", "saturday", 5);
-  const bttsSundayPicks = makeMarketPicks(ranked, "btts", "sunday", 5);
+const weeks = weekends.map(weekend => {
+  const weekendFixtures = auditedFixtures.filter(fixture => weekendStarting(fixture.utcDate) === weekend);
+  const official = officialSnapshotFor(snapshots, weekend);
+  const lateSnapshot = !official
+    ? snapshots.filter(snapshot => snapshot.weekendStarting === weekend && !isOfficialSnapshot(snapshot))
+      .sort((a, b) => new Date(a.frozenAt) - new Date(b.frozenAt))[0] ?? null
+    : null;
+  const snapshot = official ?? lateSnapshot;
+  const historyById = new Map(weekendFixtures.map(fixture => [fixture.id, fixture]));
+  // Frozen/late weeks score the snapshot's own fixture list and selections,
+  // whatever the current model or later refreshes say; results attach from
+  // history by id. Legacy weekends without a snapshot are reconstructed.
+  const ranked = snapshot
+    ? (snapshot.fixtures ?? weekendFixtures)
+      .filter(fixture => snapshot.predictions[fixture.id])
+      .map(fixture => ({
+        fixture: { ...fixture, actual: historyById.get(fixture.id)?.actual ?? fixture.actual ?? null },
+        prediction: snapshot.predictions[fixture.id],
+      }))
+      .sort((a, b) => b.prediction.confidence - a.prediction.confidence || new Date(a.fixture.utcDate) - new Date(b.fixture.utcDate))
+    : rankFixtures(weekendFixtures, predict);
+  const selections = snapshot ? snapshot.selections : strategySelections(ranked);
+  const byId = new Map(ranked.map(entry => [entry.fixture.id, entry]));
+  const selected = name => (selections[name] ?? []).map(id => byId.get(id)).filter(Boolean);
+  const picks = makePicks(selected("top10"), 10);
+  const filteredPicks = makePicks(selected("filteredTop10"), 10);
+  const marginPicks = makePicks(selected("marginShadowTop10"), 10);
+  const saturdayPicks = makePicks(selected("saturdayTop5"), 5);
+  const sundayPicks = makePicks(selected("sundayTop5"), 5);
+  const over25Picks = makeMarketPicks(selected("over25Top10"), "over25", null, 10, true);
+  const over25SaturdayPicks = makeMarketPicks(selected("over25SaturdayTop5"), "over25", "saturday", 5, true);
+  const over25SundayPicks = makeMarketPicks(selected("over25SundayTop5"), "over25", "sunday", 5, true);
+  const bttsPicks = makeMarketPicks(selected("bttsTop10"), "btts", null, 10, true);
+  const bttsSaturdayPicks = makeMarketPicks(selected("bttsSaturdayTop5"), "btts", "saturday", 5, true);
+  const bttsSundayPicks = makeMarketPicks(selected("bttsSundayTop5"), "btts", "sunday", 5, true);
   const settledTop10 = picks.filter(pick => pick.settled);
   const correct = settledTop10.filter(pick => pick.correct).length;
+  // Coverage is explicit, never silent: fixtures a later refresh added to
+  // history are not in the official list and are not reconstructed into the
+  // score; official fixtures missing from history stay unsettled and flagged.
+  const snapshotIds = new Set((snapshot?.fixtures ?? []).map(fixture => fixture.id));
+  const coverage = snapshot ? {
+    officialFixtures: snapshotIds.size,
+    addedAfterFreeze: weekendFixtures.filter(fixture => !snapshotIds.has(fixture.id)).map(fixture => fixture.id),
+    // Before the weekend none of the official fixtures are in history yet;
+    // that is normal, not a gap. Only flag missing ids once other fixtures
+    // from the weekend have reached history.
+    missingFromHistory: weekendFixtures.length ? [...snapshotIds].filter(id => !historyById.has(id)) : [],
+  } : null;
   return {
-    predictionBatch: batch,
-    weekendStarting: ranked.length ? new Date(Math.min(...ranked.map(({ fixture }) => new Date(fixture.utcDate)))).toISOString().slice(0, 10) : null,
+    predictionBatch: snapshot?.predictionBatch ?? weekendFixtures.map(fixture => fixture.predictionBatch).sort()[0] ?? null,
+    weekendStarting: weekend,
+    predictionSource: official ? "frozen" : lateSnapshot ? "late" : "reconstructed",
+    countsTowardOverall: !lateSnapshot,
+    snapshotFrozenAt: snapshot?.frozenAt ?? null,
+    snapshotStatus: snapshot?.status ?? null,
+    snapshotModelRevision: snapshot?.modelRevision ?? null,
+    snapshotCoverage: coverage,
     settledFixtures: ranked.filter(({ fixture }) => fixture.actual).length,
     top10Correct: correct,
     top10Accuracy: Number((correct / Math.max(1, settledTop10.length) * 100).toFixed(1)),
@@ -134,9 +173,10 @@ function groupedSummary(items, keyFor) {
   }]));
 }
 
-const allPicks = weeks.flatMap(week => week.picks);
+const countedWeeks = weeks.filter(week => week.countsTowardOverall);
+const allPicks = countedWeeks.flatMap(week => week.picks);
 const strategyOverall = Object.fromEntries(["top10", "filteredTop10", "marginShadowTop10", "saturdayTop5", "sundayTop5", "over25Top10", "over25SaturdayTop5", "over25SundayTop5", "bttsTop10", "bttsSaturdayTop5", "bttsSundayTop5"].map(strategy => {
-  const picks = weeks.flatMap(week => week.strategies[strategy].picks);
+  const picks = countedWeeks.flatMap(week => week.strategies[strategy].picks);
   return [strategy, strategySummary(picks)];
 }));
 const confidenceBand = pick => `${Math.floor(pick.confidence / 10) * 10}-${Math.floor(pick.confidence / 10) * 10 + 9}%`;
@@ -160,9 +200,12 @@ for (const summary of Object.values(leagueSummary)) {
 const output = {
   generatedAt: new Date().toISOString(),
   modelVersion: 2,
-  note: "Frozen weekly Top 10 predictions recomputed from their saved original model inputs. Use this file for model reviews; never tune from one surprising result.",
+  note: "Weeks with predictionSource \"frozen\" score the weekend's one official snapshot (the first frozen before kick-off) and do not change when the model changes or later refreshes add/drop fixtures; snapshotCoverage flags any such fixtures instead of reconstructing them. Weeks labelled \"late\" had no pre-kick-off snapshot and are excluded from overall figures. Older weeks without a snapshot are \"reconstructed\" from saved inputs with the current model, so their figures can move. Use this file for model reviews; never tune from one surprising result.",
   overall: {
-    completedWeeks: weeks.length,
+    completedWeeks: countedWeeks.filter(week => week.settledFixtures > 0).length,
+    frozenWeeks: weeks.filter(week => week.predictionSource === "frozen").length,
+    reconstructedWeeks: weeks.filter(week => week.predictionSource === "reconstructed").length,
+    lateWeeksExcluded: weeks.filter(week => week.predictionSource === "late").length,
     top10Predictions: settledPicks.length,
     pendingTop10Predictions: allPicks.length - settledPicks.length,
     correct: totalCorrect,
@@ -180,5 +223,5 @@ const output = {
 };
 
 await writeFile("performance.json", `${JSON.stringify(output, null, 2)}\n`);
-console.log(`Built performance audit: ${weeks.length} weeks, ${totalCorrect}/${allPicks.length} correct Top 10 picks.`);
+console.log(`Built performance audit: ${weeks.length} weeks, ${totalCorrect}/${settledPicks.length} correct settled Top 10 picks.`);
 

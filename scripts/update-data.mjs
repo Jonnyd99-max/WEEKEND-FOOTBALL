@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { applyRefresh, loadPredict, modelRevision } from "./prediction-snapshot.mjs";
 
 const API_ROOT = "https://api.football-data.org/v4";
 const token = process.env.FOOTBALL_DATA_API_KEY;
@@ -274,12 +275,34 @@ for (const [id, fixture] of historyById) {
 }
 const historyFixtures = [...historyById.values()].sort((a, b) => new Date(b.utcDate) - new Date(a.utcDate));
 
+// Freeze this batch's snapshot under the official-snapshot rule: the first
+// snapshot frozen before the weekend's first kick-off is the official,
+// immutable record; later refreshes for the same weekend are stored as
+// non-official and never replace it, and a first freeze at/after kick-off
+// is labelled late rather than passing as a pre-kick-off record. The batch
+// key matches the predictionBatch these fixtures get when they move into
+// history on the next run.
+let snapshots = [...(existingHistory.snapshots ?? [])];
+if (fixtures.length) {
+  const appSource = await readFile("app.js", "utf8");
+  const result = applyRefresh({
+    snapshots,
+    predictionBatch: now,
+    frozenAt: now,
+    fixtures,
+    predict: loadPredict(appSource),
+    modelRevision: modelRevision(appSource),
+  });
+  snapshots = result.snapshots;
+  console.log(`Snapshot for batch ${now}: status ${result.snapshot.status} for weekend ${result.snapshot.weekendStarting}; official snapshot is batch ${result.officialSnapshot?.predictionBatch ?? "none (late first freeze)"}.`);
+}
+
 if (fixtures.length) {
   await writeFile("data.json", `${JSON.stringify({ updatedAt: now, source: "football-data.org", modelVersion: 2, fixtures }, null, 2)}\n`);
 } else {
   console.log(`No selected-league fixtures found from ${from} to ${to}; keeping the existing data.json.`);
 }
-await writeFile("history.json", `${JSON.stringify({ updatedAt: now, fixtures: historyFixtures }, null, 2)}\n`);
+await writeFile("history.json", `${JSON.stringify({ updatedAt: now, snapshots, fixtures: historyFixtures }, null, 2)}\n`);
 if (fixtures.length) console.log(`Updated ${fixtures.length} Model V2 fixtures across ${COMPETITIONS.length} leagues (${from} to ${to}).`);
 console.log(`Performance history contains ${historyFixtures.length} saved fixtures; ${settledCount} settled on this run.`);
 

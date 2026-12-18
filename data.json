@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:20:05.928Z",
+  "updatedAt": "2026-12-18T17:07:10.067Z",
   "source": "football-data.org",
   "modelVersion": 2,
   "fixtures": [
@@ -23,7 +23,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -110,7 +110,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -193,7 +193,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -280,7 +280,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -358,7 +358,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -446,7 +446,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -524,7 +524,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -602,7 +602,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -690,7 +690,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -768,7 +768,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -856,7 +856,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -944,7 +944,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -1024,7 +1024,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -1111,7 +1111,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -1189,7 +1189,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -1272,7 +1272,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -1360,7 +1360,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -1442,7 +1442,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -1525,7 +1525,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -1603,7 +1603,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -1689,7 +1689,7 @@
           "avgAwayGoals": 1.23,
           "completedMatches": 252,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 240,
+          "previousCompletedMatches": 252,
           "dataQuality": "ok",
           "previousAverageGoals": 1.296
         }
@@ -1777,7 +1777,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -1865,7 +1865,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -1953,7 +1953,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -2040,7 +2040,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -2128,7 +2128,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -2216,7 +2216,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -2304,7 +2304,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -2392,7 +2392,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -2480,7 +2480,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -2558,7 +2558,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -2639,7 +2639,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -2727,7 +2727,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -2813,7 +2813,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -2901,7 +2901,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -2977,7 +2977,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -3064,7 +3064,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -3152,7 +3152,7 @@
           "avgAwayGoals": 1.24,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.375
         }
@@ -3239,7 +3239,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -3327,7 +3327,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -3415,7 +3415,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -3502,7 +3502,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
@@ -3590,7 +3590,7 @@
           "avgAwayGoals": 1.419,
           "completedMatches": 117,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 108,
+          "previousCompletedMatches": 117,
           "dataQuality": "ok",
           "previousAverageGoals": 1.618
         }
@@ -3673,7 +3673,7 @@
           "avgAwayGoals": 1.38,
           "completedMatches": 150,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 140,
+          "previousCompletedMatches": 150,
           "dataQuality": "ok",
           "previousAverageGoals": 1.213
         }
@@ -3761,7 +3761,7 @@
           "avgAwayGoals": 1.432,
           "completedMatches": 162,
           "seasonStartYear": 2026,
-          "previousCompletedMatches": 151,
+          "previousCompletedMatches": 162,
           "dataQuality": "ok",
           "previousAverageGoals": 1.347
         }
