@@ -2,9 +2,781 @@
   "updatedAt": "2026-12-18T16:16:29.226Z",
   "snapshots": [
     {
+      "weekendStarting": "2026-12-19",
       "predictionBatch": "2026-12-16T19:20:05.928Z",
       "frozenAt": "2026-12-18T15:51:52.030Z",
+      "firstKickoff": "2026-12-19T12:30:00Z",
+      "official": true,
+      "status": "official",
       "modelVersion": 2,
+      "modelRevision": "app.js-model:sha256:8e964ef19eef",
+      "fixtures": [
+        {
+          "id": 564793,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T20:00:00Z",
+          "home": {
+            "name": "FC Barcelona"
+          },
+          "away": {
+            "name": "Real Sociedad de Fútbol"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560693,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Brighton & Hove Albion FC"
+          },
+          "away": {
+            "name": "Ipswich Town FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560699,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T16:30:00Z",
+          "home": {
+            "name": "Arsenal FC"
+          },
+          "away": {
+            "name": "Manchester United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565896,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "Bayer 04 Leverkusen"
+          },
+          "away": {
+            "name": "Eintracht Frankfurt"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562020,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Southampton FC"
+          },
+          "away": {
+            "name": "Blackburn Rovers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565895,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "SV 07 Elversberg"
+          },
+          "away": {
+            "name": "Hamburger SV"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558481,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T19:45:00Z",
+          "home": {
+            "name": "AS Roma"
+          },
+          "away": {
+            "name": "Juventus FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565901,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "FC Augsburg"
+          },
+          "away": {
+            "name": "SC Paderborn 07"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562023,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Swansea City AFC"
+          },
+          "away": {
+            "name": "Preston North End FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564797,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T13:00:00Z",
+          "home": {
+            "name": "Sevilla FC"
+          },
+          "away": {
+            "name": "Real Racing Club de Santander"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560698,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "AFC Bournemouth"
+          },
+          "away": {
+            "name": "Coventry City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564796,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T20:00:00Z",
+          "home": {
+            "name": "RC Deportivo La Coruña"
+          },
+          "away": {
+            "name": "Real Madrid CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562016,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Millwall FC"
+          },
+          "away": {
+            "name": "Charlton Athletic FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564795,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T13:00:00Z",
+          "home": {
+            "name": "Rayo Vallecano de Madrid"
+          },
+          "away": {
+            "name": "Málaga CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565897,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T14:30:00Z",
+          "home": {
+            "name": "SC Freiburg"
+          },
+          "away": {
+            "name": "VfB Stuttgart"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558479,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T17:00:00Z",
+          "home": {
+            "name": "AC Milan"
+          },
+          "away": {
+            "name": "Como 1907"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560692,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Leeds United FC"
+          },
+          "away": {
+            "name": "Fulham FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564791,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T15:15:00Z",
+          "home": {
+            "name": "Valencia CF"
+          },
+          "away": {
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558484,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T11:30:00Z",
+          "home": {
+            "name": "ACF Fiorentina"
+          },
+          "away": {
+            "name": "Bologna FC 1909"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560695,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Brentford FC"
+          },
+          "away": {
+            "name": "Newcastle United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562024,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Watford FC"
+          },
+          "away": {
+            "name": "Bolton Wanderers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564794,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T15:15:00Z",
+          "home": {
+            "name": "RC Celta de Vigo"
+          },
+          "away": {
+            "name": "Club Atlético de Madrid"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565898,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "RB Leipzig"
+          },
+          "away": {
+            "name": "Borussia Dortmund"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562015,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Norwich City FC"
+          },
+          "away": {
+            "name": "Wolverhampton Wanderers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564790,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T17:30:00Z",
+          "home": {
+            "name": "Deportivo Alavés"
+          },
+          "away": {
+            "name": "Elche CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562019,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Wrexham AFC"
+          },
+          "away": {
+            "name": "Queens Park Rangers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562013,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Middlesbrough FC"
+          },
+          "away": {
+            "name": "Portsmouth FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560700,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "Liverpool FC"
+          },
+          "away": {
+            "name": "Tottenham Hotspur FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560694,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Nottingham Forest FC"
+          },
+          "away": {
+            "name": "Everton FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562014,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Bristol City FC"
+          },
+          "away": {
+            "name": "Cardiff City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558485,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T17:00:00Z",
+          "home": {
+            "name": "Genoa CFC"
+          },
+          "away": {
+            "name": "Udinese Calcio"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558480,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T14:00:00Z",
+          "home": {
+            "name": "US Sassuolo Calcio"
+          },
+          "away": {
+            "name": "Parma Calcio 1913"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562017,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Burnley FC"
+          },
+          "away": {
+            "name": "Stoke City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565900,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T16:30:00Z",
+          "home": {
+            "name": "1. FC Union Berlin"
+          },
+          "away": {
+            "name": "TSG 1899 Hoffenheim"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560697,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Sunderland AFC"
+          },
+          "away": {
+            "name": "Crystal Palace FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558488,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Venezia FC"
+          },
+          "away": {
+            "name": "AC Monza"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558483,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T19:45:00Z",
+          "home": {
+            "name": "Atalanta BC"
+          },
+          "away": {
+            "name": "SSC Napoli"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560696,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Manchester City FC"
+          },
+          "away": {
+            "name": "Hull City AFC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562018,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Derby County FC"
+          },
+          "away": {
+            "name": "Lincoln City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558487,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Torino FC"
+          },
+          "away": {
+            "name": "Cagliari Calcio"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564789,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T17:30:00Z",
+          "home": {
+            "name": "Getafe CF"
+          },
+          "away": {
+            "name": "Levante UD"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565893,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T18:30:00Z",
+          "home": {
+            "name": "FC Schalke 04"
+          },
+          "away": {
+            "name": "Borussia Mönchengladbach"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562022,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Birmingham City FC"
+          },
+          "away": {
+            "name": "West Ham United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565899,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "1. FSV Mainz 05"
+          },
+          "away": {
+            "name": "1. FC Köln"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564792,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "CA Osasuna"
+          },
+          "away": {
+            "name": "Villarreal CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        }
+      ],
       "predictions": {
         "558479": {
           "label": "AC Milan win",
@@ -1193,9 +1965,781 @@
       }
     },
     {
+      "weekendStarting": "2026-12-19",
       "predictionBatch": "2026-12-18T16:16:29.226Z",
       "frozenAt": "2026-12-18T16:16:29.226Z",
+      "firstKickoff": "2026-12-19T12:30:00Z",
+      "official": false,
+      "status": "refresh",
       "modelVersion": 2,
+      "modelRevision": "app.js-model:sha256:8e964ef19eef",
+      "fixtures": [
+        {
+          "id": 564793,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T20:00:00Z",
+          "home": {
+            "name": "FC Barcelona"
+          },
+          "away": {
+            "name": "Real Sociedad de Fútbol"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560693,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Brighton & Hove Albion FC"
+          },
+          "away": {
+            "name": "Ipswich Town FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560699,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T16:30:00Z",
+          "home": {
+            "name": "Arsenal FC"
+          },
+          "away": {
+            "name": "Manchester United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565896,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "Bayer 04 Leverkusen"
+          },
+          "away": {
+            "name": "Eintracht Frankfurt"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562020,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Southampton FC"
+          },
+          "away": {
+            "name": "Blackburn Rovers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565895,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "SV 07 Elversberg"
+          },
+          "away": {
+            "name": "Hamburger SV"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558481,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T19:45:00Z",
+          "home": {
+            "name": "AS Roma"
+          },
+          "away": {
+            "name": "Juventus FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565901,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "FC Augsburg"
+          },
+          "away": {
+            "name": "SC Paderborn 07"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562023,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Swansea City AFC"
+          },
+          "away": {
+            "name": "Preston North End FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564797,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T13:00:00Z",
+          "home": {
+            "name": "Sevilla FC"
+          },
+          "away": {
+            "name": "Real Racing Club de Santander"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560698,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "AFC Bournemouth"
+          },
+          "away": {
+            "name": "Coventry City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564796,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T20:00:00Z",
+          "home": {
+            "name": "RC Deportivo La Coruña"
+          },
+          "away": {
+            "name": "Real Madrid CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562016,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Millwall FC"
+          },
+          "away": {
+            "name": "Charlton Athletic FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564795,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T13:00:00Z",
+          "home": {
+            "name": "Rayo Vallecano de Madrid"
+          },
+          "away": {
+            "name": "Málaga CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565897,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T14:30:00Z",
+          "home": {
+            "name": "SC Freiburg"
+          },
+          "away": {
+            "name": "VfB Stuttgart"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558479,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T17:00:00Z",
+          "home": {
+            "name": "AC Milan"
+          },
+          "away": {
+            "name": "Como 1907"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560692,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Leeds United FC"
+          },
+          "away": {
+            "name": "Fulham FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564791,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T15:15:00Z",
+          "home": {
+            "name": "Valencia CF"
+          },
+          "away": {
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558484,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T11:30:00Z",
+          "home": {
+            "name": "ACF Fiorentina"
+          },
+          "away": {
+            "name": "Bologna FC 1909"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560695,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Brentford FC"
+          },
+          "away": {
+            "name": "Newcastle United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562024,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Watford FC"
+          },
+          "away": {
+            "name": "Bolton Wanderers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564794,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T15:15:00Z",
+          "home": {
+            "name": "RC Celta de Vigo"
+          },
+          "away": {
+            "name": "Club Atlético de Madrid"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565898,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "RB Leipzig"
+          },
+          "away": {
+            "name": "Borussia Dortmund"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562015,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Norwich City FC"
+          },
+          "away": {
+            "name": "Wolverhampton Wanderers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564790,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T17:30:00Z",
+          "home": {
+            "name": "Deportivo Alavés"
+          },
+          "away": {
+            "name": "Elche CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562019,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Wrexham AFC"
+          },
+          "away": {
+            "name": "Queens Park Rangers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562013,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Middlesbrough FC"
+          },
+          "away": {
+            "name": "Portsmouth FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560700,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "Liverpool FC"
+          },
+          "away": {
+            "name": "Tottenham Hotspur FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560694,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Nottingham Forest FC"
+          },
+          "away": {
+            "name": "Everton FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562014,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Bristol City FC"
+          },
+          "away": {
+            "name": "Cardiff City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558485,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T17:00:00Z",
+          "home": {
+            "name": "Genoa CFC"
+          },
+          "away": {
+            "name": "Udinese Calcio"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558480,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T14:00:00Z",
+          "home": {
+            "name": "US Sassuolo Calcio"
+          },
+          "away": {
+            "name": "Parma Calcio 1913"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562017,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Burnley FC"
+          },
+          "away": {
+            "name": "Stoke City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565900,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T16:30:00Z",
+          "home": {
+            "name": "1. FC Union Berlin"
+          },
+          "away": {
+            "name": "TSG 1899 Hoffenheim"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560697,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Sunderland AFC"
+          },
+          "away": {
+            "name": "Crystal Palace FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558488,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Venezia FC"
+          },
+          "away": {
+            "name": "AC Monza"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558483,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T19:45:00Z",
+          "home": {
+            "name": "Atalanta BC"
+          },
+          "away": {
+            "name": "SSC Napoli"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560696,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Manchester City FC"
+          },
+          "away": {
+            "name": "Hull City AFC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562018,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Derby County FC"
+          },
+          "away": {
+            "name": "Lincoln City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558487,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Torino FC"
+          },
+          "away": {
+            "name": "Cagliari Calcio"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564789,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T17:30:00Z",
+          "home": {
+            "name": "Getafe CF"
+          },
+          "away": {
+            "name": "Levante UD"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565893,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T18:30:00Z",
+          "home": {
+            "name": "FC Schalke 04"
+          },
+          "away": {
+            "name": "Borussia Mönchengladbach"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562022,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Birmingham City FC"
+          },
+          "away": {
+            "name": "West Ham United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565899,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "1. FSV Mainz 05"
+          },
+          "away": {
+            "name": "1. FC Köln"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564792,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "CA Osasuna"
+          },
+          "away": {
+            "name": "Villarreal CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        }
+      ],
       "predictions": {
         "558479": {
           "label": "AC Milan win",
