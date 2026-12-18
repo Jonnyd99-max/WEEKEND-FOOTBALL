@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:07:10.067Z",
+  "updatedAt": "2026-12-18T18:43:11.926Z",
   "snapshots": [
     {
       "weekendStarting": "2026-12-19",
@@ -3931,6 +3931,1969 @@
       "weekendStarting": "2026-12-19",
       "predictionBatch": "2026-12-18T17:07:10.067Z",
       "frozenAt": "2026-12-18T17:07:10.067Z",
+      "firstKickoff": "2026-12-19T12:30:00Z",
+      "official": false,
+      "status": "refresh",
+      "modelVersion": 2,
+      "modelRevision": "app.js-model:sha256:8e964ef19eef",
+      "fixtures": [
+        {
+          "id": 564793,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T20:00:00Z",
+          "home": {
+            "name": "FC Barcelona"
+          },
+          "away": {
+            "name": "Real Sociedad de Fútbol"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560693,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Brighton & Hove Albion FC"
+          },
+          "away": {
+            "name": "Ipswich Town FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560699,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T16:30:00Z",
+          "home": {
+            "name": "Arsenal FC"
+          },
+          "away": {
+            "name": "Manchester United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565896,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "Bayer 04 Leverkusen"
+          },
+          "away": {
+            "name": "Eintracht Frankfurt"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562020,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Southampton FC"
+          },
+          "away": {
+            "name": "Blackburn Rovers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565895,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "SV 07 Elversberg"
+          },
+          "away": {
+            "name": "Hamburger SV"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558481,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T19:45:00Z",
+          "home": {
+            "name": "AS Roma"
+          },
+          "away": {
+            "name": "Juventus FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565901,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "FC Augsburg"
+          },
+          "away": {
+            "name": "SC Paderborn 07"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562023,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Swansea City AFC"
+          },
+          "away": {
+            "name": "Preston North End FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564797,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T13:00:00Z",
+          "home": {
+            "name": "Sevilla FC"
+          },
+          "away": {
+            "name": "Real Racing Club de Santander"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560698,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "AFC Bournemouth"
+          },
+          "away": {
+            "name": "Coventry City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564796,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T20:00:00Z",
+          "home": {
+            "name": "RC Deportivo La Coruña"
+          },
+          "away": {
+            "name": "Real Madrid CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562016,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Millwall FC"
+          },
+          "away": {
+            "name": "Charlton Athletic FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564795,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T13:00:00Z",
+          "home": {
+            "name": "Rayo Vallecano de Madrid"
+          },
+          "away": {
+            "name": "Málaga CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565897,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T14:30:00Z",
+          "home": {
+            "name": "SC Freiburg"
+          },
+          "away": {
+            "name": "VfB Stuttgart"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558479,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T17:00:00Z",
+          "home": {
+            "name": "AC Milan"
+          },
+          "away": {
+            "name": "Como 1907"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560692,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Leeds United FC"
+          },
+          "away": {
+            "name": "Fulham FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564791,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T15:15:00Z",
+          "home": {
+            "name": "Valencia CF"
+          },
+          "away": {
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558484,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T11:30:00Z",
+          "home": {
+            "name": "ACF Fiorentina"
+          },
+          "away": {
+            "name": "Bologna FC 1909"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560695,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Brentford FC"
+          },
+          "away": {
+            "name": "Newcastle United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562024,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Watford FC"
+          },
+          "away": {
+            "name": "Bolton Wanderers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564794,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T15:15:00Z",
+          "home": {
+            "name": "RC Celta de Vigo"
+          },
+          "away": {
+            "name": "Club Atlético de Madrid"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565898,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "RB Leipzig"
+          },
+          "away": {
+            "name": "Borussia Dortmund"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562015,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Norwich City FC"
+          },
+          "away": {
+            "name": "Wolverhampton Wanderers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564790,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T17:30:00Z",
+          "home": {
+            "name": "Deportivo Alavés"
+          },
+          "away": {
+            "name": "Elche CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562019,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Wrexham AFC"
+          },
+          "away": {
+            "name": "Queens Park Rangers FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562013,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Middlesbrough FC"
+          },
+          "away": {
+            "name": "Portsmouth FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560700,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "Liverpool FC"
+          },
+          "away": {
+            "name": "Tottenham Hotspur FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560694,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Nottingham Forest FC"
+          },
+          "away": {
+            "name": "Everton FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562014,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Bristol City FC"
+          },
+          "away": {
+            "name": "Cardiff City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558485,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T17:00:00Z",
+          "home": {
+            "name": "Genoa CFC"
+          },
+          "away": {
+            "name": "Udinese Calcio"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558480,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-19T14:00:00Z",
+          "home": {
+            "name": "US Sassuolo Calcio"
+          },
+          "away": {
+            "name": "Parma Calcio 1913"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562017,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Burnley FC"
+          },
+          "away": {
+            "name": "Stoke City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565900,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T16:30:00Z",
+          "home": {
+            "name": "1. FC Union Berlin"
+          },
+          "away": {
+            "name": "TSG 1899 Hoffenheim"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560697,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Sunderland AFC"
+          },
+          "away": {
+            "name": "Crystal Palace FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558488,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Venezia FC"
+          },
+          "away": {
+            "name": "AC Monza"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558483,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T19:45:00Z",
+          "home": {
+            "name": "Atalanta BC"
+          },
+          "away": {
+            "name": "SSC Napoli"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560696,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Manchester City FC"
+          },
+          "away": {
+            "name": "Hull City AFC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562018,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T15:00:00Z",
+          "home": {
+            "name": "Derby County FC"
+          },
+          "away": {
+            "name": "Lincoln City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 558487,
+          "competition": {
+            "code": "SA",
+            "name": "Serie A"
+          },
+          "utcDate": "2026-12-20T14:00:00Z",
+          "home": {
+            "name": "Torino FC"
+          },
+          "away": {
+            "name": "Cagliari Calcio"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564789,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-20T17:30:00Z",
+          "home": {
+            "name": "Getafe CF"
+          },
+          "away": {
+            "name": "Levante UD"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565893,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-20T18:30:00Z",
+          "home": {
+            "name": "FC Schalke 04"
+          },
+          "away": {
+            "name": "Borussia Mönchengladbach"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562022,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-19T12:30:00Z",
+          "home": {
+            "name": "Birmingham City FC"
+          },
+          "away": {
+            "name": "West Ham United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 565899,
+          "competition": {
+            "code": "BL1",
+            "name": "Bundesliga"
+          },
+          "utcDate": "2026-12-19T14:30:00Z",
+          "home": {
+            "name": "1. FSV Mainz 05"
+          },
+          "away": {
+            "name": "1. FC Köln"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 564792,
+          "competition": {
+            "code": "PD",
+            "name": "La Liga"
+          },
+          "utcDate": "2026-12-19T17:30:00Z",
+          "home": {
+            "name": "CA Osasuna"
+          },
+          "away": {
+            "name": "Villarreal CF"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        }
+      ],
+      "predictions": {
+        "558479": {
+          "label": "AC Milan win",
+          "confidence": 57,
+          "expectedScore": "2–1",
+          "expectedHome": "2.14",
+          "expectedAway": "1.30",
+          "probabilities": {
+            "home": 57,
+            "draw": 21,
+            "away": 23
+          },
+          "outcomeMargin": 34,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 67,
+            "btts": 64
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 13,
+          "awayForm": 9,
+          "homeH2h": 10,
+          "modelVersion": 2
+        },
+        "558480": {
+          "label": "US Sassuolo Calcio win",
+          "confidence": 45,
+          "expectedScore": "1–1",
+          "expectedHome": "1.65",
+          "expectedAway": "1.35",
+          "probabilities": {
+            "home": 45,
+            "draw": 24,
+            "away": 31
+          },
+          "outcomeMargin": 13,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 58,
+            "btts": 60
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 4,
+          "awayForm": 3,
+          "homeH2h": 5,
+          "modelVersion": 2
+        },
+        "558481": {
+          "label": "AS Roma win",
+          "confidence": 71,
+          "expectedScore": "2–0",
+          "expectedHome": "2.39",
+          "expectedAway": "0.88",
+          "probabilities": {
+            "home": 71,
+            "draw": 17,
+            "away": 12
+          },
+          "outcomeMargin": 54,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 63,
+            "btts": 53
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 9,
+          "awayForm": 7,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "558483": {
+          "label": "Atalanta BC win",
+          "confidence": 43,
+          "expectedScore": "1–1",
+          "expectedHome": "1.74",
+          "expectedAway": "1.53",
+          "probabilities": {
+            "home": 43,
+            "draw": 23,
+            "away": 34
+          },
+          "outcomeMargin": 9,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 63,
+            "btts": 65
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · ATA have stronger recent form",
+          "homeForm": 11,
+          "awayForm": 6,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "558484": {
+          "label": "Bologna FC 1909 win",
+          "confidence": 55,
+          "expectedScore": "1–1",
+          "expectedHome": "1.08",
+          "expectedAway": "1.84",
+          "probabilities": {
+            "home": 22,
+            "draw": 23,
+            "away": 55
+          },
+          "outcomeMargin": 32,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 56,
+            "btts": 56
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · BOL have stronger recent form",
+          "homeForm": 4,
+          "awayForm": 8,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "558485": {
+          "label": "Genoa CFC win",
+          "confidence": 46,
+          "expectedScore": "1–1",
+          "expectedHome": "1.72",
+          "expectedAway": "1.39",
+          "probabilities": {
+            "home": 46,
+            "draw": 23,
+            "away": 31
+          },
+          "outcomeMargin": 15,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 60,
+            "btts": 62
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · UDI are better rested",
+          "homeForm": 4,
+          "awayForm": 4,
+          "homeH2h": 9,
+          "modelVersion": 2
+        },
+        "558487": {
+          "label": "Torino FC win",
+          "confidence": 41,
+          "expectedScore": "1–1",
+          "expectedHome": "1.56",
+          "expectedAway": "1.43",
+          "probabilities": {
+            "home": 41,
+            "draw": 24,
+            "away": 35
+          },
+          "outcomeMargin": 5,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 57,
+            "btts": 60
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 3,
+          "awayForm": 4,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "558488": {
+          "label": "Venezia FC win",
+          "confidence": 43,
+          "expectedScore": "1–1",
+          "expectedHome": "1.60",
+          "expectedAway": "1.37",
+          "probabilities": {
+            "home": 43,
+            "draw": 24,
+            "away": 33
+          },
+          "outcomeMargin": 10,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 57,
+            "btts": 59
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · MON have stronger recent form",
+          "homeForm": 8,
+          "awayForm": 9,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "560692": {
+          "label": "Leeds United FC win",
+          "confidence": 55,
+          "expectedScore": "1–0",
+          "expectedHome": "1.38",
+          "expectedAway": "0.64",
+          "probabilities": {
+            "home": 55,
+            "draw": 28,
+            "away": 17
+          },
+          "outcomeMargin": 27,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 33,
+            "btts": 36
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · LEE have stronger recent form",
+          "homeForm": 10,
+          "awayForm": 3,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "560693": {
+          "label": "Brighton & Hove Albion FC win",
+          "confidence": 83,
+          "expectedScore": "3–0",
+          "expectedHome": "3.02",
+          "expectedAway": "0.69",
+          "probabilities": {
+            "home": 83,
+            "draw": 11,
+            "away": 6
+          },
+          "outcomeMargin": 72,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 71,
+            "btts": 47
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · BHA have stronger recent form",
+          "homeForm": 5,
+          "awayForm": 1,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "560694": {
+          "label": "Nottingham Forest FC win",
+          "confidence": 47,
+          "expectedScore": "1–0",
+          "expectedHome": "1.20",
+          "expectedAway": "0.76",
+          "probabilities": {
+            "home": 47,
+            "draw": 30,
+            "away": 23
+          },
+          "outcomeMargin": 16,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 31,
+            "btts": 37
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · NOT have stronger recent form",
+          "homeForm": 6,
+          "awayForm": 2,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "560695": {
+          "label": "Brentford FC win",
+          "confidence": 54,
+          "expectedScore": "1–0",
+          "expectedHome": "1.69",
+          "expectedAway": "0.97",
+          "probabilities": {
+            "home": 54,
+            "draw": 24,
+            "away": 21
+          },
+          "outcomeMargin": 30,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 50,
+            "btts": 51
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 11,
+          "awayForm": 10,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "560696": {
+          "label": "Manchester City FC win",
+          "confidence": 41,
+          "expectedScore": "1–1",
+          "expectedHome": "1.55",
+          "expectedAway": "1.40",
+          "probabilities": {
+            "home": 41,
+            "draw": 24,
+            "away": 35
+          },
+          "outcomeMargin": 6,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 57,
+            "btts": 59
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · HUL have stronger recent form",
+          "homeForm": 7,
+          "awayForm": 13,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "560697": {
+          "label": "Sunderland AFC win",
+          "confidence": 43,
+          "expectedScore": "1–1",
+          "expectedHome": "1.35",
+          "expectedAway": "1.07",
+          "probabilities": {
+            "home": 43,
+            "draw": 27,
+            "away": 30
+          },
+          "outcomeMargin": 13,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 44,
+            "btts": 49
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 5,
+          "awayForm": 4,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "560698": {
+          "label": "AFC Bournemouth win",
+          "confidence": 65,
+          "expectedScore": "1–0",
+          "expectedHome": "1.75",
+          "expectedAway": "0.60",
+          "probabilities": {
+            "home": 65,
+            "draw": 22,
+            "away": 12
+          },
+          "outcomeMargin": 43,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 42,
+            "btts": 37
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 7,
+          "awayForm": 6,
+          "homeH2h": 10,
+          "modelVersion": 2
+        },
+        "560699": {
+          "label": "Arsenal FC win",
+          "confidence": 79,
+          "expectedScore": "2–0",
+          "expectedHome": "2.56",
+          "expectedAway": "0.64",
+          "probabilities": {
+            "home": 79,
+            "draw": 14,
+            "away": 7
+          },
+          "outcomeMargin": 65,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 62,
+            "btts": 43
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · ARS have stronger recent form",
+          "homeForm": 7,
+          "awayForm": 3,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "560700": {
+          "label": "Liverpool FC win",
+          "confidence": 47,
+          "expectedScore": "1–0",
+          "expectedHome": "1.16",
+          "expectedAway": "0.71",
+          "probabilities": {
+            "home": 47,
+            "draw": 31,
+            "away": 22
+          },
+          "outcomeMargin": 16,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 29,
+            "btts": 35
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · LIV are better rested",
+          "homeForm": 8,
+          "awayForm": 8,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "562013": {
+          "label": "Middlesbrough FC win",
+          "confidence": 47,
+          "expectedScore": "1–0",
+          "expectedHome": "1.29",
+          "expectedAway": "0.85",
+          "probabilities": {
+            "home": 47,
+            "draw": 29,
+            "away": 25
+          },
+          "outcomeMargin": 18,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 36,
+            "btts": 41
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · MID have stronger recent form",
+          "homeForm": 10,
+          "awayForm": 6,
+          "homeH2h": 1,
+          "modelVersion": 2
+        },
+        "562014": {
+          "label": "Cardiff City FC win",
+          "confidence": 46,
+          "expectedScore": "1–1",
+          "expectedHome": "1.02",
+          "expectedAway": "1.39",
+          "probabilities": {
+            "home": 27,
+            "draw": 27,
+            "away": 46
+          },
+          "outcomeMargin": 18,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 43,
+            "btts": 48
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · CAR have stronger recent form",
+          "homeForm": 1,
+          "awayForm": 7,
+          "homeH2h": 2,
+          "modelVersion": 2
+        },
+        "562015": {
+          "label": "Wolverhampton Wanderers FC win",
+          "confidence": 51,
+          "expectedScore": "1–1",
+          "expectedHome": "1.16",
+          "expectedAway": "1.73",
+          "probabilities": {
+            "home": 26,
+            "draw": 24,
+            "away": 51
+          },
+          "outcomeMargin": 25,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 55,
+            "btts": 56
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · WOL have stronger recent form",
+          "homeForm": 5,
+          "awayForm": 11,
+          "homeH2h": 2,
+          "modelVersion": 2
+        },
+        "562016": {
+          "label": "Millwall FC win",
+          "confidence": 64,
+          "expectedScore": "2–0",
+          "expectedHome": "2.04",
+          "expectedAway": "0.90",
+          "probabilities": {
+            "home": 64,
+            "draw": 20,
+            "away": 16
+          },
+          "outcomeMargin": 43,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 56,
+            "btts": 52
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 5,
+          "awayForm": 7,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "562017": {
+          "label": "Stoke City FC win",
+          "confidence": 45,
+          "expectedScore": "1–1",
+          "expectedHome": "1.13",
+          "expectedAway": "1.49",
+          "probabilities": {
+            "home": 29,
+            "draw": 26,
+            "away": 45
+          },
+          "outcomeMargin": 17,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 49,
+            "btts": 52
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · STK have stronger recent form",
+          "homeForm": 5,
+          "awayForm": 9,
+          "homeH2h": 8,
+          "modelVersion": 2
+        },
+        "562018": {
+          "label": "Derby County FC win",
+          "confidence": 41,
+          "expectedScore": "1–1",
+          "expectedHome": "1.30",
+          "expectedAway": "1.11",
+          "probabilities": {
+            "home": 41,
+            "draw": 27,
+            "away": 32
+          },
+          "outcomeMargin": 9,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 43,
+            "btts": 49
+          },
+          "baselineWeight": 0,
+          "reason": "DER have stronger recent form",
+          "homeForm": 8,
+          "awayForm": 5,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "562019": {
+          "label": "Wrexham AFC win",
+          "confidence": 50,
+          "expectedScore": "1–0",
+          "expectedHome": "1.44",
+          "expectedAway": "0.86",
+          "probabilities": {
+            "home": 50,
+            "draw": 27,
+            "away": 23
+          },
+          "outcomeMargin": 24,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 40,
+            "btts": 44
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 8,
+          "awayForm": 5,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "562020": {
+          "label": "Southampton FC win",
+          "confidence": 73,
+          "expectedScore": "2–0",
+          "expectedHome": "2.40",
+          "expectedAway": "0.79",
+          "probabilities": {
+            "home": 73,
+            "draw": 17,
+            "away": 10
+          },
+          "outcomeMargin": 56,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 62,
+            "btts": 50
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 5,
+          "awayForm": 7,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "562022": {
+          "label": "West Ham United FC win",
+          "confidence": 40,
+          "expectedScore": "1–1",
+          "expectedHome": "1.96",
+          "expectedAway": "2.00",
+          "probabilities": {
+            "home": 39,
+            "draw": 21,
+            "away": 40
+          },
+          "outcomeMargin": 2,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 76,
+            "btts": 74
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 7,
+          "awayForm": 7,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "562023": {
+          "label": "Swansea City AFC win",
+          "confidence": 65,
+          "expectedScore": "1–0",
+          "expectedHome": "1.95",
+          "expectedAway": "0.78",
+          "probabilities": {
+            "home": 65,
+            "draw": 21,
+            "away": 14
+          },
+          "outcomeMargin": 44,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 51,
+            "btts": 47
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 7,
+          "awayForm": 5,
+          "homeH2h": 5,
+          "modelVersion": 2
+        },
+        "562024": {
+          "label": "Bolton Wanderers FC win",
+          "confidence": 53,
+          "expectedScore": "1–1",
+          "expectedHome": "1.07",
+          "expectedAway": "1.74",
+          "probabilities": {
+            "home": 23,
+            "draw": 24,
+            "away": 53
+          },
+          "outcomeMargin": 30,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 53,
+            "btts": 54
+          },
+          "baselineWeight": 0,
+          "reason": "BOL have stronger recent form",
+          "homeForm": 2,
+          "awayForm": 12,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "564789": {
+          "label": "Getafe CF win",
+          "confidence": 41,
+          "expectedScore": "1–0",
+          "expectedHome": "1.08",
+          "expectedAway": "0.82",
+          "probabilities": {
+            "home": 41,
+            "draw": 31,
+            "away": 27
+          },
+          "outcomeMargin": 10,
+          "drawRisk": true,
+          "goalMarkets": {
+            "over25": 30,
+            "btts": 37
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 1,
+          "awayForm": 3,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "564790": {
+          "label": "Deportivo Alavés win",
+          "confidence": 51,
+          "expectedScore": "1–1",
+          "expectedHome": "1.66",
+          "expectedAway": "1.09",
+          "probabilities": {
+            "home": 51,
+            "draw": 24,
+            "away": 25
+          },
+          "outcomeMargin": 26,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 52,
+            "btts": 54
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · ALA have stronger recent form",
+          "homeForm": 9,
+          "awayForm": 2,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "564791": {
+          "label": "RCD Espanyol de Barcelona win",
+          "confidence": 55,
+          "expectedScore": "0–1",
+          "expectedHome": "0.78",
+          "expectedAway": "1.52",
+          "probabilities": {
+            "home": 19,
+            "draw": 26,
+            "away": 55
+          },
+          "outcomeMargin": 29,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 40,
+            "btts": 42
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record",
+          "homeForm": 8,
+          "awayForm": 7,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "564792": {
+          "label": "Villarreal CF win",
+          "confidence": 35,
+          "expectedScore": "1–1",
+          "expectedHome": "1.04",
+          "expectedAway": "1.04",
+          "probabilities": {
+            "home": 35,
+            "draw": 30,
+            "away": 35
+          },
+          "outcomeMargin": 0,
+          "drawRisk": true,
+          "goalMarkets": {
+            "over25": 35,
+            "btts": 42
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · VIL have stronger recent form",
+          "homeForm": 8,
+          "awayForm": 12,
+          "homeH2h": 2,
+          "modelVersion": 2
+        },
+        "564793": {
+          "label": "FC Barcelona win",
+          "confidence": 83,
+          "expectedScore": "4–1",
+          "expectedHome": "4.00",
+          "expectedAway": "1.34",
+          "probabilities": {
+            "home": 83,
+            "draw": 10,
+            "away": 8
+          },
+          "outcomeMargin": 73,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 90,
+            "btts": 72
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · FCB have stronger recent form",
+          "homeForm": 15,
+          "awayForm": 3,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "564794": {
+          "label": "Club Atlético de Madrid win",
+          "confidence": 53,
+          "expectedScore": "0–1",
+          "expectedHome": "0.94",
+          "expectedAway": "1.61",
+          "probabilities": {
+            "home": 22,
+            "draw": 25,
+            "away": 53
+          },
+          "outcomeMargin": 28,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 47,
+            "btts": 49
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · ATL have stronger recent form",
+          "homeForm": 2,
+          "awayForm": 7,
+          "homeH2h": 5,
+          "modelVersion": 2
+        },
+        "564795": {
+          "label": "Rayo Vallecano de Madrid win",
+          "confidence": 63,
+          "expectedScore": "1–0",
+          "expectedHome": "1.98",
+          "expectedAway": "0.89",
+          "probabilities": {
+            "home": 63,
+            "draw": 21,
+            "away": 16
+          },
+          "outcomeMargin": 42,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 55,
+            "btts": 51
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · RAY have stronger recent form",
+          "homeForm": 6,
+          "awayForm": 0,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "564796": {
+          "label": "Real Madrid CF win",
+          "confidence": 65,
+          "expectedScore": "0–2",
+          "expectedHome": "0.91",
+          "expectedAway": "2.08",
+          "probabilities": {
+            "home": 15,
+            "draw": 20,
+            "away": 65
+          },
+          "outcomeMargin": 45,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 57,
+            "btts": 52
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · RMA have stronger recent form",
+          "homeForm": 5,
+          "awayForm": 10,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "564797": {
+          "label": "Sevilla FC win",
+          "confidence": 65,
+          "expectedScore": "2–1",
+          "expectedHome": "2.40",
+          "expectedAway": "1.12",
+          "probabilities": {
+            "home": 65,
+            "draw": 18,
+            "away": 16
+          },
+          "outcomeMargin": 47,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 68,
+            "btts": 61
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 9,
+          "awayForm": 10,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "565893": {
+          "label": "FC Schalke 04 win",
+          "confidence": 41,
+          "expectedScore": "1–0",
+          "expectedHome": "1.19",
+          "expectedAway": "0.95",
+          "probabilities": {
+            "home": 41,
+            "draw": 29,
+            "away": 29
+          },
+          "outcomeMargin": 12,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 36,
+            "btts": 43
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 4,
+          "awayForm": 2,
+          "homeH2h": 2,
+          "modelVersion": 2
+        },
+        "565895": {
+          "label": "SV 07 Elversberg win",
+          "confidence": 71,
+          "expectedScore": "2–1",
+          "expectedHome": "2.89",
+          "expectedAway": "1.24",
+          "probabilities": {
+            "home": 71,
+            "draw": 15,
+            "away": 14
+          },
+          "outcomeMargin": 56,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 78,
+            "btts": 67
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 6,
+          "awayForm": 7,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "565896": {
+          "label": "Bayer 04 Leverkusen win",
+          "confidence": 75,
+          "expectedScore": "3–1",
+          "expectedHome": "3.08",
+          "expectedAway": "1.16",
+          "probabilities": {
+            "home": 75,
+            "draw": 14,
+            "away": 11
+          },
+          "outcomeMargin": 62,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 80,
+            "btts": 66
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · B04 have stronger recent form",
+          "homeForm": 15,
+          "awayForm": 9,
+          "homeH2h": 12,
+          "modelVersion": 2
+        },
+        "565897": {
+          "label": "SC Freiburg win",
+          "confidence": 63,
+          "expectedScore": "2–1",
+          "expectedHome": "2.39",
+          "expectedAway": "1.22",
+          "probabilities": {
+            "home": 63,
+            "draw": 19,
+            "away": 18
+          },
+          "outcomeMargin": 45,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 70,
+            "btts": 64
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · SCF have stronger recent form",
+          "homeForm": 11,
+          "awayForm": 8,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "565898": {
+          "label": "RB Leipzig win",
+          "confidence": 52,
+          "expectedScore": "1–1",
+          "expectedHome": "1.78",
+          "expectedAway": "1.16",
+          "probabilities": {
+            "home": 52,
+            "draw": 23,
+            "away": 25
+          },
+          "outcomeMargin": 27,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 56,
+            "btts": 57
+          },
+          "baselineWeight": 0,
+          "reason": "BVB have stronger recent form",
+          "homeForm": 7,
+          "awayForm": 12,
+          "homeH2h": 5,
+          "modelVersion": 2
+        },
+        "565899": {
+          "label": "1. FC Köln win",
+          "confidence": 39,
+          "expectedScore": "1–1",
+          "expectedHome": "1.49",
+          "expectedAway": "1.52",
+          "probabilities": {
+            "home": 37,
+            "draw": 24,
+            "away": 39
+          },
+          "outcomeMargin": 2,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 58,
+            "btts": 60
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 6,
+          "awayForm": 7,
+          "homeH2h": 2,
+          "modelVersion": 2
+        },
+        "565900": {
+          "label": "TSG 1899 Hoffenheim win",
+          "confidence": 45,
+          "expectedScore": "1–1",
+          "expectedHome": "1.29",
+          "expectedAway": "1.62",
+          "probabilities": {
+            "home": 31,
+            "draw": 24,
+            "away": 45
+          },
+          "outcomeMargin": 14,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 56,
+            "btts": 58
+          },
+          "baselineWeight": 0,
+          "reason": "TSG have stronger recent form",
+          "homeForm": 0,
+          "awayForm": 7,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "565901": {
+          "label": "FC Augsburg win",
+          "confidence": 66,
+          "expectedScore": "1–0",
+          "expectedHome": "1.92",
+          "expectedAway": "0.69",
+          "probabilities": {
+            "home": 66,
+            "draw": 21,
+            "away": 13
+          },
+          "outcomeMargin": 46,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 48,
+            "btts": 43
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · FCA have stronger recent form",
+          "homeForm": 9,
+          "awayForm": 4,
+          "homeH2h": 1,
+          "modelVersion": 2
+        }
+      },
+      "selections": {
+        "top10": [
+          564793,
+          560693,
+          560699,
+          565896,
+          562020,
+          565895,
+          558481,
+          565901,
+          562023,
+          564797
+        ],
+        "filteredTop10": [
+          564793,
+          560693,
+          560699,
+          565896,
+          562020,
+          565895,
+          558481,
+          565901,
+          560698,
+          565897
+        ],
+        "marginShadowTop10": [
+          564793,
+          560693,
+          560699,
+          565896,
+          562020,
+          565895,
+          558481,
+          565901,
+          564797,
+          564796
+        ],
+        "saturdayTop5": [
+          564793,
+          565896,
+          562020,
+          565895,
+          558481
+        ],
+        "sundayTop5": [
+          560693,
+          560699,
+          564796,
+          564795,
+          565897
+        ],
+        "over25Top10": [
+          564793,
+          565896,
+          565895,
+          562022,
+          560693,
+          565897,
+          564797,
+          558479,
+          558481,
+          558483
+        ],
+        "over25SaturdayTop5": [
+          564793,
+          565896,
+          565895,
+          562022,
+          564797
+        ],
+        "over25SundayTop5": [
+          560693,
+          565897,
+          558483,
+          560699,
+          558485
+        ],
+        "bttsTop10": [
+          562022,
+          564793,
+          565895,
+          565896,
+          558483,
+          558479,
+          565897,
+          558485,
+          564797,
+          558480
+        ],
+        "bttsSaturdayTop5": [
+          562022,
+          564793,
+          565895,
+          565896,
+          558479
+        ],
+        "bttsSundayTop5": [
+          558483,
+          565897,
+          558485,
+          558487,
+          558488
+        ]
+      }
+    },
+    {
+      "weekendStarting": "2026-12-19",
+      "predictionBatch": "2026-12-18T18:43:11.926Z",
+      "frozenAt": "2026-12-18T18:43:11.926Z",
       "firstKickoff": "2026-12-19T12:30:00Z",
       "official": false,
       "status": "refresh",

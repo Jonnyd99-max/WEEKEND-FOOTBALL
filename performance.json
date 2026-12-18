@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:07:10.645Z",
+  "generatedAt": "2026-12-18T18:43:12.332Z",
   "modelVersion": 2,
   "note": "Weeks with predictionSource \"frozen\" score the weekend's one official snapshot (the first frozen before kick-off) and do not change when the model changes or later refreshes add/drop fixtures; snapshotCoverage flags any such fixtures instead of reconstructing them. Weeks labelled \"late\" had no pre-kick-off snapshot and are excluded from overall figures. Older weeks without a snapshot are \"reconstructed\" from saved inputs with the current model, so their figures can move. Use this file for model reviews; never tune from one surprising result.",
   "overall": {
