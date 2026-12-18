@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-16T19:20:06.230Z",
+  "generatedAt": "2026-12-18T15:51:57.336Z",
   "modelVersion": 2,
-  "note": "Frozen weekly Top 10 predictions recomputed from their saved original model inputs. Use this file for model reviews; never tune from one surprising result.",
+  "note": "Weeks with predictionSource \"frozen\" score the official snapshot recorded at batch time and do not change when the model changes. Older weeks without a snapshot are \"reconstructed\" from saved inputs with the current model, so their figures can move. Use this file for model reviews; never tune from one surprising result.",
   "overall": {
     "completedWeeks": 8,
+    "frozenWeeks": 0,
+    "reconstructedWeeks": 8,
     "top10Predictions": 80,
     "pendingTop10Predictions": 0,
     "correct": 55,
@@ -25828,6 +25830,8 @@
   "weeks": [
     {
       "predictionBatch": "2026-10-14T13:13:51.161Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-10-17",
       "settledFixtures": 43,
       "top10Correct": 6,
@@ -29429,6 +29433,8 @@
     },
     {
       "predictionBatch": "2026-10-17T18:09:16.120Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-10-24",
       "settledFixtures": 45,
       "top10Correct": 6,
@@ -33030,6 +33036,8 @@
     },
     {
       "predictionBatch": "2026-10-28T15:38:31.346Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-10-31",
       "settledFixtures": 44,
       "top10Correct": 8,
@@ -36631,6 +36639,8 @@
     },
     {
       "predictionBatch": "2026-11-04T16:45:19.002Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-11-07",
       "settledFixtures": 46,
       "top10Correct": 10,
@@ -40232,6 +40242,8 @@
     },
     {
       "predictionBatch": "2026-11-18T17:45:19.304Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-11-21",
       "settledFixtures": 46,
       "top10Correct": 10,
@@ -44013,6 +44025,8 @@
     },
     {
       "predictionBatch": "2026-11-25T19:00:32.798Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-11-28",
       "settledFixtures": 43,
       "top10Correct": 5,
@@ -47794,6 +47808,8 @@
     },
     {
       "predictionBatch": "2026-12-03T10:53:26.045Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-12-05",
       "settledFixtures": 44,
       "top10Correct": 5,
@@ -51575,6 +51591,8 @@
     },
     {
       "predictionBatch": "2026-12-09T23:52:49.529Z",
+      "predictionSource": "reconstructed",
+      "snapshotFrozenAt": null,
       "weekendStarting": "2026-12-12",
       "settledFixtures": 43,
       "top10Correct": 5,

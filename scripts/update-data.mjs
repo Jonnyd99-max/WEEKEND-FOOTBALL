@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { createSnapshot, loadPredict } from "./prediction-snapshot.mjs";
 
 const API_ROOT = "https://api.football-data.org/v4";
 const token = process.env.FOOTBALL_DATA_API_KEY;
@@ -274,12 +275,27 @@ for (const [id, fixture] of historyById) {
 }
 const historyFixtures = [...historyById.values()].sort((a, b) => new Date(b.utcDate) - new Date(a.utcDate));
 
+// Freeze the official snapshot for the batch being published: the exact
+// predictions and portfolio selections the site shows for this weekend,
+// recorded before kick-off so later scoring never recomputes them with a
+// changed model. The batch key matches the predictionBatch these fixtures
+// get when they move into history on the next run.
+const snapshots = [...(existingHistory.snapshots ?? [])];
+if (fixtures.length) {
+  const predict = loadPredict(await readFile("app.js", "utf8"));
+  const snapshot = createSnapshot({ predictionBatch: now, frozenAt: now, fixtures, predict });
+  const existingIndex = snapshots.findIndex(entry => entry.predictionBatch === now);
+  if (existingIndex >= 0) snapshots[existingIndex] = snapshot;
+  else snapshots.push(snapshot);
+  console.log(`Froze prediction snapshot for batch ${now}: ${fixtures.length} fixtures, Top 10 ${snapshot.selections.top10.join(", ")}.`);
+}
+
 if (fixtures.length) {
   await writeFile("data.json", `${JSON.stringify({ updatedAt: now, source: "football-data.org", modelVersion: 2, fixtures }, null, 2)}\n`);
 } else {
   console.log(`No selected-league fixtures found from ${from} to ${to}; keeping the existing data.json.`);
 }
-await writeFile("history.json", `${JSON.stringify({ updatedAt: now, fixtures: historyFixtures }, null, 2)}\n`);
+await writeFile("history.json", `${JSON.stringify({ updatedAt: now, snapshots, fixtures: historyFixtures }, null, 2)}\n`);
 if (fixtures.length) console.log(`Updated ${fixtures.length} Model V2 fixtures across ${COMPETITIONS.length} leagues (${from} to ${to}).`);
 console.log(`Performance history contains ${historyFixtures.length} saved fixtures; ${settledCount} settled on this run.`);
 
