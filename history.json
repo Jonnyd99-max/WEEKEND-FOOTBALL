@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:43:11.926Z",
+  "updatedAt": "2026-12-23T16:08:43.820Z",
   "snapshots": [
     {
       "weekendStarting": "2026-12-19",
@@ -7852,6 +7852,1020 @@
           558488
         ]
       }
+    },
+    {
+      "weekendStarting": "2026-12-26",
+      "predictionBatch": "2026-12-23T16:08:43.820Z",
+      "frozenAt": "2026-12-23T16:08:43.820Z",
+      "firstKickoff": "2026-12-26T12:30:00Z",
+      "official": true,
+      "status": "official",
+      "modelVersion": 2,
+      "modelRevision": "app.js-model:sha256:8e964ef19eef",
+      "fixtures": [
+        {
+          "id": 562033,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Cardiff City FC"
+          },
+          "away": {
+            "name": "Millwall FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560711,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Ipswich Town FC"
+          },
+          "away": {
+            "name": "Brentford FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562034,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Lincoln City FC"
+          },
+          "away": {
+            "name": "West Bromwich Albion FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560704,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-27T19:00:00Z",
+          "home": {
+            "name": "Crystal Palace FC"
+          },
+          "away": {
+            "name": "Arsenal FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562031,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Queens Park Rangers FC"
+          },
+          "away": {
+            "name": "Bristol City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562030,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Wolverhampton Wanderers FC"
+          },
+          "away": {
+            "name": "Swansea City AFC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560708,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Fulham FC"
+          },
+          "away": {
+            "name": "Brighton & Hove Albion FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562032,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Stoke City FC"
+          },
+          "away": {
+            "name": "Wrexham AFC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562027,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Portsmouth FC"
+          },
+          "away": {
+            "name": "Watford FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560707,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T20:00:00Z",
+          "home": {
+            "name": "Newcastle United FC"
+          },
+          "away": {
+            "name": "Manchester City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560705,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Everton FC"
+          },
+          "away": {
+            "name": "Sunderland AFC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562025,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T12:30:00Z",
+          "home": {
+            "name": "Bolton Wanderers FC"
+          },
+          "away": {
+            "name": "Burnley FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560706,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-27T14:00:00Z",
+          "home": {
+            "name": "Coventry City FC"
+          },
+          "away": {
+            "name": "Chelsea FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562036,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Charlton Athletic FC"
+          },
+          "away": {
+            "name": "Southampton FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562029,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "West Ham United FC"
+          },
+          "away": {
+            "name": "Norwich City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560703,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-27T16:30:00Z",
+          "home": {
+            "name": "Manchester United FC"
+          },
+          "away": {
+            "name": "Nottingham Forest FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560709,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Tottenham Hotspur FC"
+          },
+          "away": {
+            "name": "AFC Bournemouth"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560710,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T17:30:00Z",
+          "home": {
+            "name": "Hull City AFC"
+          },
+          "away": {
+            "name": "Liverpool FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562028,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Blackburn Rovers FC"
+          },
+          "away": {
+            "name": "Birmingham City FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562035,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T15:00:00Z",
+          "home": {
+            "name": "Preston North End FC"
+          },
+          "away": {
+            "name": "Derby County FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 562026,
+          "competition": {
+            "code": "ELC",
+            "name": "Championship"
+          },
+          "utcDate": "2026-12-26T12:30:00Z",
+          "home": {
+            "name": "Sheffield United FC"
+          },
+          "away": {
+            "name": "Middlesbrough FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        },
+        {
+          "id": 560702,
+          "competition": {
+            "code": "PL",
+            "name": "Premier League"
+          },
+          "utcDate": "2026-12-26T12:30:00Z",
+          "home": {
+            "name": "Aston Villa FC"
+          },
+          "away": {
+            "name": "Leeds United FC"
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          }
+        }
+      ],
+      "predictions": {
+        "560702": {
+          "label": "Aston Villa FC win",
+          "confidence": 37,
+          "expectedScore": "1–1",
+          "expectedHome": "1.14",
+          "expectedAway": "1.07",
+          "probabilities": {
+            "home": 37,
+            "draw": 29,
+            "away": 34
+          },
+          "outcomeMargin": 4,
+          "drawRisk": true,
+          "goalMarkets": {
+            "over25": 38,
+            "btts": 45
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 11,
+          "awayForm": 10,
+          "homeH2h": 8,
+          "modelVersion": 2
+        },
+        "560703": {
+          "label": "Nottingham Forest FC win",
+          "confidence": 44,
+          "expectedScore": "1–1",
+          "expectedHome": "1.67",
+          "expectedAway": "1.92",
+          "probabilities": {
+            "home": 34,
+            "draw": 22,
+            "away": 44
+          },
+          "outcomeMargin": 10,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 69,
+            "btts": 69
+          },
+          "baselineWeight": 0,
+          "reason": "NOT have stronger recent form",
+          "homeForm": 3,
+          "awayForm": 9,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "560704": {
+          "label": "Arsenal FC win",
+          "confidence": 62,
+          "expectedScore": "0–2",
+          "expectedHome": "0.99",
+          "expectedAway": "2.06",
+          "probabilities": {
+            "home": 17,
+            "draw": 21,
+            "away": 62
+          },
+          "outcomeMargin": 41,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 59,
+            "btts": 55
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · ARS have stronger recent form",
+          "homeForm": 5,
+          "awayForm": 9,
+          "homeH2h": 1,
+          "modelVersion": 2
+        },
+        "560705": {
+          "label": "Everton FC win",
+          "confidence": 49,
+          "expectedScore": "1–1",
+          "expectedHome": "1.63",
+          "expectedAway": "1.11",
+          "probabilities": {
+            "home": 49,
+            "draw": 25,
+            "away": 26
+          },
+          "outcomeMargin": 24,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 52,
+            "btts": 54
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · SUN have stronger recent form",
+          "homeForm": 2,
+          "awayForm": 5,
+          "homeH2h": 1,
+          "modelVersion": 2
+        },
+        "560706": {
+          "label": "Chelsea FC win",
+          "confidence": 47,
+          "expectedScore": "1–2",
+          "expectedHome": "1.72",
+          "expectedAway": "2.11",
+          "probabilities": {
+            "home": 32,
+            "draw": 21,
+            "away": 47
+          },
+          "outcomeMargin": 15,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 74,
+            "btts": 72
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · CHE have stronger recent form",
+          "homeForm": 4,
+          "awayForm": 7,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "560707": {
+          "label": "Manchester City FC win",
+          "confidence": 51,
+          "expectedScore": "1–1",
+          "expectedHome": "1.18",
+          "expectedAway": "1.76",
+          "probabilities": {
+            "home": 26,
+            "draw": 23,
+            "away": 51
+          },
+          "outcomeMargin": 25,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 56,
+            "btts": 57
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record",
+          "homeForm": 12,
+          "awayForm": 9,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "560708": {
+          "label": "Brighton & Hove Albion FC win",
+          "confidence": 57,
+          "expectedScore": "0–1",
+          "expectedHome": "0.93",
+          "expectedAway": "1.76",
+          "probabilities": {
+            "home": 20,
+            "draw": 23,
+            "away": 57
+          },
+          "outcomeMargin": 34,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 50,
+            "btts": 50
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · BHA have stronger recent form",
+          "homeForm": 2,
+          "awayForm": 8,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "560709": {
+          "label": "Tottenham Hotspur FC win",
+          "confidence": 43,
+          "expectedScore": "1–1",
+          "expectedHome": "1.65",
+          "expectedAway": "1.41",
+          "probabilities": {
+            "home": 43,
+            "draw": 24,
+            "away": 33
+          },
+          "outcomeMargin": 10,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 59,
+            "btts": 61
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 5,
+          "awayForm": 5,
+          "homeH2h": 1,
+          "modelVersion": 2
+        },
+        "560710": {
+          "label": "Hull City AFC win",
+          "confidence": 41,
+          "expectedScore": "1–1",
+          "expectedHome": "1.29",
+          "expectedAway": "1.08",
+          "probabilities": {
+            "home": 41,
+            "draw": 28,
+            "away": 31
+          },
+          "outcomeMargin": 10,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 42,
+            "btts": 48
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 10,
+          "awayForm": 8,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "560711": {
+          "label": "Brentford FC win",
+          "confidence": 65,
+          "expectedScore": "0–2",
+          "expectedHome": "0.94",
+          "expectedAway": "2.14",
+          "probabilities": {
+            "home": 15,
+            "draw": 20,
+            "away": 65
+          },
+          "outcomeMargin": 45,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 59,
+            "btts": 54
+          },
+          "baselineWeight": 0,
+          "reason": "BRE have stronger recent form",
+          "homeForm": 1,
+          "awayForm": 8,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "562025": {
+          "label": "Bolton Wanderers FC win",
+          "confidence": 47,
+          "expectedScore": "2–1",
+          "expectedHome": "2.03",
+          "expectedAway": "1.65",
+          "probabilities": {
+            "home": 47,
+            "draw": 21,
+            "away": 32
+          },
+          "outcomeMargin": 15,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 71,
+            "btts": 70
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · BOL have stronger recent form",
+          "homeForm": 12,
+          "awayForm": 6,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "562026": {
+          "label": "Middlesbrough FC win",
+          "confidence": 38,
+          "expectedScore": "1–1",
+          "expectedHome": "1.21",
+          "expectedAway": "1.26",
+          "probabilities": {
+            "home": 35,
+            "draw": 27,
+            "away": 38
+          },
+          "outcomeMargin": 2,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 45,
+            "btts": 50
+          },
+          "baselineWeight": 0,
+          "reason": "MID have stronger recent form",
+          "homeForm": 6,
+          "awayForm": 10,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "562027": {
+          "label": "Portsmouth FC win",
+          "confidence": 52,
+          "expectedScore": "1–1",
+          "expectedHome": "1.74",
+          "expectedAway": "1.10",
+          "probabilities": {
+            "home": 52,
+            "draw": 24,
+            "away": 24
+          },
+          "outcomeMargin": 28,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 54,
+            "btts": 55
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · WAT have stronger recent form",
+          "homeForm": 3,
+          "awayForm": 5,
+          "homeH2h": 5,
+          "modelVersion": 2
+        },
+        "562028": {
+          "label": "Birmingham City FC win",
+          "confidence": 40,
+          "expectedScore": "1–1",
+          "expectedHome": "1.01",
+          "expectedAway": "1.19",
+          "probabilities": {
+            "home": 31,
+            "draw": 29,
+            "away": 40
+          },
+          "outcomeMargin": 9,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 38,
+            "btts": 44
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 4,
+          "awayForm": 4,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "562029": {
+          "label": "West Ham United FC win",
+          "confidence": 44,
+          "expectedScore": "1–1",
+          "expectedHome": "1.98",
+          "expectedAway": "1.76",
+          "probabilities": {
+            "home": 44,
+            "draw": 21,
+            "away": 35
+          },
+          "outcomeMargin": 9,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 72,
+            "btts": 71
+          },
+          "baselineWeight": 0,
+          "reason": "season strength and venue performance are closely matched",
+          "homeForm": 10,
+          "awayForm": 7,
+          "homeH2h": 9,
+          "modelVersion": 2
+        },
+        "562030": {
+          "label": "Wolverhampton Wanderers FC win",
+          "confidence": 60,
+          "expectedScore": "2–1",
+          "expectedHome": "2.16",
+          "expectedAway": "1.16",
+          "probabilities": {
+            "home": 60,
+            "draw": 20,
+            "away": 20
+          },
+          "outcomeMargin": 40,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 64,
+            "btts": 61
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 8,
+          "awayForm": 8,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "562031": {
+          "label": "Queens Park Rangers FC win",
+          "confidence": 61,
+          "expectedScore": "1–0",
+          "expectedHome": "1.96",
+          "expectedAway": "0.92",
+          "probabilities": {
+            "home": 61,
+            "draw": 21,
+            "away": 17
+          },
+          "outcomeMargin": 40,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 55,
+            "btts": 52
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · QPR have stronger recent form",
+          "homeForm": 4,
+          "awayForm": 0,
+          "homeH2h": 6,
+          "modelVersion": 2
+        },
+        "562032": {
+          "label": "Stoke City FC win",
+          "confidence": 54,
+          "expectedScore": "1–0",
+          "expectedHome": "1.32",
+          "expectedAway": "0.60",
+          "probabilities": {
+            "home": 54,
+            "draw": 29,
+            "away": 17
+          },
+          "outcomeMargin": 26,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 30,
+            "btts": 33
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 7,
+          "awayForm": 10,
+          "homeH2h": 3,
+          "modelVersion": 2
+        },
+        "562033": {
+          "label": "Cardiff City FC win",
+          "confidence": 67,
+          "expectedScore": "2–1",
+          "expectedHome": "2.82",
+          "expectedAway": "1.40",
+          "probabilities": {
+            "home": 67,
+            "draw": 16,
+            "away": 17
+          },
+          "outcomeMargin": 50,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 79,
+            "btts": 71
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record · CAR have stronger recent form",
+          "homeForm": 10,
+          "awayForm": 6,
+          "homeH2h": 7,
+          "modelVersion": 2
+        },
+        "562034": {
+          "label": "West Bromwich Albion FC win",
+          "confidence": 62,
+          "expectedScore": "0–1",
+          "expectedHome": "0.92",
+          "expectedAway": "1.95",
+          "probabilities": {
+            "home": 17,
+            "draw": 21,
+            "away": 62
+          },
+          "outcomeMargin": 40,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 55,
+            "btts": 51
+          },
+          "baselineWeight": 0,
+          "reason": "stronger away record · WBA have stronger recent form",
+          "homeForm": 6,
+          "awayForm": 10,
+          "homeH2h": 0,
+          "modelVersion": 2
+        },
+        "562035": {
+          "label": "Derby County FC win",
+          "confidence": 39,
+          "expectedScore": "1–1",
+          "expectedHome": "1.16",
+          "expectedAway": "1.27",
+          "probabilities": {
+            "home": 34,
+            "draw": 27,
+            "away": 39
+          },
+          "outcomeMargin": 5,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 44,
+            "btts": 49
+          },
+          "baselineWeight": 0,
+          "reason": "DER have stronger recent form",
+          "homeForm": 3,
+          "awayForm": 9,
+          "homeH2h": 4,
+          "modelVersion": 2
+        },
+        "562036": {
+          "label": "Charlton Athletic FC win",
+          "confidence": 46,
+          "expectedScore": "1–0",
+          "expectedHome": "1.34",
+          "expectedAway": "0.94",
+          "probabilities": {
+            "home": 46,
+            "draw": 28,
+            "away": 26
+          },
+          "outcomeMargin": 18,
+          "drawRisk": false,
+          "goalMarkets": {
+            "over25": 40,
+            "btts": 45
+          },
+          "baselineWeight": 0,
+          "reason": "stronger home record",
+          "homeForm": 5,
+          "awayForm": 7,
+          "homeH2h": 1,
+          "modelVersion": 2
+        }
+      },
+      "selections": {
+        "top10": [
+          562033,
+          560711,
+          562034,
+          560704,
+          562031,
+          562030,
+          560708,
+          562032,
+          562027,
+          560707
+        ],
+        "filteredTop10": [
+          562033,
+          562031,
+          562030,
+          562032,
+          562027,
+          560705,
+          562036,
+          562029,
+          560709,
+          560710
+        ],
+        "marginShadowTop10": [
+          562033,
+          560711,
+          560704,
+          562034,
+          562031,
+          562030,
+          560708,
+          562032,
+          562027,
+          560707
+        ],
+        "saturdayTop5": [
+          562033,
+          560711,
+          562034,
+          562031,
+          562030
+        ],
+        "sundayTop5": [
+          560704,
+          560706,
+          560703
+        ],
+        "over25Top10": [
+          562033,
+          560706,
+          562029,
+          562025,
+          560703,
+          562030,
+          560711,
+          560709,
+          560704,
+          560707
+        ],
+        "over25SaturdayTop5": [
+          562033,
+          562029,
+          562025,
+          562030,
+          560711
+        ],
+        "over25SundayTop5": [
+          560706,
+          560703,
+          560704
+        ],
+        "bttsTop10": [
+          560706,
+          562033,
+          562029,
+          562025,
+          560703,
+          562030,
+          560709,
+          560707,
+          562027,
+          560704
+        ],
+        "bttsSaturdayTop5": [
+          562033,
+          562029,
+          562025,
+          562030,
+          560709
+        ],
+        "bttsSundayTop5": [
+          560706,
+          560703,
+          560704
+        ]
+      }
     }
   ],
   "fixtures": [
@@ -7933,8 +8947,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 3
+      }
     },
     {
       "id": 558483,
@@ -8024,8 +9042,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 2,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565893,
@@ -8110,8 +9132,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 564789,
@@ -8200,8 +9226,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 564790,
@@ -8291,8 +9321,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558485,
@@ -8382,8 +9416,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 2
+      }
     },
     {
       "id": 560699,
@@ -8472,8 +9510,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565900,
@@ -8563,8 +9605,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 5
+      }
     },
     {
       "id": 564794,
@@ -8654,8 +9700,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565897,
@@ -8744,8 +9794,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560693,
@@ -8828,8 +9882,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560694,
@@ -8919,8 +9977,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560697,
@@ -9008,8 +10070,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 2,
+        "awayGoals": 2
+      }
     },
     {
       "id": 558487,
@@ -9099,8 +10165,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558488,
@@ -9178,8 +10248,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 2
+      }
     },
     {
       "id": 564795,
@@ -9259,8 +10333,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 558484,
@@ -9350,8 +10428,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 3
+      }
     },
     {
       "id": 564793,
@@ -9441,8 +10523,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 0
+      }
     },
     {
       "id": 558481,
@@ -9532,8 +10618,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 3
+      }
     },
     {
       "id": 560700,
@@ -9622,8 +10712,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 565898,
@@ -9713,8 +10807,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 0
+      }
     },
     {
       "id": 564792,
@@ -9804,8 +10902,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 3
+      }
     },
     {
       "id": 558479,
@@ -9895,8 +10997,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 564791,
@@ -9986,8 +11092,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 2
+      }
     },
     {
       "id": 560692,
@@ -10076,8 +11186,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560696,
@@ -10157,8 +11271,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 560698,
@@ -10243,8 +11361,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 562013,
@@ -10334,8 +11456,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 1,
+        "awayGoals": 0
+      }
     },
     {
       "id": 562015,
@@ -10419,8 +11545,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 1
+      }
     },
     {
       "id": 562017,
@@ -10505,8 +11635,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 3,
+        "awayGoals": 3
+      }
     },
     {
       "id": 562018,
@@ -10586,8 +11720,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 562019,
@@ -10675,8 +11813,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 2,
+        "awayGoals": 1
+      }
     },
     {
       "id": 562020,
@@ -10766,8 +11908,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565895,
@@ -10847,8 +11993,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 565896,
@@ -10938,8 +12088,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 1
+      }
     },
     {
       "id": 565899,
@@ -11029,8 +12183,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 2,
+        "awayGoals": 2
+      }
     },
     {
       "id": 565901,
@@ -11112,8 +12270,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 558480,
@@ -11203,8 +12365,12 @@
         "L"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 1
+      }
     },
     {
       "id": 564797,
@@ -11284,8 +12450,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 4,
+        "awayGoals": 0
+      }
     },
     {
       "id": 560695,
@@ -11374,8 +12544,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 4
+      }
     },
     {
       "id": 562014,
@@ -11460,8 +12634,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 1,
+        "awayGoals": 4
+      }
     },
     {
       "id": 562016,
@@ -11550,8 +12728,12 @@
         "W"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 562022,
@@ -11631,8 +12813,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "away",
+        "homeGoals": 0,
+        "awayGoals": 2
+      }
     },
     {
       "id": 562023,
@@ -11722,8 +12908,12 @@
         "D"
       ],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "draw",
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
     },
     {
       "id": 562024,
@@ -11803,8 +12993,12 @@
       },
       "h2h": [],
       "predictionBatch": "2026-12-16T19:20:05.928Z",
-      "settledAt": null,
-      "actual": null
+      "settledAt": "2026-12-23T16:08:43.820Z",
+      "actual": {
+        "outcome": "home",
+        "homeGoals": 3,
+        "awayGoals": 2
+      }
     },
     {
       "id": 564780,
